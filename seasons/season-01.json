@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 44,
+  "totalQuestions": 68,
   "questions": [
     {
       "id": "q2-season-01-001",
@@ -2053,30 +2053,1130 @@
         "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
         "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
       }
+    },
+    {
+      "id": "q2-season-01-045",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-number-sets",
+      "skillName": "مجموعه‌های عددی",
+      "sourcePages": [
+        2,
+        7
+      ],
+      "bookPage": 5,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "whole-number-filter",
+      "fingerprint": "curriculum-s1-advanced-045",
+      "difficulty": 3,
+      "questionType": "membership",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع اعداد صحیح است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={x∈Z | -6≤x≤5}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=W∩(-2,3)</span> باشد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">W={0,1,2,…}</span>، تعداد اعضای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">مجموعهٔ A شامل ۱۲ عدد صحیح از ۶- تا ۵ است. از طرفی B برابر با {۰،۱،۲} است؛ پس با حذف این سه عضو از A، تعداد ۹ عضو باقی می‌ماند.</p>",
+      "conceptHint": "ابتدا عضوهای A و B را جداگانه مشخص کن؛ به تفاوت Z و W توجه کن.",
+      "hints": [
+        "ابتدا عضوهای A و B را جداگانه مشخص کن؛ به تفاوت Z و W توجه کن.",
+        "A را از ۶- تا ۵ فهرست کن و سپس فقط ۰، ۱ و ۲ را حذف کن."
+      ],
+      "conceptExplanation": "ترکیب مجموعه‌های عددی با نمایش بازه‌ای و شمارش اعضای تفاضل دو مجموعه.",
+      "commonMistake": "یکی دانستن مجموعهٔ اعداد حسابی W با اعداد طبیعی یا فراموش کردن صفر در W.",
+      "optionFeedback": [
+        "۸ عضو به‌دست نمی‌آید؛ فهرست A را دوباره بشمار.",
+        "درست است.",
+        "یکی از عضوهای A را دوبار حذف کرده‌ای.",
+        "فهرست A دوازده عضو دارد، اما سه عضو آن در B نیز هستند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-046",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        3,
+        7
+      ],
+      "bookPage": 5,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "interval-symmetric-difference",
+      "fingerprint": "curriculum-s1-advanced-046",
+      "difficulty": 4,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=[-4,2)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=(0,5</span>] باشند، مجموعهٔ عضوهایی که دقیقاً در یکی از دو بازه قرار دارند، کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,0]∪[2,5</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-4,0]∪[2,5</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,0)∪(2,5</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,2)∪(0,5</span>]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">عضوهای A که در B نیستند برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B=[-4,0</span>] است؛ صفر در B نیست. عضوهای B که در A نیستند برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B-A=[2,5</span>] است؛ ۲ در A نیست. اجتماع این دو بخش همان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,0]∪[2,5</span>] است.</p>",
+      "conceptHint": "«دقیقاً در یکی» یعنی عضوهای A−B را با عضوهای B−A اجتماع بگیر.",
+      "hints": [
+        "«دقیقاً در یکی» یعنی عضوهای A−B را با عضوهای B−A اجتماع بگیر.",
+        "نقطه‌های ۰ و ۲ را جدا بررسی کن: ۰ فقط در A و ۲ فقط در B قرار دارد."
+      ],
+      "conceptExplanation": "تفاضل دو بازه و ترکیب دو تفاضل برای ساختن مجموعهٔ عضوهای دقیقاً یکی از دو مجموعه.",
+      "commonMistake": "نادیده گرفتن باز یا بسته بودن کران‌های ۰ و ۲.",
+      "optionFeedback": [
+        "درست است.",
+        "عدد ۴- در A حضور دارد و نباید حذف شود.",
+        "صفر در A هست و در B نیست، پس باید در جواب باشد.",
+        "این اجتماع همهٔ عضوهای دو بازه را می‌گیرد، نه فقط عضوهای یکی از آن‌ها."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-047",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-finite-infinite",
+      "skillName": "متناهی و نامتناهی",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "bookPage": 7,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "multiples-exclusive-membership",
+      "fingerprint": "curriculum-s1-advanced-047",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">U={1,2,…,120}</span> است. مجموعهٔ A شامل مضرب‌های ۴ در U و مجموعهٔ B شامل مضرب‌های ۶ در U است. چند عدد در دقیقاً یکی از دو مجموعه قرار می‌گیرد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">50</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در A سی عدد و در B بیست عدد وجود دارد. اعضای مشترک، مضرب‌های ۱۲ هستند و تعدادشان ۱۰ است. برای شمارش اعضای دقیقاً یکی از دو مجموعه، اشتراک را از هر دو طرف حذف می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30+20-2×10=30</span>.</p>",
+      "conceptHint": "تعداد مضرب‌های ۴، مضرب‌های ۶ و مضرب‌های مشترک را جداگانه بشمار.",
+      "hints": [
+        "تعداد مضرب‌های ۴، مضرب‌های ۶ و مضرب‌های مشترک را جداگانه بشمار.",
+        "مضرب‌های مشترک، مضرب‌های ۱۲ هستند؛ چون اعضای اشتراک در هر دو مجموعه‌اند، دو بار کم می‌شوند."
+      ],
+      "conceptExplanation": "شمارش اعضای متناهی با اصل شمول و عدم شمول و تفکیک اعضای مشترک.",
+      "commonMistake": "کم کردن اشتراک فقط یک بار، درحالی‌که سؤال اعضای دقیقاً یکی را می‌خواهد.",
+      "optionFeedback": [
+        "این فقط بخشی از اعضای یکی از مجموعه‌هاست.",
+        "درست است.",
+        "این تعداد اجتماع دو مجموعه است، نه اعضای دقیقاً یکی.",
+        "تعداد اعضای دقیقاً یکی نمی‌تواند از مجموع اعضای دو مجموعه بیشتر باشد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-048",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        4,
+        7
+      ],
+      "bookPage": 5,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "difference-union-of-intervals",
+      "fingerprint": "curriculum-s1-advanced-048",
+      "difficulty": 4,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">دو مجموعهٔ حقیقی به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=[-5,2)∪[4,8</span>] و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=(-1,6)</span> تعریف شده‌اند. مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-5,-1]∪[6,8</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-5,-1]∪[6,8</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-5,-1)∪(6,8</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-5,2)∪[6,8</span>]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از بازهٔ اول A، بخش <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1,2)</span> حذف می‌شود و چون ۱- در B نیست، باقی می‌ماند. از بازهٔ دوم A نیز بخش <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[4,6)</span> حذف می‌شود؛ ۶ در B نیست و در A هست، پس باقی می‌ماند. در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B=[-5,-1]∪[6,8</span>] است.</p>",
+      "conceptHint": "تفاضل A−B یعنی عضوهای A که بیرون B قرار دارند؛ هر قطعهٔ A را جدا بررسی کن.",
+      "hints": [
+        "تفاضل A−B یعنی عضوهای A که بیرون B قرار دارند؛ هر قطعهٔ A را جدا بررسی کن.",
+        "چون B از ۱- به‌صورت باز شروع و در ۶ به‌صورت باز تمام می‌شود، هر دو عدد مرزی در A−B باقی می‌مانند."
+      ],
+      "conceptExplanation": "تفاضل دو مجموعهٔ چندبازه‌ای و بررسی دقیق مرزهای باز و بسته.",
+      "commonMistake": "حذف کردن ۱- یا ۶ با وجود اینکه این دو عدد در B نیستند.",
+      "optionFeedback": [
+        "درست است.",
+        "عدد ۵- در A قرار دارد و باید در جواب باشد.",
+        "عددهای ۱- و ۶ در تفاضل باقی می‌مانند.",
+        "بخش (۱،۲) در B قرار دارد و باید حذف شود."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-049",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-finite-infinite",
+      "skillName": "متناهی و نامتناهی",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "bookPage": 7,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "infinite-intersection-singleton",
+      "fingerprint": "curriculum-s1-advanced-049",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">N</span> است. A را مجموعهٔ مضرب‌های طبیعی ۳ و B را مجموعهٔ اعداد اول در نظر بگیر. کدام گزاره درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">هر دو مجموعه نامتناهی‌اند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B={3}</span>.</span>",
+        "<span dir=\"rtl\">اشتراک A و B نامتناهی است.</span>",
+        "<span dir=\"rtl\">اجتماع A و B متناهی است.</span>",
+        "<span dir=\"rtl\">مجموعهٔ A زیرمجموعهٔ B است.</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مضرب‌های طبیعی ۳ بی‌پایان‌اند و اعداد اول نیز بی‌نهایت‌اند. تنها عدد اولی که بر ۳ بخش‌پذیر است، خود ۳ است؛ پس اشتراک دقیقاً {۳} و متناهی است.</p>",
+      "conceptHint": "برای عضو بودن در اشتراک، عدد باید هم‌زمان مضرب ۳ و عدد اول باشد.",
+      "hints": [
+        "برای عضو بودن در اشتراک، عدد باید هم‌زمان مضرب ۳ و عدد اول باشد.",
+        "هر مضرب مثبت ۳ به‌جز ۳، مرکب است؛ بنابراین فقط ۳ باقی می‌ماند."
+      ],
+      "conceptExplanation": "ساختن یک مثال نقض برای این تصور نادرست که اشتراک دو مجموعهٔ نامتناهی همیشه نامتناهی است.",
+      "commonMistake": "تصور اینکه اشتراک دو مجموعهٔ نامتناهی الزاماً نامتناهی خواهد بود.",
+      "optionFeedback": [
+        "درست است.",
+        "اشتراک فقط شامل عدد ۳ است.",
+        "اجتماع دو مجموعهٔ نامتناهی نمی‌تواند متناهی باشد.",
+        "برای نمونه ۲ و ۵ عضو B هستند اما عضو A نیستند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-050",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-finite-infinite",
+      "skillName": "متناهی و نامتناهی",
+      "sourcePages": [
+        2,
+        7
+      ],
+      "bookPage": 6,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "integer-square-filter",
+      "fingerprint": "curriculum-s1-advanced-050",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">فرض کن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">W={0,1,2,…}</span> باشد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={x∈Z | x²≤16}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=W∩[0,4</span>] تعریف شوند. تعداد اعضای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²≤16</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={-4,-3,-2,-1,0,1,2,3,4}</span>. همچنین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={0,1,2,3,4}</span> است؛ پس عضوهای A که در B نیستند، ۴ عدد منفی‌اند.</p>",
+      "conceptHint": "شرط مربع را به یک بازهٔ صحیح تبدیل کن.",
+      "hints": [
+        "شرط مربع را به یک بازهٔ صحیح تبدیل کن.",
+        "A شامل عددهای ۴- تا ۴ است و B فقط بخش نامنفی همین فهرست را دارد."
+      ],
+      "conceptExplanation": "ترکیب نامساوی ساده با مجموعه‌های عددی و محاسبهٔ تفاضل.",
+      "commonMistake": "فراموش کردن اعداد منفی در A یا وارد کردن آن‌ها در B.",
+      "optionFeedback": [
+        "سه عدد منفی حذف نمی‌شوند؛ چهار عدد باقی می‌ماند.",
+        "درست است.",
+        "صفر در B وجود دارد و در تفاضل باقی نمی‌ماند.",
+        "این تعداد، اعضای A پیش از تفریق B است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-051",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        11,
+        13
+      ],
+      "bookPage": 13,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "symmetric-difference-from-partition",
+      "fingerprint": "curriculum-s1-advanced-051",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع U دارای ۱۲۰ عضو است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A')=72</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(B)=53</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∩B')=28</span> باشد، چند عضو دقیقاً در یکی از دو مجموعهٔ A و B قرار دارند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">53</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">59</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">61</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">73</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(U)=120</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A')=72</span> نتیجه می‌گیریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A)=48</span>. تعداد اعضای فقط A برابر ۲۸ است؛ پس اشتراک برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48-28=20</span> می‌شود. در نتیجه اعضای فقط B برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">53-20=33</span> است. تعداد اعضای دقیقاً یکی از دو مجموعه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">28+33=61</span> است.</p>",
+      "conceptHint": "ابتدا n(A) را از تعداد U و متمم A به دست آور.",
+      "hints": [
+        "ابتدا n(A) را از تعداد U و متمم A به دست آور.",
+        "سپس از n(A∩B') تعداد فقط A را پیدا کن و با استفاده از n(B) تعداد فقط B را حساب کن."
+      ],
+      "conceptExplanation": "بازیابی ناحیه‌های نمودار ون از داده‌های متمم، اشتراک و تفاضل.",
+      "commonMistake": "اشتباه گرفتن تعداد اعضای متمم A با تعداد اعضای A یا دوبار شمردن اشتراک.",
+      "optionFeedback": [
+        "این مقدار یکی از ناحیه‌های نمودار است، نه مجموع دو ناحیهٔ جدا.",
+        "این تعداد با کم کردن اشتراک از B به دست نمی‌آید.",
+        "درست است.",
+        "این مقدار از جمع نادرست اعضای A و B حاصل شده است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-052",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        8,
+        13
+      ],
+      "bookPage": 13,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "union-complement-equality-subset",
+      "fingerprint": "curriculum-s1-advanced-052",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∪B)'=A'</span> باشد، کدام رابطه حتماً برقرار است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A⊆B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B⊆A</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B=∅</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">طبق قانون دمورگان، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∪B)'=A'∩B'</span>. با توجه به فرض، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'∩B'=A'</span> است؛ بنابراین هر عضو A′ در B′ نیز قرار دارد، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'⊆B'</span>. با گرفتن متمم، جهت زیرمجموعه برعکس می‌شود و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B⊆A</span> به دست می‌آید.</p>",
+      "conceptHint": "سمت چپ را با قانون دمورگان به اشتراک متمم‌ها تبدیل کن.",
+      "hints": [
+        "سمت چپ را با قانون دمورگان به اشتراک متمم‌ها تبدیل کن.",
+        "اگر A′ زیرمجموعهٔ B′ باشد، پس از متمم گرفتن جهت رابطه برعکس می‌شود."
+      ],
+      "conceptExplanation": "استنتاج یک رابطهٔ زیرمجموعه از برابری دو عبارت شامل متمم.",
+      "commonMistake": "فراموش کردن اینکه جهت زیرمجموعه پس از متمم گرفتن برعکس می‌شود.",
+      "optionFeedback": [
+        "جهت رابطه برعکس است.",
+        "درست است.",
+        "برابری دو مجموعه از فرض نتیجه نمی‌شود.",
+        "لزومی ندارد A و B اشتراک نداشته باشند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-053",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        8,
+        13
+      ],
+      "bookPage": 13,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "difference-of-intersection-expression",
+      "fingerprint": "curriculum-s1-advanced-053",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">دانش‌آموزی ادعا می‌کند عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-(A∩B')</span> همیشه برابر A است. کدام عبارت، شکل ساده‌شدهٔ درست آن است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B'</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">با تبدیل تفاضل به اشتراک داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-(A∩B')=A∩(A∩B')'</span>. طبق دمورگان، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∩B')'=A'∪B</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩(A'∪B)=(A∩A')∪(A∩B)=A∩B</span>.</p>",
+      "conceptHint": "تفاضل را به اشتراک با متمم عبارت دوم تبدیل کن.",
+      "hints": [
+        "تفاضل را به اشتراک با متمم عبارت دوم تبدیل کن.",
+        "از قانون دمورگان استفاده کن و سپس جملهٔ A∩A′ را حذف کن."
+      ],
+      "conceptExplanation": "ساده‌سازی چندمرحله‌ای عبارت‌های مجموعه‌ای با استفاده از تفاضل، متمم و قانون دمورگان.",
+      "commonMistake": "فرض کردن اینکه حذف یک زیرمجموعه از A همیشه خود A را باقی می‌گذارد.",
+      "optionFeedback": [
+        "اجتماع A و B به دست نمی‌آید؛ عبارت اولیه فقط عضوهای مشترک را نگه می‌دارد.",
+        "درست است.",
+        "این عبارت به‌تنهایی نتیجهٔ نهایی نیست.",
+        "متمم A با عبارت اولیه برابر نیست."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-054",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        11,
+        13
+      ],
+      "bookPage": 13,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "intersection-from-complement-region",
+      "fingerprint": "curriculum-s1-advanced-054",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در مجموعهٔ مرجع U با ۸۰ عضو، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A')=35</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(B)=42</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A'∩B)=18</span> است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∩B')</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">21</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(U)=80</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A')=35</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A)=45</span>. بخش B که بیرون A قرار دارد ۱۸ عضو دارد؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∩B)=42-18=24</span>. پس عضوهای فقط A برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45-24=21</span> است.</p>",
+      "conceptHint": "ابتدا n(A) را پیدا کن.",
+      "hints": [
+        "ابتدا n(A) را پیدا کن.",
+        "B به دو بخش A∩B و A′∩B تقسیم می‌شود؛ پس اشتراک را از n(B) به دست آور."
+      ],
+      "conceptExplanation": "بازسازی تعداد اعضای ناحیه‌های نمودار ون با استفاده از تعداد متمم و یک ناحیهٔ خارج از A.",
+      "commonMistake": "کم کردن ناحیهٔ خارج از A از n(A) به‌جای n(B).",
+      "optionFeedback": [
+        "این تعداد ناحیهٔ داده‌شده است.",
+        "درست است.",
+        "این تعداد اشتراک A و B است، نه فقط A.",
+        "در هیچ مرحله‌ای ۲۷ به دست نمی‌آید."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-055",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        8,
+        13
+      ],
+      "bookPage": 13,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "equal-union-intersection-complements",
+      "fingerprint": "curriculum-s1-advanced-055",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر برای دو زیرمجموعهٔ A و B از U داشته باشیم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'∩B'=A'∪B'</span>، کدام نتیجه حتماً درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B=U</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B=∅</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A⊆B</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">همواره اشتراک دو مجموعه زیرمجموعهٔ اجتماع آن‌هاست. اگر اشتراک و اجتماع A′ و B′ برابر باشند، هیچ عضوی نمی‌تواند فقط در یکی از آن دو باشد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'=B'</span>. با گرفتن متمم از دو طرف، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=B</span> نتیجه می‌شود.</p>",
+      "conceptHint": "به رابطهٔ همیشگی میان اشتراک و اجتماع دو مجموعه توجه کن.",
+      "hints": [
+        "به رابطهٔ همیشگی میان اشتراک و اجتماع دو مجموعه توجه کن.",
+        "برابری اشتراک و اجتماع تنها زمانی ممکن است که دو مجموعه دقیقاً برابر باشند."
+      ],
+      "conceptExplanation": "استنتاج برابری دو مجموعه از برابری اشتراک و اجتماع متمم‌های آن‌ها.",
+      "commonMistake": "نتیجه گرفتن تهی بودن اشتراک A و B بدون توجه به برابری دو متمم.",
+      "optionFeedback": [
+        "برابری اجتماع با U لزوماً از فرض نتیجه نمی‌شود.",
+        "تهی بودن اشتراک نیز نتیجهٔ لازم نیست.",
+        "درست است.",
+        "رابطهٔ زیرمجموعه‌ای به‌تنهایی کافی نیست؛ دو مجموعه باید برابر باشند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-056",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        8,
+        13
+      ],
+      "bookPage": 13,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "complement-intersection-equals-complement",
+      "fingerprint": "curriculum-s1-advanced-056",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'∩B=A'</span> باشد، کدام گزاره حتماً برقرار است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B=∅</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B=U</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A⊆B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=B</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'∩B=A'</span> نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A'⊆B</span>؛ یعنی هر عضوی که در A نیست، در B حضور دارد. پس هیچ عضوی از U بیرون از A و B به‌طور هم‌زمان باقی نمی‌ماند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B=U</span> است.</p>",
+      "conceptHint": "برابری A′∩B با A′ یعنی چه رابطه‌ای میان A′ و B وجود دارد؟",
+      "hints": [
+        "برابری A′∩B با A′ یعنی چه رابطه‌ای میان A′ و B وجود دارد؟",
+        "اگر تمام اعضای بیرون A در B باشند، اجتماع A و B چه مجموعه‌ای را می‌سازد؟"
+      ],
+      "conceptExplanation": "تبدیل یک رابطهٔ اشتراک به زیرمجموعه و سپس استنتاج پوشش مجموعهٔ مرجع.",
+      "commonMistake": "اشتباه گرفتن A′⊆B با A⊆B.",
+      "optionFeedback": [
+        "لزومی ندارد اشتراک A و B تهی باشد.",
+        "درست است.",
+        "رابطهٔ A⊆B از فرض نتیجه نمی‌شود.",
+        "ممکن است A و B برابر نباشند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-057",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        18,
+        20
+      ],
+      "bookPage": 19,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-linear-sequence-crossing",
+      "fingerprint": "curriculum-s1-advanced-057",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">دو الگوی عددی با جمله‌های عمومی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a_n=n²+2n</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b_n=7n</span> ساخته شده‌اند. در کدام شمارهٔ جمله، دو الگو برای نخستین بار مقدار یکسان دارند و مقدار مشترک چیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=4, value=24</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=5, value=35</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=6, value=42</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=7, value=63</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای برابر بودن دو جمله داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n²+2n=7n</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(n-5)=0</span>. چون شمارهٔ جمله عدد طبیعی مثبت است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=5</span>. با جایگذاری، مقدار مشترک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span> است.</p>",
+      "conceptHint": "دو جملهٔ عمومی را برابر قرار بده.",
+      "hints": [
+        "دو جملهٔ عمومی را برابر قرار بده.",
+        "معادله را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(n-5)=0</span> تجزیه کن و n=0 را به‌عنوان شمارهٔ جمله کنار بگذار."
+      ],
+      "conceptExplanation": "یافتن محل برخورد یک الگوی درجهٔ دوم با یک الگوی خطی.",
+      "commonMistake": "پذیرفتن n=0 با وجود آنکه شمارهٔ جمله از ۱ شروع می‌شود.",
+      "optionFeedback": [
+        "برای n=4 دو مقدار برابر نیستند.",
+        "درست است.",
+        "شمارهٔ ۶ یک جمله پس از محل برخورد است.",
+        "در n=7 مقدارها از هم فاصله گرفته‌اند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-058",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        18,
+        20
+      ],
+      "bookPage": 19,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-rule-from-sparse-terms",
+      "fingerprint": "curriculum-s1-advanced-058",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">جملهٔ عمومی یک دنبالهٔ درجهٔ دوم به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=an²+bn+c</span> است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_2=8</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_4=24</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_6=48</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_10</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">100</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">110</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">130</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از سه مقدار داده‌شده داریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4a+2b+c=8</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16a+4b+c=24</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36a+6b+c=48</span>. تفریق معادله‌ها می‌دهد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12a+2b=16</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20a+2b=24</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c=0</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=n²+2n</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_10=120</span> است.</p>",
+      "conceptHint": "برای هر شمارهٔ جمله، یک معادله از رابطهٔ درجهٔ دوم بساز.",
+      "hints": [
+        "برای هر شمارهٔ جمله، یک معادله از رابطهٔ درجهٔ دوم بساز.",
+        "دو معادلهٔ متوالی را از هم کم کن تا c حذف شود؛ سپس a و b را به دست آور."
+      ],
+      "conceptExplanation": "بازسازی جملهٔ عمومی درجهٔ دوم از سه جملهٔ غیرمتوالی.",
+      "commonMistake": "استفاده از سه جملهٔ داده‌شده به‌عنوان اندیس‌های پیاپی یا حذف اشتباه ثابت c.",
+      "optionFeedback": [
+        "جملهٔ دهم شامل ۱۰۰ به‌علاوهٔ ۲۰ است.",
+        "این مقدار از رابطهٔ به‌دست‌آمده کمتر است.",
+        "درست است.",
+        "در محاسبهٔ جملهٔ دهم، مقدار ۲۰ بیش از حد اضافه شده است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-059",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        17,
+        20
+      ],
+      "bookPage": 19,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-pattern-index-154",
+      "fingerprint": "curriculum-s1-advanced-059",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">تعداد اجزای شکل‌های یک الگو به‌ترتیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,10,18,28,40,…</span> است. اگر این الگو ادامه یابد، نخستین شکلی که ۱۵۴ جزء دارد، چندمین شکل است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اختلاف‌ها برابر ۶، ۸، ۱۰ و ۱۲ هستند؛ بنابراین جملهٔ عمومی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=n²+3n</span> است. با قرار دادن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=154</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n²+3n-154=0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(n-11)(n+14)=0</span>. شمارهٔ مثبت جمله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=11</span> است.</p>",
+      "conceptHint": "اختلاف‌های پیاپی را بررسی کن؛ اختلاف دوم ثابت است.",
+      "hints": [
+        "اختلاف‌های پیاپی را بررسی کن؛ اختلاف دوم ثابت است.",
+        "پس از حدس جملهٔ عمومی، آن را برابر ۱۵۴ قرار بده و معادله را تجزیه کن."
+      ],
+      "conceptExplanation": "تشخیص یک الگوی درجهٔ دوم از اختلاف‌ها و یافتن شمارهٔ جمله از روی مقدار آن.",
+      "commonMistake": "تعمیم دادن اختلاف اول به‌عنوان اختلاف ثابت یا انتخاب ریشهٔ منفی.",
+      "optionFeedback": [
+        "برای n=9 مقدار ۱۰۸ به دست می‌آید.",
+        "برای n=10 مقدار ۱۳۰ است.",
+        "درست است.",
+        "برای n=12 مقدار ۱۸۰ می‌شود و از ۱۵۴ عبور کرده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-060",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        14,
+        20
+      ],
+      "bookPage": 16,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "square-sequence-distant-gap",
+      "fingerprint": "curriculum-s1-advanced-060",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک الگوی مربعی، تعداد مربع‌های شکل nام برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=n²</span> است. شکل پانزدهم چند مربع بیشتر از شکل هشتم دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">149</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">161</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">169</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">181</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">تعداد مربع‌های شکل پانزدهم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15²=225</span> و شکل هشتم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8²=64</span> است. اختلاف آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225-64=161</span> مربع است.</p>",
+      "conceptHint": "تعداد مربع هر دو شکل را با جملهٔ عمومی پیدا کن.",
+      "hints": [
+        "تعداد مربع هر دو شکل را با جملهٔ عمومی پیدا کن.",
+        "پس از محاسبهٔ ۱۵ به توان ۲ و ۸ به توان ۲، مقدار کوچک‌تر را از بزرگ‌تر کم کن."
+      ],
+      "conceptExplanation": "مقایسهٔ دو مرحلهٔ دور از هم در یک الگوی درجهٔ دوم.",
+      "commonMistake": "محاسبهٔ اختلاف شمارهٔ شکل‌ها به‌جای اختلاف تعداد مربع‌ها.",
+      "optionFeedback": [
+        "این مقدار از تفریق نادرست به دست می‌آید.",
+        "درست است.",
+        "۱۶۹ برابر ۱۳ به توان ۲ است و به دو شکل داده‌شده مربوط نیست.",
+        "این مقدار بیش از اختلاف واقعی است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-061",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        17,
+        20
+      ],
+      "bookPage": 19,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "arithmetic-growth-of-differences",
+      "fingerprint": "curriculum-s1-advanced-061",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک الگوی افزایشی، تعداد اجزای شکل اول ۳ است و در هر مرحله به‌ترتیب ۶، ۱۰، ۱۴، ۱۸ و ... جزء به شکل قبلی اضافه می‌شود. شکل هشتم چند جزء دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">117</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">123</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">129</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">135</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">برای رسیدن از شکل اول به هشتم، هفت افزایش داریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6,10,14,18,22,26,30</span>. مجموع افزایش‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">126</span> است. با افزودن ۳ جزء اولیه، تعداد نهایی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">129</span> می‌شود.</p>",
+      "conceptHint": "از شکل اول تا شکل هشتم، چند بار افزایش رخ می‌دهد؟",
+      "hints": [
+        "از شکل اول تا شکل هشتم، چند بار افزایش رخ می‌دهد؟",
+        "افزایش‌ها خود یک دنبالهٔ حسابی با ۷ جمله‌اند؛ آن‌ها را جمع کن و به ۳ اضافه کن."
+      ],
+      "conceptExplanation": "ترکیب دو سطح الگو: دنبالهٔ حسابیِ افزایش‌ها و دنبالهٔ تعداد کل اجزا.",
+      "commonMistake": "شمردن هشت افزایش به‌جای هفت افزایش یا فراموش کردن تعداد اولیهٔ شکل اول.",
+      "optionFeedback": [
+        "یک افزایش از مجموع درست کم شده است.",
+        "در مجموع افزایش‌ها یک مرحله جا افتاده است.",
+        "درست است.",
+        "یک افزایش بیش از مقدار لازم در نظر گرفته شده است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-062",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        17,
+        20
+      ],
+      "bookPage": 19,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-index-from-value-77",
+      "fingerprint": "curriculum-s1-advanced-062",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">جملهٔ عمومی یک دنباله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=n²+4n</span> است. کدام شمارهٔ جمله، مقداری برابر ۷۷ تولید می‌کند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n²+4n=77</span> را حل کنیم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n²+4n-77=0</span>. تجزیه می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(n-7)(n+11)=0</span>. چون n شمارهٔ جمله است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=7</span> انتخاب می‌شود.</p>",
+      "conceptHint": "مقدار ۷۷ را به‌جای t_n قرار بده.",
+      "hints": [
+        "مقدار ۷۷ را به‌جای t_n قرار بده.",
+        "معادله را به دو عامل خطی تجزیه کن و ریشهٔ مثبت را انتخاب کن."
+      ],
+      "conceptExplanation": "وارونه‌سازی یک الگوی درجهٔ دوم برای یافتن شمارهٔ شکل از روی تعداد اجزا.",
+      "commonMistake": "انتخاب ریشهٔ منفی یا جایگذاری ۷۷ به‌جای n.",
+      "optionFeedback": [
+        "برای n=5 مقدار ۴۵ است.",
+        "برای n=6 مقدار ۶۰ است.",
+        "درست است.",
+        "برای n=8 مقدار ۹۶ به دست می‌آید."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-063",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        21,
+        24
+      ],
+      "bookPage": 22,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "arithmetic-parameter-two-index-and-middle",
+      "fingerprint": "curriculum-s1-advanced-063",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ حسابی، جملهٔ سوم برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x+5</span>، جملهٔ هفتم برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6x-3</span> و جملهٔ پنجم برابر ۳۱ است. جملهٔ بیستم چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">96</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">99</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">104</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">109</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">در دنبالهٔ حسابی، جملهٔ پنجم میانگین جمله‌های سوم و هفتم است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">31=((2x+5)+(6x-3))/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x+2=62</span>، بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=7</span>. در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_3=19</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_7=39</span>؛ چهار فاصله ۲۰ واحدند، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">d=5</span>. از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_3=t_1+2d</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_1=9</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_20=9+19×5=104</span>.</p>",
+      "conceptHint": "در دنبالهٔ حسابی، جملهٔ میانی سه جملهٔ متوالی میانگین دو سر است.",
+      "hints": [
+        "در دنبالهٔ حسابی، جملهٔ میانی سه جملهٔ متوالی میانگین دو سر است.",
+        "پس از پیدا کردن x، قدر نسبت را از فاصلهٔ جملهٔ سوم تا هفتم به دست آور؛ سپس به جملهٔ اول برگرد."
+      ],
+      "conceptExplanation": "استفادهٔ هم‌زمان از خاصیت میانگین در دنبالهٔ حسابی و فرمول جملهٔ عمومی.",
+      "commonMistake": "فرض کردن اینکه بین جملهٔ سوم و هفتم سه فاصله وجود دارد؛ چهار فاصله وجود دارد.",
+      "optionFeedback": [
+        "تعداد فاصله‌ها یا جملهٔ اول به‌درستی محاسبه نشده است.",
+        "مقدار قدر نسبت یا شمار فاصله‌ها اشتباه است.",
+        "درست است.",
+        "یک افزایش اضافه به جملهٔ بیستم اعمال شده است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-064",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        27
+      ],
+      "bookPage": 26,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "geometric-three-terms-parameter",
+      "fingerprint": "curriculum-s1-advanced-064",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">سه جملهٔ پیاپی یک دنبالهٔ هندسی به‌ترتیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x-1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+8</span> هستند. جملهٔ هشتم این دنباله کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">192</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">256</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">384</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">512</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">در سه جملهٔ پیاپی هندسی، مربع جملهٔ وسط برابر حاصل‌ضرب دو جملهٔ کناری است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+2)²=(x-1)(x+8)</span>. با ساده‌سازی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4</span> به دست می‌آید. سه جملهٔ نخست این بخش ۳، ۶ و ۱۲ هستند؛ پس قدر نسبت ۲ است. جملهٔ هشتم کل دنباله برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×2^7=384</span> خواهد بود.</p>",
+      "conceptHint": "برای سه جملهٔ پیاپی هندسی، نسبت دو جملهٔ اول و دوم با نسبت دوم و سوم برابر است.",
+      "hints": [
+        "برای سه جملهٔ پیاپی هندسی، نسبت دو جملهٔ اول و دوم با نسبت دوم و سوم برابر است.",
+        "از رابطهٔ مربع جملهٔ وسط برابر حاصل‌ضرب دو سر استفاده کن؛ سپس قدر نسبت و جملهٔ هشتم را پیدا کن."
+      ],
+      "conceptExplanation": "یافتن جملهٔ عمومی دنبالهٔ هندسی از یک شرط جبری روی سه جملهٔ پیاپی.",
+      "commonMistake": "استفاده از جمع جمله‌های کناری به‌جای حاصل‌ضرب آن‌ها یا اشتباه در توان n−1.",
+      "optionFeedback": [
+        "محاسبهٔ توان یک مرحله کم شده است.",
+        "در توان‌گیری یا جایگذاری، یک مرحله از قلم افتاده است.",
+        "درست است.",
+        "یک مرحله بیش از حد در قدر نسبت ضرب شده است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-065",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        27
+      ],
+      "bookPage": 26,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "both-arithmetic-geometric-sequence",
+      "fingerprint": "curriculum-s1-advanced-065",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">طبق تعریف کتاب، جملهٔ اول دنبالهٔ هندسی باید ناصفر باشد. کدام دنباله می‌تواند هم‌زمان حسابی و هندسی باشد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0,0,0,0,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,5,5,5,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2,4,8,16,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,7,11,15,…</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دنبالهٔ ثابتِ ناصفر اختلاف ثابت صفر دارد و نسبت هر دو جملهٔ پیاپی آن ۱ است؛ پس هم حسابی است و هم هندسی. دنبالهٔ صفرها شرط ناصفر بودن جملهٔ اول را نقض می‌کند.</p>",
+      "conceptHint": "برای حسابی بودن، تفاضل جمله‌های متوالی باید ثابت باشد؛ برای هندسی بودن، نسبت آن‌ها.",
+      "hints": [
+        "برای حسابی بودن، تفاضل جمله‌های متوالی باید ثابت باشد؛ برای هندسی بودن، نسبت آن‌ها.",
+        "دنبالهٔ ثابت ناصفر اختلاف صفر و نسبت یک دارد؛ دنبالهٔ صفرها را با شرط کتاب بسنج."
+      ],
+      "conceptExplanation": "بررسی هم‌زمان تعریف دنبالهٔ حسابی و هندسی و توجه به شرط ناصفر بودن جملهٔ اول.",
+      "commonMistake": "تصور اینکه یک دنباله نمی‌تواند هم‌زمان هر دو نوع باشد یا فراموش کردن شرط جملهٔ اول ناصفر.",
+      "optionFeedback": [
+        "طبق شرط داده‌شده، جملهٔ اول صفر است و دنباله هندسی محسوب نمی‌شود.",
+        "درست است.",
+        "این دنباله هندسی است اما اختلاف جمله‌های متوالی ثابت نیست.",
+        "این دنباله حسابی است اما نسبت جمله‌های متوالی ثابت نیست."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-066",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        27
+      ],
+      "bookPage": 27,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "arithmetic-vs-geometric-overtake",
+      "fingerprint": "curriculum-s1-advanced-066",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دو دنباله از جملهٔ اول ۳ آغاز می‌شوند. دنبالهٔ P حسابی با قدر نسبت ۴ و دنبالهٔ Q هندسی با قدر نسبت ۲ است. کوچک‌ترین n که در آن جملهٔ nام Q از جملهٔ nام P بزرگ‌تر شود، کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">جمله‌های اول برابر ۳ هستند. در جملهٔ دوم، P برابر ۷ و Q برابر ۶ است؛ پس Q هنوز بزرگ‌تر نشده است. در جملهٔ سوم، P برابر ۱۱ و Q برابر ۱۲ می‌شود؛ بنابراین نخستین بار در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=3</span> این اتفاق رخ می‌دهد.</p>",
+      "conceptHint": "دو جملهٔ اول هر دنباله را مقایسه کن تا مشخص شود آیا Q زودتر بزرگ‌تر می‌شود.",
+      "hints": [
+        "دو جملهٔ اول هر دنباله را مقایسه کن تا مشخص شود آیا Q زودتر بزرگ‌تر می‌شود.",
+        "برای n=1، ۲ و ۳ هر دو دنباله را بنویس؛ نخستین عبور Q از P را پیدا کن."
+      ],
+      "conceptExplanation": "مقایسهٔ رشد خطی و رشد هندسی با بررسی جمله‌های پیاپی.",
+      "commonMistake": "فرض اینکه چون قدر نسبت هندسی ۲ است، از همان جملهٔ دوم حتماً بزرگ‌تر می‌شود.",
+      "optionFeedback": [
+        "در n=2 مقدار Q برابر ۶ و P برابر ۷ است.",
+        "درست است.",
+        "در n=3 عبور اتفاق افتاده و نیازی به n=4 نیست.",
+        "کوچک‌ترین شمارهٔ جمله نیست."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-067",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        27
+      ],
+      "bookPage": 27,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "negative-ratio-target-index",
+      "fingerprint": "curriculum-s1-advanced-067",
+      "difficulty": 4,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ هندسی، جملهٔ اول ۵ و قدر نسبت ۲- است. کدام جمله برای نخستین بار مقدار ۶۴۰- را دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t_n=5(-2)^{n-1}</span> استفاده می‌کنیم. برای برابر شدن با ۶۴۰- داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-2)^{n-1}=-128=(-2)^7</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n-1=7</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=8</span>.</p>",
+      "conceptHint": "فرمول جملهٔ عمومی هندسی را با قدر نسبت منفی بنویس.",
+      "hints": [
+        "فرمول جملهٔ عمومی هندسی را با قدر نسبت منفی بنویس.",
+        "عدد ۱۲۸ را به‌صورت توان ۲ بنویس و علامت منفی را برای تعیین زوج یا فرد بودن توان بررسی کن."
+      ],
+      "conceptExplanation": "یافتن شمارهٔ جمله از روی یک مقدار منفی در دنبالهٔ هندسی با قدر نسبت منفی.",
+      "commonMistake": "اشتباه در علامت جمله‌ها یا استفاده از توان n به‌جای n−1.",
+      "optionFeedback": [
+        "برای n=6 مقدار ۱۶۰- می‌شود.",
+        "برای n=7 مقدار ۳۲۰- می‌شود.",
+        "درست است.",
+        "برای n=9 مقدار ۲۵۶۰- می‌شود."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-01-068",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        27
+      ],
+      "bookPage": 26,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "two-geometric-middle-values",
+      "fingerprint": "curriculum-s1-advanced-068",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">یک عدد حقیقی x را در جایگاه جملهٔ میانی قرار می‌دهیم تا سه عدد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,x,48</span> به‌ترتیب یک دنبالهٔ هندسی تشکیل دهند. بدون شرط مثبت بودن x، چند مقدار برای x ممکن است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">برای سه جملهٔ پیاپی هندسی داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x/3=48/x</span> و بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=144</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=12</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=-12</span>؛ هر دو مقدار دنبالهٔ هندسی می‌سازند، پس دو جواب حقیقی وجود دارد.</p>",
+      "conceptHint": "نسبت جملهٔ دوم به اول را با نسبت جملهٔ سوم به دوم برابر قرار بده.",
+      "hints": [
+        "نسبت جملهٔ دوم به اول را با نسبت جملهٔ سوم به دوم برابر قرار بده.",
+        "معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=144</span> دو ریشهٔ حقیقی دارد؛ چون شرط مثبت بودن x نداده‌ایم، هر دو را نگه دار."
+      ],
+      "conceptExplanation": "تشخیص دو واسطهٔ هندسی ممکن از طریق حل معادلهٔ درجهٔ دوم ساده.",
+      "commonMistake": "فرض کردن اینکه قدر نسبت یا جملهٔ میانی حتماً مثبت است.",
+      "optionFeedback": [
+        "دو مقدار حقیقی برای x وجود دارد.",
+        "فقط یکی از دو ریشه را شمرده‌ای.",
+        "درست است.",
+        "معادلهٔ درجهٔ دوم دقیقاً دو ریشهٔ حقیقی دارد."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
-  "examInspiredQuestions": 9,
+  "examInspiredQuestions": 21,
   "examSources": [
     {
       "sourceName": "آزمون VIP ماز، ریاضی دهم تجربی، ۱۷ مهر ۱۴۰۴",
       "sourceType": "test-provider",
       "sourceUrl": "https://dl.azmonvip.com/maze/17-mehr-404/10T-1a.pdf",
-      "reference": "سؤال ۷۱؛ رابطهٔ زیرمجموعه بودن میان مجموعه‌های عددی",
-      "adaptation": "ساختار سنجش رابطهٔ مجموعه‌های عددی بازطراحی شد؛ صورت سؤال و گزینه‌ها تازه‌اند."
+      "reference": "سؤال‌های ۷۱ تا ۷۵؛ روابط مجموعه‌های عددی، مجموعه‌های متناهی و نامتناهی، تفاضل و متمم مجموعه‌ها",
+      "adaptation": "ساختار سنجش رابطهٔ مجموعه‌های عددی بازطراحی شد؛ صورت سؤال و گزینه‌ها تازه‌اند.",
+      "adaptedQuestionIds": [
+        "q2-season-01-045",
+        "q2-season-01-049"
+      ]
     },
     {
       "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
       "sourceType": "test-provider",
       "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
-      "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
-      "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+      "reference": "آزمون ریاضی ۱؛ سؤال‌های ۵۱ تا ۵۸ و تیپ‌های هم‌خانواده: مجموعه‌ها، شمارش اعضا، الگوهای تصویری، دنباله‌های حسابی و هندسی",
+      "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند.",
+      "adaptedQuestionIds": [
+        "q2-season-01-047",
+        "q2-season-01-057",
+        "q2-season-01-060",
+        "q2-season-01-063",
+        "q2-season-01-064",
+        "q2-season-01-067"
+      ]
     },
     {
       "sourceName": "گاج پیشرفته، ریاضی دهم فرمول بیست، آزمون فصل اول",
       "sourceType": "publisher-exam-bank",
       "sourceUrl": "https://ketablive.com/wp-content/uploads/2025/11/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%A8%DB%8C%D8%B3%D8%AA-20-%DA%AF%D8%A7%D8%AC-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87.pdf",
-      "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
-      "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
+      "reference": "فصل ۱ کتاب فرمول بیست پیشرفته، درس‌های مجموعه و بازه؛ تمرین‌های ترکیبی و چندمرحله‌ای صفحات آغازین",
+      "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند.",
+      "adaptedQuestionIds": [
+        "q2-season-01-046",
+        "q2-season-01-048",
+        "q2-season-01-053",
+        "q2-season-01-054",
+        "q2-season-01-055",
+        "q2-season-01-056"
+      ]
     },
     {
       "sourceName": "جزوهٔ چالشی ریاضی دهم فرزانگان ۲ تهران، ارجاع‌شده در ویدیوی آموزشی ۹ نوامبر ۲۰۲۳",
@@ -2084,6 +3184,23 @@
       "sourceUrl": "https://www.youtube.com/watch?v=bYqYfjvbInw",
       "reference": "شرح ویدیو، تمرین‌های مفهومی و چالشی مجموعه‌ها از جزوهٔ فرزانگان ۲ تهران را معرفی می‌کند.",
       "adaptation": "فقط از سطح و جنس استدلال مجموعه‌ای الهام گرفته شد؛ این سؤال، بازنویسی یا ادعای نقل از جزوه نیست."
+    },
+    {
+      "sourceName": "آزمون پروژهٔ ۲، ۳ آبان، اختصاصی پایه دهم تجربی — ریاضی (۱)، برگزارکنندهٔ آزمون کانون؛ نسخهٔ منتشرشده در AbadgaranEdu",
+      "sourceType": "test-provider",
+      "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2019/10/10Tajrobi_Soal_abadgaranedu.ir_.pdf",
+      "reference": "سؤال‌های ۵۱ تا ۷۰، صفحات چاپی ۹ تا ۱۲؛ تشخیص متناهی/نامتناهی، روابط مجموعه‌ها، عملیات بازه‌ها، الگوهای درجه دوم و دنباله‌های حسابی",
+      "adaptation": "ساختارهای استدلالی و مهارت‌های سنجیده‌شده مبنا قرار گرفتند؛ داده‌ها، زمینه، صورت سؤال و گزینه‌ها از نو طراحی شده‌اند و متن اصلی آزمون رونویسی نشده است.",
+      "adaptedQuestionIds": [
+        "q2-season-01-048",
+        "q2-season-01-050",
+        "q2-season-01-052",
+        "q2-season-01-056",
+        "q2-season-01-058",
+        "q2-season-01-059",
+        "q2-season-01-061",
+        "q2-season-01-063"
+      ]
     }
   ],
   "lastReviewedAt": "2026-11-29"
