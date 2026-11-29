@@ -1,0 +1,1581 @@
+{
+  "version": 2,
+  "totalQuestions": 35,
+  "questions": [
+    {
+      "id": "q2-season-01-001",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-number-sets",
+      "skillName": "مجموعه‌های عددی",
+      "sourcePages": [
+        2,
+        2
+      ],
+      "bookPage": 2,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "natural-zero",
+      "fingerprint": "curriculum-s1-001",
+      "difficulty": 1,
+      "questionType": "membership",
+      "question": "<p dir=\"rtl\">با توجه به تعریف مجموعه‌های عددی کتاب، کدام عبارت نادرست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-3</span> عضو اعداد صحیح است.</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> عضو اعداد طبیعی است.</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> عددی گنگ است.</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span> عددی گویاست.</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در این کتاب اعداد طبیعی از ۱ آغاز می‌شوند؛ بنابراین صفر عضو اعداد طبیعی نیست و در مجموعهٔ اعداد حسابی قرار می‌گیرد.</p>",
+      "conceptHint": "به تعریف مجموعهٔ اعداد طبیعی در ابتدای فصل دقت کن.",
+      "hints": [
+        "به تعریف مجموعهٔ اعداد طبیعی در ابتدای فصل دقت کن.",
+        "در این کتاب، مجموعهٔ طبیعی با ۱ شروع می‌شود؛ صفر در مجموعهٔ اعداد حسابی است."
+      ],
+      "conceptExplanation": "تمرین مهارت مجموعه‌های عددی در فصل اول.",
+      "commonMistake": "صفر را به اشتباه عضو اعداد طبیعی در نظر گرفتن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-002",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-finite-infinite",
+      "skillName": "متناهی و نامتناهی",
+      "sourcePages": [
+        6,
+        6
+      ],
+      "bookPage": 6,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "finite-set",
+      "fingerprint": "curriculum-s1-002",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام مجموعه متناهی است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">مجموعهٔ همهٔ مضرب‌های طبیعی ۷</span>",
+        "<span dir=\"rtl\">مجموعهٔ اعداد صحیح منفی</span>",
+        "<span dir=\"rtl\">مجموعهٔ شمارنده‌های طبیعی ۳۶</span>",
+        "<span dir=\"rtl\">بازهٔ باز بین صفر و یک</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">شمارنده‌های طبیعی ۳۶ عبارت‌اند از ۱، ۲، ۳، ۴، ۶، ۹، ۱۲، ۱۸ و ۳۶؛ پس این مجموعه ۹ عضو دارد. سه مجموعهٔ دیگر نامتناهی‌اند.</p>",
+      "conceptHint": "برای متناهی بودن، باید تعداد اعضا را بتوان با یک عدد طبیعی بیان کرد.",
+      "hints": [
+        "برای متناهی بودن، باید تعداد اعضا را بتوان با یک عدد طبیعی بیان کرد.",
+        "شمارنده‌های ۳۶ را فهرست کن؛ برخلاف مضرب‌ها، تعدادشان محدود است."
+      ],
+      "conceptExplanation": "تمرین مهارت متناهی و نامتناهی در فصل اول.",
+      "commonMistake": "اشتباه گرفتن بزرگی یک مجموعه با نامتناهی بودن آن.",
+      "optionFeedback": [
+        "مضرب‌های ۷ بدون پایان ادامه دارند.",
+        "اعداد صحیح منفی بی‌نهایت‌اند.",
+        "",
+        "بازهٔ حقیقی (۰،۱) بی‌نهایت عضو دارد."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-003",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        3,
+        3
+      ],
+      "bookPage": 3,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "interval-length",
+      "fingerprint": "curriculum-s1-003",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">طول بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-2,3)</span> چند واحد است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">طول بازه از تفاضل کران راست و کران چپ به دست می‌آید: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3-(-2)=5</span>. باز یا بسته بودن دو سر، طول را تغییر نمی‌دهد.</p>",
+      "conceptHint": "طول بازه به فاصلهٔ دو کران وابسته است.",
+      "hints": [
+        "طول بازه به فاصلهٔ دو کران وابسته است.",
+        "کران چپ را از کران راست کم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت بازه‌ها در فصل اول.",
+      "commonMistake": "تصور اینکه باز بودن یک سر بازه، یک واحد از طول کم می‌کند.",
+      "optionFeedback": [
+        "ابتدا علامت منفی را درست مدیریت کن.",
+        "",
+        "درست است.",
+        "فاصلهٔ دو کران را حساب کن."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-004",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        3,
+        3
+      ],
+      "bookPage": 3,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "set-to-interval",
+      "fingerprint": "curriculum-s1-004",
+      "difficulty": 2,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">نمایش بازه‌ای مجموعهٔ زیر کدام است؟ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={x∈R | -1 < x ≤ 4}</span></p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,4</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1,4</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,4)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1,4)</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">عدد ۱- در مجموعه نیست، پس سمت چپ پرانتز می‌آید؛ عدد ۴ در مجموعه هست، پس سمت راست کروشه می‌آید. بنابراین بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1,4</span>] است.</p>",
+      "conceptHint": "علامت نامساوی سخت‌گیرانه و غیرسخت‌گیرانه را جداگانه بررسی کن.",
+      "hints": [
+        "علامت نامساوی سخت‌گیرانه و غیرسخت‌گیرانه را جداگانه بررسی کن.",
+        "کران با < یا > داخل بازه نیست؛ کران با ≤ یا ≥ داخل بازه است."
+      ],
+      "conceptExplanation": "تمرین مهارت بازه‌ها در فصل اول.",
+      "commonMistake": "یکسان گرفتن دو سر بازه و بی‌توجهی به علامت نامساوی.",
+      "optionFeedback": [
+        "کران چپ شامل نمی‌شود.",
+        "",
+        "کران راست باید شامل ۴ باشد.",
+        "هر دو کران باز نیستند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-005",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-number-sets",
+      "skillName": "مجموعه‌های عددی",
+      "sourcePages": [
+        4,
+        4
+      ],
+      "bookPage": 4,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "irrational-name",
+      "fingerprint": "curriculum-s1-005",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R-Q</span> شامل کدام دسته از اعداد است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">اعداد صحیح</span>",
+        "<span dir=\"rtl\">اعداد طبیعی</span>",
+        "<span dir=\"rtl\">اعداد گنگ</span>",
+        "<span dir=\"rtl\">اعداد گویا</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">هر عدد حقیقی یا گویاست یا گنگ. با حذف مجموعهٔ اعداد گویا از حقیقی‌ها، مجموعهٔ اعداد گنگ باقی می‌ماند.</p>",
+      "conceptHint": "به رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=Q∪Q′</span> فکر کن.",
+      "hints": [
+        "به رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=Q∪Q′</span> فکر کن.",
+        "متمم Q در R همان مجموعهٔ اعداد گنگ است."
+      ],
+      "conceptExplanation": "تمرین مهارت مجموعه‌های عددی در فصل اول.",
+      "commonMistake": "فراموش کردن اینکه اعداد گنگ نیز زیرمجموعهٔ اعداد حقیقی‌اند.",
+      "optionFeedback": [
+        "اعداد صحیح همگی گویا هستند.",
+        "اعداد طبیعی زیرمجموعهٔ گویاها هستند.",
+        "",
+        "اعداد گویا از R حذف شده‌اند؛ خود Q باقی نمی‌ماند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-006",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        4,
+        4
+      ],
+      "bookPage": 4,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "interval-intersection",
+      "fingerprint": "curriculum-s1-006",
+      "difficulty": 2,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=[-3,2</span>] و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=(0,5</span>] باشد، اشتراک دو بازه کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,5</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,2</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,2</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,2</span>]</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">بخش مشترک از صفر تا ۲ است؛ صفر در B نیست، اما ۲ در هر دو بازه هست. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,2</span>] به دست می‌آید.</p>",
+      "conceptHint": "اشتراک یعنی فقط قسمت مشترک دو بازه.",
+      "hints": [
+        "اشتراک یعنی فقط قسمت مشترک دو بازه.",
+        "کران بزرگ‌تر چپ و کران کوچک‌تر راست را پیدا کن؛ سپس باز یا بسته بودن آنها را بررسی کن."
+      ],
+      "conceptExplanation": "تمرین مهارت بازه‌ها در فصل اول.",
+      "commonMistake": "قرار دادن کروشه در صفر با وجود باز بودن سر بازهٔ B.",
+      "optionFeedback": [
+        "این بازه از بخش مشترک بزرگ‌تر است.",
+        "صفر عضو B نیست؛ پس کروشهٔ چپ بسته نیست.",
+        "",
+        "این بازه بخش‌های نامشترک را هم شامل می‌شود."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-007",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        5,
+        5
+      ],
+      "bookPage": 5,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "interval-difference",
+      "fingerprint": "curriculum-s1-007",
+      "difficulty": 3,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=[-2,4</span>] و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=(1,6</span>] باشد، مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-2,1</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-2,1)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,4</span>]</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-2,4</span>]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از A همهٔ عضوهایی را که در B نیز هستند حذف می‌کنیم. چون ۱ در B نیست، در تفاضل باقی می‌ماند؛ همهٔ عددهای بزرگ‌تر از ۱ تا ۴ حذف می‌شوند. پاسخ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-2,1</span>] است.</p>",
+      "conceptHint": "تفاضل A−B یعنی عضوهای A که در B نیستند.",
+      "hints": [
+        "تفاضل A−B یعنی عضوهای A که در B نیستند.",
+        "به باز یا بسته بودن نقطهٔ ۱ در B توجه کن؛ B از ۱ به‌صورت باز شروع می‌شود."
+      ],
+      "conceptExplanation": "تمرین مهارت بازه‌ها در فصل اول.",
+      "commonMistake": "حذف کردن عدد ۱ از A، با وجود آنکه ۱ در B نیست.",
+      "optionFeedback": [
+        "",
+        "۱ در A هست ولی در B نیست؛ پس باید باقی بماند.",
+        "این بازه اشتراک را نشان می‌دهد، نه تفاضل.",
+        "تفاضل، تمام A نیست چون بخشی از آن در B قرار دارد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-008",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-finite-infinite",
+      "skillName": "متناهی و نامتناهی",
+      "sourcePages": [
+        7,
+        7
+      ],
+      "bookPage": 7,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "ten-digit-count",
+      "fingerprint": "curriculum-s1-008",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">چند عدد طبیعی ده‌رقمی وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10^10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9×10^9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10^9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9×10^8</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">رقم اول نمی‌تواند صفر باشد و ۹ انتخاب دارد. برای هر یک از ۹ جایگاه بعدی، ۱۰ انتخاب وجود دارد؛ بنابراین تعداد برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9×10^9</span> است.</p>",
+      "conceptHint": "عدد ده‌رقمی نمی‌تواند با صفر شروع شود.",
+      "hints": [
+        "عدد ده‌رقمی نمی‌تواند با صفر شروع شود.",
+        "برای رقم اول ۹ انتخاب و برای هر یک از ۹ رقم بعدی ۱۰ انتخاب داریم؛ از اصل ضرب استفاده کن."
+      ],
+      "conceptExplanation": "تمرین مهارت متناهی و نامتناهی در فصل اول.",
+      "commonMistake": "در نظر گرفتن صفر به‌عنوان رقم اول یا فراموش کردن یکی از جایگاه‌ها.",
+      "optionFeedback": [
+        "رقم اول فقط ۹ انتخاب دارد، نه ۱۰.",
+        "",
+        "۹ جایگاه بعد از رقم اول باقی می‌ماند؛ توان ۹ لازم است.",
+        "این تعداد یک مرتبه بزرگی کمتر از مقدار درست است."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-009",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        8,
+        8
+      ],
+      "bookPage": 8,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "finite-complement",
+      "fingerprint": "curriculum-s1-009",
+      "difficulty": 1,
+      "questionType": "membership",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">U={1,2,…,12}</span> و مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={3,6,9,12}</span> است. متمم A کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,6,9,12}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,2,4,5,7,8,10,11}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,2,3,4,5,6,7,8}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{4,5,7,8,10,11,12}</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">متمم A شامل اعضای U است که در A نیستند؛ همهٔ عددهای ۱ تا ۱۲ به‌جز ۳، ۶، ۹ و ۱۲ را می‌نویسیم.</p>",
+      "conceptHint": "متمم را فقط نسبت به مجموعهٔ مرجع U تعریف می‌کنیم.",
+      "hints": [
+        "متمم را فقط نسبت به مجموعهٔ مرجع U تعریف می‌کنیم.",
+        "اعضای U را فهرست کن و عضوهای A را خط بزن."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "نوشتن اعضای خارج از U یا فراموش کردن مجموعهٔ مرجع.",
+      "optionFeedback": [
+        "این خود مجموعهٔ A است.",
+        "",
+        "این فهرست چند عضو از A را نیز دربر دارد.",
+        "عدد ۱۲ عضو A است و نباید در متمم بماند."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-010",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        9,
+        9
+      ],
+      "bookPage": 9,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "integer-complement",
+      "fingerprint": "curriculum-s1-010",
+      "difficulty": 2,
+      "questionType": "set-builder",
+      "question": "<p dir=\"rtl\">اگر مجموعهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">U=Z</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={-2,-1,0,1,2}</span> باشد، کدام نمایش برای متمم A درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z\\\\{-2,-1,0,1,2}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-2,-1,0,1,2}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R\\\\{-2,-1,0,1,2}</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z∩A</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون مجموعهٔ مرجع اعداد صحیح است، متمم باید در Z و خارج از A باشد؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z\\\\A</span>.</p>",
+      "conceptHint": "به مجموعهٔ مرجع U توجه کن؛ متمم بیرون از U تعریف نمی‌شود.",
+      "hints": [
+        "به مجموعهٔ مرجع U توجه کن؛ متمم بیرون از U تعریف نمی‌شود.",
+        "از تمام عددهای صحیح، پنج عضو A را حذف کن."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "گسترش مجموعهٔ مرجع از Z به R بدون اجازهٔ سؤال.",
+      "optionFeedback": [
+        "",
+        "این خود A است، نه متمم آن.",
+        "مجموعهٔ مرجع به اشتباه R در نظر گرفته شده است.",
+        "این اشتراک، خود A را بازمی‌گرداند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-011",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        10,
+        10
+      ],
+      "bookPage": 10,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "real-interval-complement",
+      "fingerprint": "curriculum-s1-011",
+      "difficulty": 2,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">با فرض اینکه مجموعهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R</span> باشد، متمم بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=(-1,4</span>] کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1)∪(4,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1]∪(4,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1]∪[4,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,4</span>]</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">عدد ۱- در A نیست و باید در متمم باشد؛ عدد ۴ در A هست و نباید در متمم باشد. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′=(-∞,-1]∪(4,+∞)</span> است.</p>",
+      "conceptHint": "متمم، تمام حقیقی‌هایی است که در بازه نیستند.",
+      "hints": [
+        "متمم، تمام حقیقی‌هایی است که در بازه نیستند.",
+        "مشخص کن کدام کران‌ها در A حضور دارند."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "برعکس کردن نادرست کران‌های باز و بسته.",
+      "optionFeedback": [
+        "عدد ۱- باید در متمم باشد.",
+        "",
+        "عدد ۴ در A هست؛ پس در متمم نیست.",
+        "این بازه خود A است."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-012",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        10,
+        10
+      ],
+      "bookPage": 10,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "demorgan-union",
+      "fingerprint": "curriculum-s1-012",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام رابطه، قانون دمورگان برای متمم اجتماع دو مجموعه را نشان می‌دهد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∪B)′=A′∪B′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∪B)′=A′∩B′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∩B)′=A′∩B′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪A′=∅</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">عضو نبودن در اجتماع یعنی نه در A باشد و نه در B؛ پس باید هم‌زمان در A′ و B′ قرار گیرد: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A∪B)′=A′∩B′</span>.</p>",
+      "conceptHint": "در اجتماع نبودن یعنی در هیچ‌یک از دو مجموعه نبودن.",
+      "hints": [
+        "در اجتماع نبودن یعنی در هیچ‌یک از دو مجموعه نبودن.",
+        "اگر عضو در A و B نباشد، هم در A′ است و هم در B′؛ پس اشتراک می‌گیریم."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "جایگزین کردن اشتراک با اجتماع در سمت راست رابطه.",
+      "optionFeedback": [
+        "این رابطه قانون درست دمورگان برای اشتراک نیست.",
+        "",
+        "برای متمم اشتراک، اجتماع متمم‌ها لازم است.",
+        "اجتماع A با متمم خودش، U است نه تهی."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-013",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        11,
+        11
+      ],
+      "bookPage": 11,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "union-cardinality",
+      "fingerprint": "curriculum-s1-013",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A)=17</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(B)=13</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∩B)=5</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∪B)</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∪B)=n(A)+n(B)-n(A∩B)</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">17+13-5=25</span>.</p>",
+      "conceptHint": "در جمع تعداد دو مجموعه، اعضای مشترک دوبار شمرده می‌شوند.",
+      "hints": [
+        "در جمع تعداد دو مجموعه، اعضای مشترک دوبار شمرده می‌شوند.",
+        "تعداد اعضای اشتراک را از مجموع دو تعداد کم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت اجتماع و اشتراک در فصل اول.",
+      "commonMistake": "فراموش کردن کم کردن اشتراک از مجموع.",
+      "optionFeedback": [
+        "",
+        "این مقدار حاصل جمع ساده است و اشتراک را کم نکرده‌ای.",
+        "اشتراک را به‌جای کم کردن، اضافه کرده‌ای.",
+        "اشتراک باید فقط یک بار در اجتماع شمرده شود."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-014",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        12,
+        12
+      ],
+      "bookPage": 12,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "only-football",
+      "fingerprint": "curriculum-s1-014",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در کلاسی، ۱۸ نفر عضو تیم فوتبال و ۱۴ نفر عضو تیم والیبال‌اند. اگر ۷ نفر عضو هر دو تیم باشند، چند نفر فقط عضو تیم فوتبال‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اعضای فقط فوتبال برابر اعضای فوتبال منهای اعضای مشترک است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18-7=11</span>.</p>",
+      "conceptHint": "اعضای مشترک را از کل اعضای فوتبال جدا کن.",
+      "hints": [
+        "اعضای مشترک را از کل اعضای فوتبال جدا کن.",
+        "فقط فوتبال یعنی در F باشند ولی در اشتراک F و V نباشند."
+      ],
+      "conceptExplanation": "تمرین مهارت اجتماع و اشتراک در فصل اول.",
+      "commonMistake": "پاسخ دادن با تعداد کل اعضای فوتبال، بدون حذف اعضای مشترک.",
+      "optionFeedback": [
+        "۷ نفر عضو هر دو هستند؛ این تعداد فقط فوتبال نیست.",
+        "",
+        "۱۸ نفر شامل اعضای مشترک نیز می‌شود.",
+        "جمع دو تیم، تعداد فقط فوتبال را نمی‌دهد."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-015",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        12,
+        12
+      ],
+      "bookPage": 12,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "neither-two-sets",
+      "fingerprint": "curriculum-s1-015",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک کلاس ۳۰ نفره، ۱۸ نفر عضو A و ۱۴ نفر عضو B هستند و ۶ نفر عضو هر دو مجموعه‌اند. چند نفر عضو هیچ‌کدام نیستند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ابتدا اجتماع را حساب می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(A∪B)=18+14-6=26</span>. سپس از ۳۰ نفر کم می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30-26=4</span>.</p>",
+      "conceptHint": "اول تعداد اعضای حداقل یکی از دو مجموعه را پیدا کن.",
+      "hints": [
+        "اول تعداد اعضای حداقل یکی از دو مجموعه را پیدا کن.",
+        "پس از محاسبهٔ اجتماع، آن را از کل کلاس کم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت اجتماع و اشتراک در فصل اول.",
+      "commonMistake": "کم کردن تعداد اشتراک را جا انداختن یا اشتباه گرفتن اجتماع با متمم.",
+      "optionFeedback": [
+        "",
+        "۶ تعداد اعضای اشتراک است، نه تعداد خارج از هر دو مجموعه.",
+        "اجتماع ۲۶ نفر است؛ پس فقط ۴ نفر بیرون می‌مانند.",
+        "این عدد از محاسبهٔ نادرست اجتماع به دست می‌آید."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-016",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        9,
+        9
+      ],
+      "bookPage": 9,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "double-complement",
+      "fingerprint": "curriculum-s1-016",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">دانش‌آموزی ادعا می‌کند متممِ متممِ A برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′</span> است. کدام اصلاح درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A′)′=A</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A′)′=∅</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A′)′=U</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A′)′=U-A′′</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با دو بار متمم گرفتن، به مجموعهٔ اولیه بازمی‌گردیم؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(A′)′=A</span> است.</p>",
+      "conceptHint": "متمم، عضوهای مجموعه را نسبت به U جابه‌جا می‌کند.",
+      "hints": [
+        "متمم، عضوهای مجموعه را نسبت به U جابه‌جا می‌کند.",
+        "اگر یک بار عضوهای بیرون A را برداری و بار دوم بیرون آن را، دوباره A باقی می‌ماند."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "تصور اینکه هر بار متمم گرفتن یک مجموعهٔ کاملاً تازه تولید می‌کند.",
+      "optionFeedback": [
+        "",
+        "متممِ متمم تهی نیست.",
+        "کل U فقط وقتی به دست می‌آید که A تهی باشد.",
+        "این گزینه رابطهٔ مورد نظر را بیان نمی‌کند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-017",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        11,
+        11
+      ],
+      "bookPage": 11,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "complement-reversal",
+      "fingerprint": "curriculum-s1-017",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A⊆B⊆U</span> باشد، کدام رابطه میان متمم‌ها برقرار است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′⊆B′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B′⊆A′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′=B′</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′∩B′=∅</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">هر عضوی که بیرون B باشد، حتماً بیرون A نیز هست؛ زیرا A زیرمجموعهٔ B است. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B′⊆A′</span> برقرار است.</p>",
+      "conceptHint": "نمودار دو دایره را در نظر بگیر؛ B بزرگ‌تر از A است.",
+      "hints": [
+        "نمودار دو دایره را در نظر بگیر؛ B بزرگ‌تر از A است.",
+        "بیرون مجموعهٔ بزرگ‌تر، حتماً بیرون مجموعهٔ کوچک‌تر هم هست."
+      ],
+      "conceptExplanation": "تمرین مهارت متمم یک مجموعه در فصل اول.",
+      "commonMistake": "حفظ کردن جهت A و B و فراموش کردن وارونگی رابطه در متمم.",
+      "optionFeedback": [
+        "جهت زیرمجموعه بودن پس از متمم گرفتن برعکس می‌شود.",
+        "",
+        "لزومی ندارد دو متمم برابر باشند.",
+        "این دو متمم می‌توانند بخش مشترک داشته باشند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-018",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-linear",
+      "skillName": "الگوهای خطی",
+      "sourcePages": [
+        14,
+        14
+      ],
+      "bookPage": 14,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "linear-general",
+      "fingerprint": "curriculum-s1-018",
+      "difficulty": 1,
+      "questionType": "sequence",
+      "question": "<p dir=\"rtl\">الگوی عددی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7,11,15,19,…</span> با چه جملهٔ عمومی‌ای توصیف می‌شود؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3n+4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=7n+4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+7</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اختلاف جمله‌های متوالی ۴ است و جملهٔ اول ۷ است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=7+4(n-1)=4n+3</span> می‌شود.</p>",
+      "conceptHint": "اختلاف دو جملهٔ پیاپی را پیدا کن.",
+      "hints": [
+        "اختلاف دو جملهٔ پیاپی را پیدا کن.",
+        "جملهٔ عمومی دنبالهٔ حسابی را با جملهٔ اول و تفاضل ثابت بساز."
+      ],
+      "conceptExplanation": "تمرین مهارت الگوهای خطی در فصل اول.",
+      "commonMistake": "استفاده از ۷ به‌عنوان مقدار ثابت بدون توجه به شماره‌گذاری از n=1.",
+      "optionFeedback": [
+        "برای n=1 مقدار ۷ نمی‌دهد.",
+        "",
+        "ضریب n برابر اختلاف ثابت ۴ است، نه ۷.",
+        "برای n=1 مقدار ۱۱ می‌دهد، درحالی‌که جملهٔ اول ۷ است."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-019",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        14,
+        14
+      ],
+      "bookPage": 14,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "evaluate-linear",
+      "fingerprint": "curriculum-s1-019",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">اگر جملهٔ عمومی دنباله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3n-2</span> باشد، جملهٔ دوازدهم چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">34</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">38</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">به‌جای n عدد ۱۲ قرار می‌دهیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₁₂=3×12-2=36-2=34</span>.</p>",
+      "conceptHint": "برای یافتن جملهٔ دوازدهم، n را برابر ۱۲ بگذار.",
+      "hints": [
+        "برای یافتن جملهٔ دوازدهم، n را برابر ۱۲ بگذار.",
+        "ابتدا ۳ را در ۱۲ ضرب کن و سپس ۲ را کم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "اشتباه در جایگذاری اندیس یا انجام ترتیب عملیات.",
+      "optionFeedback": [
+        "۳۶ را پیش از کم کردن ۲ به دست می‌آوری.",
+        "",
+        "عدد ۲ باید از حاصل ضرب کم شود.",
+        "اندیس ۱۲ است، نه ۱۳."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-020",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        16,
+        16
+      ],
+      "bookPage": 16,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "two-linear-terms",
+      "fingerprint": "curriculum-s1-020",
+      "difficulty": 3,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در یک الگوی خطی، جملهٔ چهارم ۱۷ و جملهٔ دهم ۴۱ است. جملهٔ عمومی کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3n+5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=5n-3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+3</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=an+b</span> باشد، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4a+b=17</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10a+b=41</span>. با تفریق، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6a=24</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=4</span>؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=1</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+1</span> است.</p>",
+      "conceptHint": "از جملهٔ عمومی الگوی خطی به شکل an+b استفاده کن.",
+      "hints": [
+        "از جملهٔ عمومی الگوی خطی به شکل an+b استفاده کن.",
+        "دو معادله برای n=4 و n=10 بنویس و آنها را از هم کم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "تعیین ضریب از یک جمله به‌تنهایی یا خطا در تفریق دو معادله.",
+      "optionFeedback": [
+        "",
+        "برای n=4 مقدار درست را نمی‌دهد.",
+        "برای n=10 مقدار ۴۷ می‌دهد.",
+        "برای n=4 مقدار ۱۹ می‌دهد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-021",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        19,
+        19
+      ],
+      "bookPage": 19,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "square-pattern",
+      "fingerprint": "curriculum-s1-021",
+      "difficulty": 2,
+      "questionType": "sequence",
+      "question": "<p dir=\"rtl\">کدام جملهٔ عمومی با دنبالهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,4,9,16,25,…</span> سازگار است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=2n+1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=n²</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=n²+1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3n-2</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">جمله‌ها مربع عددهای طبیعی‌اند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1²,2²,3²,4²,…</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=n²</span> است.</p>",
+      "conceptHint": "اختلاف جمله‌ها ثابت نیست؛ به مربع‌ها توجه کن.",
+      "hints": [
+        "اختلاف جمله‌ها ثابت نیست؛ به مربع‌ها توجه کن.",
+        "هر جمله را به صورت مربع یک عدد طبیعی بنویس."
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "تلاش برای مدل‌سازی دنبالهٔ غیرخطی با رابطهٔ خطی.",
+      "optionFeedback": [
+        "این رابطه ۳،۵،۷،… تولید می‌کند.",
+        "",
+        "برای n=1 باید ۱ به دست آید، نه ۲.",
+        "این رابطه یک دنبالهٔ خطی می‌سازد."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-022",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        18,
+        18
+      ],
+      "bookPage": 18,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-evaluate",
+      "fingerprint": "curriculum-s1-022",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دنبالهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,12,21,32,45,…</span> با جملهٔ عمومی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=n²+4n</span> ساخته می‌شود. جملهٔ هشتم آن چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">88</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">92</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">96</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">104</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">برای n=8 داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₈=8²+4×8=64+32=96</span>.</p>",
+      "conceptHint": "شمارهٔ جمله را در رابطه جای‌گذاری کن.",
+      "hints": [
+        "شمارهٔ جمله را در رابطه جای‌گذاری کن.",
+        "۸ را به توان ۲ برسان و سپس ۴ برابر ۸ را به آن اضافه کن."
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "فراموش کردن یکی از دو جملهٔ رابطه یا محاسبهٔ نادرست مربع ۸.",
+      "optionFeedback": [
+        "۶۴ به‌تنهایی کافی نیست؛ جملهٔ ۴n را نیز اضافه کن.",
+        "",
+        "درست است.",
+        "به‌جای ۴×۸، مقدار بزرگ‌تری اضافه شده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-023",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        16,
+        16
+      ],
+      "bookPage": 16,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "solve-index",
+      "fingerprint": "curriculum-s1-023",
+      "difficulty": 2,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در الگویی با جملهٔ عمومی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=5n-2</span>، کدام شکل دارای ۴۸ واحد است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">شکل ۸</span>",
+        "<span dir=\"rtl\">شکل ۹</span>",
+        "<span dir=\"rtl\">شکل ۱۰</span>",
+        "<span dir=\"rtl\">شکل ۱۱</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5n-2=48</span> را حل کنیم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5n=50</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=10</span> است.</p>",
+      "conceptHint": "این بار مقدار جمله را داری و باید شمارهٔ آن را پیدا کنی.",
+      "hints": [
+        "این بار مقدار جمله را داری و باید شمارهٔ آن را پیدا کنی.",
+        "معادلهٔ ۵n−۲=۴۸ را حل کن."
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "جایگذاری مقدار جمله به‌جای اندیس.",
+      "optionFeedback": [
+        "برای n=8 مقدار ۳۸ می‌شود.",
+        "برای n=9 مقدار ۴۳ می‌شود.",
+        "",
+        "برای n=11 مقدار ۵۳ می‌شود."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-024",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-linear",
+      "skillName": "الگوهای خطی",
+      "sourcePages": [
+        17,
+        17
+      ],
+      "bookPage": 17,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "square-tile-growth",
+      "fingerprint": "curriculum-s1-024",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در الگویی، تعداد مربع‌های رنگی در شکل‌های پیاپی ۴، ۸، ۱۲، ۱۶ و ... است. شکل پنجاهم چند مربع رنگی دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">196</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">200</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">204</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">250</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">تعداد مربع‌ها هر بار ۴ تا زیاد می‌شود و جملهٔ اول ۴ است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₅₀=4×50=200</span> است.</p>",
+      "conceptHint": "افزایش هر مرحله را پیدا کن.",
+      "hints": [
+        "افزایش هر مرحله را پیدا کن.",
+        "چون جملهٔ اول ۴ و اختلاف ثابت ۴ است، جملهٔ nام چهار برابر n خواهد بود."
+      ],
+      "conceptExplanation": "تمرین مهارت الگوهای خطی در فصل اول.",
+      "commonMistake": "کم شمردن گام‌ها یا استفاده از ۴(n−1) به‌جای ۴n.",
+      "optionFeedback": [
+        "یک خطای یک‌مرحله‌ای رخ داده است.",
+        "",
+        "این یک گام اضافه دارد.",
+        "تعداد مربع‌ها هر بار فقط ۴ تا زیاد می‌شود، نه ۵."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-025",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        19,
+        19
+      ],
+      "bookPage": 19,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "identify-nonlinear",
+      "fingerprint": "curriculum-s1-025",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام دنباله خطی نیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,6,9,12,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,4,9,16,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,8,11,14,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10,7,4,1,…</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در دنبالهٔ مربع‌ها، اختلاف‌های پیاپی ۳، ۵، ۷ و ... ثابت نیست؛ بنابراین دنباله خطی نیست. سه گزینهٔ دیگر اختلاف ثابت دارند.</p>",
+      "conceptHint": "در دنبالهٔ خطی، تفاضل جمله‌های متوالی باید ثابت باشد.",
+      "hints": [
+        "در دنبالهٔ خطی، تفاضل جمله‌های متوالی باید ثابت باشد.",
+        "اختلاف‌های متوالی هر گزینه را بررسی کن؛ کدام گزینه اختلاف ثابت ندارد؟"
+      ],
+      "conceptExplanation": "تمرین مهارت جملهٔ عمومی در فصل اول.",
+      "commonMistake": "توجه به ظاهر اعداد به‌جای محاسبهٔ اختلاف‌های متوالی.",
+      "optionFeedback": [
+        "اختلاف این دنباله همیشه ۳ است.",
+        "",
+        "اختلاف این دنباله همیشه ۳ است.",
+        "اختلاف این دنباله همیشه ۳- است."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-026",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        21,
+        21
+      ],
+      "bookPage": 21,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "arithmetic-general",
+      "fingerprint": "curriculum-s1-026",
+      "difficulty": 1,
+      "questionType": "sequence",
+      "question": "<p dir=\"rtl\">جملهٔ عمومی دنبالهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6,10,14,18,…</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=6n+4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=2n+4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+6</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">جملهٔ اول ۶ و قدر نسبت ۴ است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=6+(n-1)4=4n+2</span> می‌شود.</p>",
+      "conceptHint": "قدر نسبت را از تفاضل دو جملهٔ متوالی پیدا کن.",
+      "hints": [
+        "قدر نسبت را از تفاضل دو جملهٔ متوالی پیدا کن.",
+        "از فرمول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=t₁+(n-1)d</span> استفاده کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ حسابی در فصل اول.",
+      "commonMistake": "استفاده از جملهٔ اول به‌عنوان مقدار ثابت بدون لحاظ n−1.",
+      "optionFeedback": [
+        "",
+        "برای n=1 مقدار ۱۰ می‌دهد.",
+        "اختلاف این رابطه ۲ است، نه ۴.",
+        "برای n=1 مقدار ۱۰ می‌دهد."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-027",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        22,
+        22
+      ],
+      "bookPage": 22,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "arithmetic-negative",
+      "fingerprint": "curriculum-s1-027",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ حسابی، جملهٔ اول ۹ و قدر نسبت ۲- است. جملهٔ بیستم چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-29</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-31</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-27</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-19</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با فرمول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=t₁+(n-1)d</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₂₀=9+19(-2)=9-38=-29</span>.</p>",
+      "conceptHint": "از جملهٔ اول تا جملهٔ بیستم، ۱۹ بار قدر نسبت اضافه می‌شود.",
+      "hints": [
+        "از جملهٔ اول تا جملهٔ بیستم، ۱۹ بار قدر نسبت اضافه می‌شود.",
+        "۱۹ را در ۲- ضرب و حاصل را با ۹ جمع کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ حسابی در فصل اول.",
+      "commonMistake": "شمردن ۲۰ افزایش به‌جای ۱۹ افزایش.",
+      "optionFeedback": [
+        "",
+        "یک بار بیش از حد کاهش داده‌ای.",
+        "۱۹ بار کاهش دو واحدی، عدد ۲۷- نمی‌دهد.",
+        "این مقدار کاهش کافی را اعمال نکرده است."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-028",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        22,
+        22
+      ],
+      "bookPage": 22,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "arithmetic-two-indexes",
+      "fingerprint": "curriculum-s1-028",
+      "difficulty": 3,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ حسابی، جملهٔ سوم ۱۱ و جملهٔ هشتم ۳۱ است. جملهٔ عمومی کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n-1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=5n-4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=4n+1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3n+2</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₈-t₃=5d</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">31-11=20</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">d=4</span>. سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₁=11-2×4=3</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=3+4(n-1)=4n-1</span> است.</p>",
+      "conceptHint": "بین جملهٔ سوم و هشتم پنج فاصله وجود دارد.",
+      "hints": [
+        "بین جملهٔ سوم و هشتم پنج فاصله وجود دارد.",
+        "ابتدا d را از تفاضل دو جمله بر تعداد فاصله‌ها تقسیم کن؛ سپس جملهٔ اول را پیدا کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ حسابی در فصل اول.",
+      "commonMistake": "تقسیم بر ۸−۳ و سپس اشتباه گرفتن جملهٔ سوم با جملهٔ اول.",
+      "optionFeedback": [
+        "",
+        "اختلاف ۵ به دست می‌آید، درحالی‌که قدر نسبت ۴ است.",
+        "برای n=3 مقدار ۱۳ می‌دهد، نه ۱۱.",
+        "برای n=3 مقدار ۱۱ می‌دهد اما برای n=8 مقدار ۲۶ می‌دهد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-029",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        25,
+        25
+      ],
+      "bookPage": 25,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "geometric-ratio",
+      "fingerprint": "curriculum-s1-029",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام گزینه یک دنبالهٔ هندسی با قدر نسبت ۲ است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,6,12,24,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,6,9,12,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2,4,7,10,…</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,10,20,30,…</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">در گزینهٔ اول هر جمله از ضرب جملهٔ قبل در ۲ ساخته می‌شود؛ نسبت هر دو جملهٔ متوالی ثابت و برابر ۲ است.</p>",
+      "conceptHint": "در دنبالهٔ هندسی نسبت جمله‌های متوالی ثابت است، نه تفاضل آنها.",
+      "hints": [
+        "در دنبالهٔ هندسی نسبت جمله‌های متوالی ثابت است، نه تفاضل آنها.",
+        "هر جمله را بر جملهٔ قبل تقسیم کن و ثابت بودن نسبت را بررسی کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "اشتباه گرفتن دنباله‌ای با اختلاف ثابت با دنبالهٔ هندسی.",
+      "optionFeedback": [
+        "",
+        "این دنباله حسابی است؛ تفاضل ثابت ۳ دارد.",
+        "نسبت جمله‌های متوالی ثابت نیست.",
+        "جملهٔ سوم نسبت را حفظ نمی‌کند."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-01-030",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        26,
+        26
+      ],
+      "bookPage": 26,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "geometric-fraction-term",
+      "fingerprint": "curriculum-s1-030",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در دنبالهٔ هندسی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">81,27,9,…</span> جملهٔ ششم کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/27</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">قدر نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">r=27/81=1/3</span> است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₆=81(1/3)^5=81/243=1/3</span> می‌شود.</p>",
+      "conceptHint": "ابتدا قدر نسبت را پیدا کن.",
+      "hints": [
+        "ابتدا قدر نسبت را پیدا کن.",
+        "از فرمول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tₙ=t₁r^{n-1}</span> استفاده کن؛ توان برای جملهٔ ششم برابر ۵ است."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "استفاده از توان n به‌جای n−1 یا خطا در ساده کردن کسر.",
+      "optionFeedback": [
+        "",
+        "درست است.",
+        "یک بار بیشتر بر ۳ تقسیم کرده‌ای.",
+        "توان یا ساده‌سازی یک مرحله بیش از حد انجام شده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-031",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        26,
+        26
+      ],
+      "bookPage": 26,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "geometric-ratio-from-terms",
+      "fingerprint": "curriculum-s1-031",
+      "difficulty": 3,
+      "questionType": "algebra",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ هندسی، جملهٔ دوم ۱۲ و جملهٔ پنجم ۳۲۴ است و قدر نسبت مثبت است. قدر نسبت کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t₅=t₂r³</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">324=12r³</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">r³=27</span> و چون قدر نسبت مثبت است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">r=3</span> به دست می‌آید.</p>",
+      "conceptHint": "از جملهٔ دوم تا پنجم سه بار در r ضرب می‌شود.",
+      "hints": [
+        "از جملهٔ دوم تا پنجم سه بار در r ضرب می‌شود.",
+        "معادلهٔ ۱۲r³=۳۲۴ را حل کن و ریشهٔ سوم مثبت را انتخاب کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "اشتباه گرفتن تعداد فاصله‌ها با شمارهٔ جمله یا فراموش کردن شرط مثبت بودن r.",
+      "optionFeedback": [
+        "",
+        "درست است.",
+        "اگر r=4 باشد، جملهٔ پنجم ۷۶۸ می‌شود.",
+        "اگر r=6 باشد، جملهٔ پنجم ۲۵۹۲ می‌شود."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-032",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        23,
+        23
+      ],
+      "bookPage": 23,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "two-arithmetic-means",
+      "fingerprint": "curriculum-s1-032",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دو عدد را بین ۴ و ۲۲ قرار می‌دهیم تا چهار عدد حاصل یک دنبالهٔ حسابی بسازند. کدام جفت به‌درستی بین ۴ و ۲۲ قرار می‌گیرد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">با دو عدد میانی، چهار جمله و سه فاصله داریم. قدر نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(22-4)/3=6</span> است؛ دنباله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,10,16,22</span> خواهد بود.</p>",
+      "conceptHint": "تعداد فاصله‌ها یکی بیشتر از تعداد عددهای میانی است.",
+      "hints": [
+        "تعداد فاصله‌ها یکی بیشتر از تعداد عددهای میانی است.",
+        "تفاضل ۲۲ و ۴ را بر ۳ تقسیم کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ حسابی در فصل اول.",
+      "commonMistake": "تقسیم تفاضل دو کران بر تعداد عددهای میانی به‌جای تعداد فاصله‌ها.",
+      "optionFeedback": [
+        "اختلاف‌ها ۴،۶،۸ می‌شوند و ثابت نیستند.",
+        "",
+        "اختلاف‌ها ۶،۶،۷ می‌شوند و ثابت نیستند.",
+        "عددهای میانی باید با فاصلهٔ ۶ از هم باشند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-033",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        26,
+        26
+      ],
+      "bookPage": 26,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "positive-geometric-mean",
+      "fingerprint": "curriculum-s1-033",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">یک عدد مثبت بین ۴ و ۱۰۰ قرار می‌دهیم تا سه عدد حاصل یک دنبالهٔ هندسی باشند. آن عدد چیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اگر عدد میانی x باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,x,100</span> هندسی است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x/4=100/x</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=400</span> و چون x مثبت است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=20</span> می‌شود.</p>",
+      "conceptHint": "در دنبالهٔ هندسی، دو نسبت متوالی برابرند.",
+      "hints": [
+        "در دنبالهٔ هندسی، دو نسبت متوالی برابرند.",
+        "می‌توان از رابطهٔ مربع واسطه برابر حاصل‌ضرب دو سر استفاده کرد."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "انتخاب ریشهٔ منفی با وجود تصریح مثبت بودن عدد.",
+      "optionFeedback": [
+        "۱۰ نسبت‌های مساوی ایجاد نمی‌کند.",
+        "۱۶ نیز مربع ۴۰۰ نیست.",
+        "",
+        "۲۵ نسبت‌های متوالی برابر نمی‌سازد."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-034",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        27,
+        27
+      ],
+      "bookPage": 27,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "negative-ratio",
+      "fingerprint": "curriculum-s1-034",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">دنبالهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2,-6,18,-54,…</span> از چه نوعی است و قدر نسبت آن چیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\">حسابی با قدر نسبت ۴-</span>",
+        "<span dir=\"rtl\">هندسی با قدر نسبت ۳-</span>",
+        "<span dir=\"rtl\">هندسی با قدر نسبت ۳</span>",
+        "<span dir=\"rtl\">نه حسابی است و نه هندسی</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">نسبت‌های متوالی برابرند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-6/2=-3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18/(-6)=-3</span>؛ پس دنباله هندسی با قدر نسبت ۳- است.</p>",
+      "conceptHint": "تفاضل و نسبت جمله‌های پیاپی را جداگانه بررسی کن.",
+      "hints": [
+        "تفاضل و نسبت جمله‌های پیاپی را جداگانه بررسی کن.",
+        "تقسیم هر جمله بر جملهٔ قبل، نسبت ثابت ۳- را می‌دهد."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "تصور اینکه قدر نسبت هندسی حتماً مثبت است.",
+      "optionFeedback": [
+        "تفاضل‌ها ثابت نیستند.",
+        "",
+        "نسبت منفی است، نه مثبت.",
+        "نسبت جمله‌های متوالی ثابت و برابر ۳- است."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-01-035",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-geometric",
+      "skillName": "دنبالهٔ هندسی",
+      "sourcePages": [
+        27,
+        27
+      ],
+      "bookPage": 27,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "depreciation",
+      "fingerprint": "curriculum-s1-035",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">قیمت وسیله‌ای ۵۰۰٬۰۰۰ تومان است و هر سال ۲۰٪ از قیمت سال قبل آن کم می‌شود. قیمت آن پس از ۳ سال، با همین الگو، چند تومان است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">256,000</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">300,000</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">320,000</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">400,000</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">هر سال ۸۰٪ قیمت سال قبل باقی می‌ماند، پس قدر نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">r=0.8</span> است. بعد از سه سال: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">500000×0.8³=500000×0.512=256000</span> تومان.</p>",
+      "conceptHint": "کاهش ۲۰٪ یعنی ۸۰٪ قیمت باقی می‌ماند.",
+      "hints": [
+        "کاهش ۲۰٪ یعنی ۸۰٪ قیمت باقی می‌ماند.",
+        "قیمت اولیه را سه بار در ۰٫۸ ضرب کن."
+      ],
+      "conceptExplanation": "تمرین مهارت دنبالهٔ هندسی در فصل اول.",
+      "commonMistake": "کم کردن ۲۰٪ فقط یک بار یا هر بار کم کردن ۲۰ واحد درصد از قیمت اولیه.",
+      "optionFeedback": [
+        "درست است.",
+        "این مقدار نتیجهٔ کاهش نادرست و متفاوتی است.",
+        "پس از سه سال قیمت باید کمتر از ۳۲۰٬۰۰۰ باشد.",
+        "این قیمت فقط یک بار ۲۰٪ کاهش را نشان می‌دهد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    }
+  ]
+}
