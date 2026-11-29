@@ -1969,14 +1969,14 @@
       "questionType": "conceptual",
       "question": "<p dir=\"rtl\">دو مجموعهٔ A و B در مجموعهٔ مرجع U هیچ عضو مشترکی ندارند. کدام عبارت حتماً برابر مجموعهٔ تهی است؟</p>",
       "options": [
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span></span>",
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B</span></span>",
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B'</span></span>",
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span></span>"
+        "<span dir=\"rtl\">عضوهای A که در B نیستند؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span></span>",
+        "<span dir=\"rtl\">عضوهای A که در متمم B نیستند؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B′</span></span>",
+        "<span dir=\"rtl\">اشتراک A با متمم B؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B′</span></span>",
+        "<span dir=\"rtl\">اجتماع دو مجموعه؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span></span>"
       ],
-      "correctIndex": 2,
-      "correctAnswer": "3",
-      "solution": "<p dir=\"rtl\">چون A و B جدا از هم‌اند، [[LTR:A∩B=∅]]. همچنین [[LTR:A-B'=A∩(B')'=A∩B]]؛ بنابراین [[LTR:A-B'=∅]] نیز برقرار است.</p>",
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">چون A و B جدا از هم‌اند، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B=∅</span>. از طرفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B′=A∩(B′)′=A∩B</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B′=∅</span>.</p>",
       "conceptHint": "از رابطهٔ تفاضل و متمم استفاده کن.",
       "hints": [
         "از رابطهٔ تفاضل و متمم استفاده کن.",
@@ -1985,10 +1985,10 @@
       "conceptExplanation": "رابطهٔ تفاضل مجموعه‌ها با متمم و اشتراک در دو مجموعهٔ جدا از هم.",
       "commonMistake": "جایگزین کردن B به‌جای B′ در رابطهٔ تفاضل.",
       "optionFeedback": [
-        "ممکن است A عضو داشته باشد که در B نیست.",
-        "این همان فرضِ جدا از هم بودن است، اما گزینهٔ سوم هم باید بررسی شود.",
+        "اگر A عضو داشته باشد، این تفاضل می‌تواند ناتهی باشد.",
         "",
-        "اجتماع دو مجموعهٔ جدا لزوماً تهی نیست."
+        "در دو مجموعهٔ جدا از هم، این اشتراک برابر A است و لزوماً تهی نیست.",
+        "اجتماع دو مجموعهٔ جدا از هم لزوماً تهی نیست."
       ],
       "estimatedSeconds": 60,
       "masteryWeight": 1.3,
@@ -2020,9 +2020,9 @@
       "fingerprint": "exam-adapt-q2-season-01-044",
       "difficulty": 4,
       "questionType": "conceptual",
-      "question": "<p dir=\"rtl\">فرض کن [[LTR:A⊆B⊆U]] باشد. کدام مثال نشان می‌دهد گزارهٔ «اگر A′ نامتناهی باشد، آنگاه B′ نیز نامتناهی است» همیشه درست نیست؟</p>",
+      "question": "<p dir=\"rtl\">فرض کن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A⊆B⊆U</span> باشد. کدام انتخاب نشان می‌دهد گزارهٔ «اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A′</span> نامتناهی باشد، آنگاه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B′</span> نیز نامتناهی است» همیشه درست نیست؟</p>",
       "options": [
-        "<span dir=\"rtl\">[[LTR:U=N, A=مضرب‌های زوج طبیعی, B=N]]</span>",
+        "<span dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">U=N, A={2,4,6,…}, B=N</span></span>",
         "<span dir=\"rtl\">[[LTR:U=N, A={1}, B={1,2}]]</span>",
         "<span dir=\"rtl\">[[LTR:U=N, A=B={1,2,3}]]</span>",
         "<span dir=\"rtl\">[[LTR:U=N, A=N, B=N]]</span>"
