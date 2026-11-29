@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 35,
+  "totalQuestions": 44,
   "questions": [
     {
       "id": "q2-season-01-001",
@@ -1576,6 +1576,515 @@
       ],
       "estimatedSeconds": 60,
       "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-01-036",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-number-sets",
+      "skillName": "مجموعه‌های عددی",
+      "sourcePages": [
+        2,
+        2
+      ],
+      "bookPage": 2,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "integer-complement-natural",
+      "fingerprint": "exam-adapt-q2-season-01-036",
+      "difficulty": 2,
+      "questionType": "membership",
+      "question": "<p dir=\"rtl\">با فرض اینکه [[LTR:W]] مجموعهٔ اعداد حسابی و [[LTR:Z]] مجموعهٔ اعداد صحیح باشد، کدام عبارت نادرست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z-W⊆Q</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">N⊆Z</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z-W⊆N</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Z⊆R</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">مجموعهٔ [[LTR:Z-W]] شامل عددهای صحیح منفی است. این عددها گویا و حقیقی‌اند، اما طبیعی نیستند؛ پس گزینهٔ سوم نادرست است.</p>",
+      "conceptHint": "ابتدا اعضای [[LTR:Z-W]] را توصیف کن.",
+      "hints": [
+        "ابتدا اعضای [[LTR:Z-W]] را توصیف کن.",
+        "اعداد حسابی از صفر و اعداد طبیعی تشکیل می‌شوند؛ با حذف آن‌ها از صحیح‌ها، عددهای صحیح منفی باقی می‌مانند."
+      ],
+      "conceptExplanation": "رابطهٔ مجموعه‌های اعداد صحیح، حسابی، طبیعی، گویا و حقیقی.",
+      "commonMistake": "فراموش کردن اینکه [[LTR:Z-W]] شامل عددهای منفی است.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "آزمون VIP ماز، ریاضی دهم تجربی، ۱۷ مهر ۱۴۰۴",
+        "sourceType": "test-provider",
+        "sourceUrl": "https://dl.azmonvip.com/maze/17-mehr-404/10T-1a.pdf",
+        "reference": "سؤال ۷۱؛ رابطهٔ زیرمجموعه بودن میان مجموعه‌های عددی",
+        "adaptation": "ساختار سنجش رابطهٔ مجموعه‌های عددی بازطراحی شد؛ صورت سؤال و گزینه‌ها تازه‌اند."
+      }
+    },
+    {
+      "id": "q2-season-01-037",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        13,
+        13
+      ],
+      "bookPage": 13,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "membership-changes",
+      "fingerprint": "exam-adapt-q2-season-01-037",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک کلاس ۳۰ نفره، ۱۵ نفر عضو گروه فوتبال و ۱۸ نفر عضو گروه والیبال‌اند. پس از شروع ترم، ۴ نفر از اعضای مشترک فقط در والیبال می‌مانند و ۳ نفر از دانش‌آموزانی که عضو هیچ گروهی نبودند، فقط به فوتبال می‌پیوندند. اگر پس از این تغییرها، ۸۰٪ کلاس دقیقاً عضو یکی از دو گروه باشند، در ابتدا چند نفر عضو هر دو گروه بوده‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">فرض کن تعداد اعضای مشترک در ابتدا [[LTR:x]] باشد. پس ابتدا فقط فوتبال [[LTR:15-x]] و فقط والیبال [[LTR:18-x]] نفرند. بعد از تغییرها، فقط فوتبال [[LTR:18-x]] و فقط والیبال [[LTR:22-x]] نفر می‌شوند. طبق شرط، [[LTR:(18-x)+(22-x)=0.8×30]]؛ بنابراین [[LTR:40-2x=24]] و [[LTR:x=8]].</p>",
+      "conceptHint": "ابتدا تعداد افرادِ فقط در یک گروه را جداگانه بر حسب x بنویس.",
+      "hints": [
+        "ابتدا تعداد افرادِ فقط در یک گروه را جداگانه بر حسب x بنویس.",
+        "چهار نفر از اشتراک به «فقط والیبال» منتقل می‌شوند و سه نفر از بیرون، به «فقط فوتبال» اضافه می‌شوند."
+      ],
+      "conceptExplanation": "تحلیل تغییر عضویت دو مجموعه و استفاده از اصل شمول و عدم شمول.",
+      "commonMistake": "تغییر دادن تعداد کل اعضای هر گروه بدون تفکیک افراد مشترک و افراد خارج از هر دو گروه.",
+      "optionFeedback": [
+        "با x=6، تعداد افرادِ فقط در یک گروه ۲۸ می‌شود.",
+        "با x=7، این تعداد ۲۶ می‌شود.",
+        "",
+        "با x=9، این تعداد ۲۲ می‌شود."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
+        "sourceType": "test-provider",
+        "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
+        "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
+        "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+      }
+    },
+    {
+      "id": "q2-season-01-038",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l3",
+      "skill": "patterns-general-term",
+      "skillName": "جملهٔ عمومی",
+      "sourcePages": [
+        19,
+        19
+      ],
+      "bookPage": 19,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "triangular-dot-count",
+      "fingerprint": "exam-adapt-q2-season-01-038",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک الگوی نقطه‌ای، تعداد نقطه‌های شکل‌های اول تا پنجم به‌ترتیب [[LTR:1,3,6,10,15]] است. اگر در هر مرحله یک ردیف تازه به شکل افزوده شود، تعداد نقطه‌های شکل دوازدهم چند خواهد بود؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">66</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">72</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">78</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اختلاف جمله‌ها به‌ترتیب ۲، ۳، ۴، ۵ و ... است؛ پس جملهٔ nام برابر مجموع عددهای ۱ تا n است: [[LTR:t_n=n(n+1)/2]]. در نتیجه [[LTR:t_12=12×13/2=78]].</p>",
+      "conceptHint": "به اختلاف جمله‌های پیاپی توجه کن؛ این اختلاف‌ها هر بار یک واحد بیشتر می‌شوند.",
+      "hints": [
+        "به اختلاف جمله‌های پیاپی توجه کن؛ این اختلاف‌ها هر بار یک واحد بیشتر می‌شوند.",
+        "برای n ردیف، مجموع ۱+۲+…+n را محاسبه کن."
+      ],
+      "conceptExplanation": "تشخیص الگوی مثلثی و به‌دست‌آوردن جملهٔ عمومی آن.",
+      "commonMistake": "ادامه دادن اختلاف ثابت، با وجود آنکه اختلاف‌ها خودشان تغییر می‌کنند.",
+      "optionFeedback": [
+        "",
+        "این مقدار از فرمول با جایگذاری نادرست n به دست می‌آید.",
+        "",
+        "عدد نقطه‌ها باید با افزایش تعداد ردیف‌ها رشد کند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
+        "sourceType": "test-provider",
+        "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
+        "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
+        "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+      }
+    },
+    {
+      "id": "q2-season-01-039",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        23,
+        23
+      ],
+      "bookPage": 23,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "weekly-payment-threshold",
+      "fingerprint": "exam-adapt-q2-season-01-039",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دستمزد هفتگی کارآموز در هفتهٔ اول ۴۸۰ هزار تومان است و از هفتهٔ دوم، هر هفته ۳۵ هزار تومان به دستمزد هفتگی او اضافه می‌شود. در پایان کدام هفته، دستمزد هفتگی او برای نخستین بار به ۹۰۰ هزار تومان می‌رسد؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دستمزدها یک دنبالهٔ حسابی با جملهٔ اول ۴۸۰ و قدر نسبت ۳۵ هستند. بنابراین [[LTR:480+35(n-1)=900]]؛ پس [[LTR:35(n-1)=420]] و [[LTR:n-1=12]]، در نتیجه [[LTR:n=13]].</p>",
+      "conceptHint": "افزایش‌ها را از هفتهٔ دوم می‌شماریم؛ پس بین هفتهٔ اول و هفتهٔ n، تعداد افزایش‌ها n−1 است.",
+      "hints": [
+        "افزایش‌ها را از هفتهٔ دوم می‌شماریم؛ پس بین هفتهٔ اول و هفتهٔ n، تعداد افزایش‌ها n−1 است.",
+        "معادلهٔ [[LTR:480+35(n-1)=900]] را حل کن."
+      ],
+      "conceptExplanation": "مدل‌سازی افزایش ثابت دستمزد با دنبالهٔ حسابی و یافتن شمارهٔ جمله.",
+      "commonMistake": "شمردن ۱۳ افزایش به‌جای ۱۲ افزایش.",
+      "optionFeedback": [
+        "هفتهٔ ۱۲ هنوز به ۹۰۰ هزار تومان نمی‌رسد.",
+        "",
+        "یک افزایش اضافه در نظر گرفته‌ای.",
+        "دو افزایش اضافه شمرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
+        "sourceType": "test-provider",
+        "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
+        "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
+        "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+      }
+    },
+    {
+      "id": "q2-season-01-040",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l4",
+      "skill": "seq-arithmetic",
+      "skillName": "دنبالهٔ حسابی",
+      "sourcePages": [
+        22,
+        22
+      ],
+      "bookPage": 22,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "arithmetic-term-difference",
+      "fingerprint": "exam-adapt-q2-season-01-040",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در یک دنبالهٔ حسابی، جملهٔ دهم ۲۰ واحد از جملهٔ ششم بزرگ‌تر است. جملهٔ بیست‌ودوم چند واحد از جملهٔ پانزدهم بزرگ‌تر است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از [[LTR:t_10-t_6=4d=20]] نتیجه می‌شود [[LTR:d=5]]. اختلاف جملهٔ بیست‌ودوم و پانزدهم برابر [[LTR:t_22-t_15=7d=7×5=35]] است.</p>",
+      "conceptHint": "اختلاف دو جملهٔ دنبالهٔ حسابی فقط به اختلاف شمارهٔ جمله‌ها و قدر نسبت وابسته است.",
+      "hints": [
+        "اختلاف دو جملهٔ دنبالهٔ حسابی فقط به اختلاف شمارهٔ جمله‌ها و قدر نسبت وابسته است.",
+        "ابتدا d را از فاصلهٔ ۱۰ و ۶ پیدا کن؛ سپس فاصلهٔ ۲۲ و ۱۵ را در آن ضرب کن."
+      ],
+      "conceptExplanation": "استفاده از تفاضل دو جملهٔ غیرمتوالی برای یافتن اختلاف جمله‌های دیگر.",
+      "commonMistake": "استفاده از قدر نسبت ۲۰ به‌جای تقسیم آن بر تعداد فاصله‌ها.",
+      "optionFeedback": [
+        "",
+        "اختلاف شماره‌ها ۷ است، پس ۷d را حساب کن.",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
+        "sourceType": "test-provider",
+        "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
+        "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
+        "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+      }
+    },
+    {
+      "id": "q2-season-01-041",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-inclusion-exclusion",
+      "skillName": "اجتماع و اشتراک",
+      "sourcePages": [
+        13,
+        13
+      ],
+      "bookPage": 13,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "union-complement-from-difference",
+      "fingerprint": "exam-adapt-q2-season-01-041",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع U دارای ۱۲۰ عضو است. اگر [[LTR:n(A')=75]]، [[LTR:n(B)=34]] و [[LTR:n(B-A)=26]] باشد، تعداد اعضای [[LTR:A'∪B']] چند است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">104</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">108</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">112</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">114</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از [[LTR:n(U)=120]] و [[LTR:n(A')=75]] داریم [[LTR:n(A)=45]]. چون [[LTR:n(B-A)=26]] است، تعداد اعضای اشتراک [[LTR:n(A∩B)=34-26=8]] خواهد بود. طبق قانون دمورگان، [[LTR:A'∪B'=(A∩B)']]؛ پس [[LTR:n(A'∪B')=120-8=112]].</p>",
+      "conceptHint": "ابتدا از تعداد U و A′، تعداد A را به دست آور.",
+      "hints": [
+        "ابتدا از تعداد U و A′، تعداد A را به دست آور.",
+        "تعداد اعضای B−A را از n(B) کم کن تا اشتراک پیدا شود؛ سپس از قانون دمورگان استفاده کن."
+      ],
+      "conceptExplanation": "ترکیب متمم، تفاضل مجموعه‌ها، اشتراک و قانون دمورگان.",
+      "commonMistake": "اشتباه گرفتن B−A با اشتراک A و B.",
+      "optionFeedback": [
+        "",
+        "تعداد اعضای A′ را مستقیماً پاسخ گرفته‌ای.",
+        "",
+        "برای اجتماع متمم‌ها باید تعداد اشتراک را از U کم کنی."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "گاج پیشرفته، ریاضی دهم فرمول بیست، آزمون فصل اول",
+        "sourceType": "publisher-exam-bank",
+        "sourceUrl": "https://ketablive.com/wp-content/uploads/2025/11/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%A8%DB%8C%D8%B3%D8%AA-20-%DA%AF%D8%A7%D8%AC-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87.pdf",
+        "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
+        "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
+      }
+    },
+    {
+      "id": "q2-season-01-042",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l1",
+      "skill": "sets-intervals",
+      "skillName": "بازه‌ها",
+      "sourcePages": [
+        10,
+        10
+      ],
+      "bookPage": 10,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "two-piece-interval-complement",
+      "fingerprint": "exam-adapt-q2-season-01-042",
+      "difficulty": 3,
+      "questionType": "interval",
+      "question": "<p dir=\"rtl\">مجموعهٔ مرجع اعداد حقیقی است و [[LTR:A=[-4,2)∪(5,+∞)]] تعریف شده است. متمم A کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-4)∪[2,5]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-4]∪[2,5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,2)∪(5,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-4)∪(2,5)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">متمم شامل عددهای حقیقی بیرون از دو بازهٔ A است. چون ۴- در A هست، در متمم نیست؛ چون ۲ در A نیست، در متمم هست. عدد ۵ نیز در A نیست، پس در متمم حضور دارد. بنابراین [[LTR:A'=(-∞,-4)∪[2,5]]].</p>",
+      "conceptHint": "محور را به سه بخشِ بیرون بازهٔ اول، فاصلهٔ بین دو بازه، و بازهٔ دوم تقسیم کن.",
+      "hints": [
+        "محور را به سه بخشِ بیرون بازهٔ اول، فاصلهٔ بین دو بازه، و بازهٔ دوم تقسیم کن.",
+        "هر نقطهٔ مرزی را جدا بررسی کن: ۴- شامل، ۲ شامل نیست، ۵ شامل نیست."
+      ],
+      "conceptExplanation": "متمم اجتماع دو بازه و بررسی جداگانهٔ کران‌ها.",
+      "commonMistake": "قرار دادن کران‌های باز و بسته در جای نادرست هنگام گرفتن متمم.",
+      "optionFeedback": [
+        "",
+        "کران ۴- در A است؛ پس در متمم نمی‌آید.",
+        "این خود A است، نه متمم آن.",
+        "کران ۲ در A نیست و باید در متمم باشد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "گاج پیشرفته، ریاضی دهم فرمول بیست، آزمون فصل اول",
+        "sourceType": "publisher-exam-bank",
+        "sourceUrl": "https://ketablive.com/wp-content/uploads/2025/11/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%A8%DB%8C%D8%B3%D8%AA-20-%DA%AF%D8%A7%D8%AC-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87.pdf",
+        "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
+        "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
+      }
+    },
+    {
+      "id": "q2-season-01-043",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        11,
+        11
+      ],
+      "bookPage": 11,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "disjoint-set-difference-complement",
+      "fingerprint": "exam-adapt-q2-season-01-043",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">دو مجموعهٔ A و B در مجموعهٔ مرجع U هیچ عضو مشترکی ندارند. کدام عبارت حتماً برابر مجموعهٔ تهی است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A-B'</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">چون A و B جدا از هم‌اند، [[LTR:A∩B=∅]]. همچنین [[LTR:A-B'=A∩(B')'=A∩B]]؛ بنابراین [[LTR:A-B'=∅]] نیز برقرار است.</p>",
+      "conceptHint": "از رابطهٔ تفاضل و متمم استفاده کن.",
+      "hints": [
+        "از رابطهٔ تفاضل و متمم استفاده کن.",
+        "[[LTR:A-B=A∩B']] است؛ این بار تفاضل A از متمم B را به اشتراک تبدیل کن."
+      ],
+      "conceptExplanation": "رابطهٔ تفاضل مجموعه‌ها با متمم و اشتراک در دو مجموعهٔ جدا از هم.",
+      "commonMistake": "جایگزین کردن B به‌جای B′ در رابطهٔ تفاضل.",
+      "optionFeedback": [
+        "ممکن است A عضو داشته باشد که در B نیست.",
+        "این همان فرضِ جدا از هم بودن است، اما گزینهٔ سوم هم باید بررسی شود.",
+        "",
+        "اجتماع دو مجموعهٔ جدا لزوماً تهی نیست."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "جزوهٔ چالشی ریاضی دهم فرزانگان ۲ تهران، ارجاع‌شده در ویدیوی آموزشی ۹ نوامبر ۲۰۲۳",
+        "sourceType": "school-handout-reference",
+        "sourceUrl": "https://www.youtube.com/watch?v=bYqYfjvbInw",
+        "reference": "شرح ویدیو، تمرین‌های مفهومی و چالشی مجموعه‌ها از جزوهٔ فرزانگان ۲ تهران را معرفی می‌کند.",
+        "adaptation": "فقط از سطح و جنس استدلال مجموعه‌ای الهام گرفته شد؛ این سؤال، بازنویسی یا ادعای نقل از جزوه نیست."
+      }
+    },
+    {
+      "id": "q2-season-01-044",
+      "chapterId": "ch1",
+      "sectionId": "ch1-l2",
+      "skill": "sets-complement",
+      "skillName": "متمم یک مجموعه",
+      "sourcePages": [
+        11,
+        11
+      ],
+      "bookPage": 11,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "reverse-complement-infinite-implication",
+      "fingerprint": "exam-adapt-q2-season-01-044",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">فرض کن [[LTR:A⊆B⊆U]] باشد. کدام مثال نشان می‌دهد گزارهٔ «اگر A′ نامتناهی باشد، آنگاه B′ نیز نامتناهی است» همیشه درست نیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\">[[LTR:U=N, A=مضرب‌های زوج طبیعی, B=N]]</span>",
+        "<span dir=\"rtl\">[[LTR:U=N, A={1}, B={1,2}]]</span>",
+        "<span dir=\"rtl\">[[LTR:U=N, A=B={1,2,3}]]</span>",
+        "<span dir=\"rtl\">[[LTR:U=N, A=N, B=N]]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">در گزینهٔ اول [[LTR:A⊆B]] برقرار است و [[LTR:A']] شامل عددهای طبیعی فرد است، پس نامتناهی است؛ اما [[LTR:B'=∅]] و متناهی است. بنابراین این مثال، نادرستی گزارهٔ داده‌شده را نشان می‌دهد.</p>",
+      "conceptHint": "برای رد کردن یک گزارهٔ همیشگی، کافی است یک مثال نقض بسازی.",
+      "hints": [
+        "برای رد کردن یک گزارهٔ همیشگی، کافی است یک مثال نقض بسازی.",
+        "یک A نامتناهیِ کوچک‌تر از B انتخاب کن که متمم B تهی باشد."
+      ],
+      "conceptExplanation": "بررسی عکس یک گزارهٔ مربوط به نامتناهی بودن متمم‌ها با ساخت مثال نقض.",
+      "commonMistake": "فرض گرفتن اینکه هر رابطهٔ درست، عکسش نیز درست است.",
+      "optionFeedback": [
+        "این گزینه مثال نقض مناسبی است: A′ نامتناهی ولی B′ تهی است.",
+        "در این گزینه هر دو متمم نامتناهی‌اند.",
+        "در این گزینه هر دو مجموعه محدودند و شرایط گزاره را نقض نمی‌کند.",
+        "در این حالت A′ و B′ هر دو تهی‌اند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "sourceType": "exam-inspired-original",
+      "examProvenance": {
+        "sourceName": "گاج پیشرفته، ریاضی دهم فرمول بیست، آزمون فصل اول",
+        "sourceType": "publisher-exam-bank",
+        "sourceUrl": "https://ketablive.com/wp-content/uploads/2025/11/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%A8%DB%8C%D8%B3%D8%AA-20-%DA%AF%D8%A7%D8%AC-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87.pdf",
+        "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
+        "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
+      }
     }
-  ]
+  ],
+  "examInspiredQuestions": 9,
+  "examSources": [
+    {
+      "sourceName": "آزمون VIP ماز، ریاضی دهم تجربی، ۱۷ مهر ۱۴۰۴",
+      "sourceType": "test-provider",
+      "sourceUrl": "https://dl.azmonvip.com/maze/17-mehr-404/10T-1a.pdf",
+      "reference": "سؤال ۷۱؛ رابطهٔ زیرمجموعه بودن میان مجموعه‌های عددی",
+      "adaptation": "ساختار سنجش رابطهٔ مجموعه‌های عددی بازطراحی شد؛ صورت سؤال و گزینه‌ها تازه‌اند."
+    },
+    {
+      "sourceName": "کانون فرهنگی آموزش، پروژهٔ ۲، آزمون ۲۱ آبان ۱۴۰۰، ریاضی اختصاصی دهم",
+      "sourceType": "test-provider",
+      "sourceUrl": "https://abadgaranedu.ir/wp-content/uploads/2021/11/kanoon-Sal10-Riazi-21Aban1400-konkur.in_.pdf",
+      "reference": "سؤال‌های ۵۲ تا ۵۴ و ۶۶ تا ۶۷؛ مسئلهٔ تغییر عضویت، الگوی نقطه‌ای و دنبالهٔ حسابی",
+      "adaptation": "ایدهٔ آموزشی و مهارت حل استخراج شد؛ داده‌ها، زمینه، متن و گزینه‌ها از نو طراحی شدند."
+    },
+    {
+      "sourceName": "گاج پیشرفته، ریاضی دهم فرمول بیست، آزمون فصل اول",
+      "sourceType": "publisher-exam-bank",
+      "sourceUrl": "https://ketablive.com/wp-content/uploads/2025/11/%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B1%D9%85%D9%88%D9%84-%D8%A8%DB%8C%D8%B3%D8%AA-20-%DA%AF%D8%A7%D8%AC-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87.pdf",
+      "reference": "آزمون فصل اول؛ سؤال‌های ۲، ۳ و ۵؛ مکمل بازه، شمول و عدم شمول و استدلال دربارهٔ متمم‌ها",
+      "adaptation": "مهارت ترکیب چند مفهوم در یک مسئله استفاده شد؛ اعداد، مجموعه‌ها و صورت‌بندی جدید هستند."
+    },
+    {
+      "sourceName": "جزوهٔ چالشی ریاضی دهم فرزانگان ۲ تهران، ارجاع‌شده در ویدیوی آموزشی ۹ نوامبر ۲۰۲۳",
+      "sourceType": "school-handout-reference",
+      "sourceUrl": "https://www.youtube.com/watch?v=bYqYfjvbInw",
+      "reference": "شرح ویدیو، تمرین‌های مفهومی و چالشی مجموعه‌ها از جزوهٔ فرزانگان ۲ تهران را معرفی می‌کند.",
+      "adaptation": "فقط از سطح و جنس استدلال مجموعه‌ای الهام گرفته شد؛ این سؤال، بازنویسی یا ادعای نقل از جزوه نیست."
+    }
+  ],
+  "lastReviewedAt": "2026-11-29"
 }
