@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 35,
+  "totalQuestions": 43,
   "questions": [
     {
       "id": "q2-season-03-001",
@@ -1576,9 +1576,369 @@
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-036",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 49,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "negative-sign-exponent-order-error",
+      "fingerprint": "s3-exp-laws-negative-sign-vs-parentheses-square",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز می‌گوید چون توان ۲ است، هر دو عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−3)²</span> برابر ۹ می‌شوند. کدام ارزیابی درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²=−9 و (−3)²=9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²=9 و (−3)²=−9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²=(−3)²=9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²=(−3)²=−9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">توان قبل از علامت منفیِ بیرون پرانتز اعمال می‌شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3²=−(3²)=−9</span>؛ اما در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−3)²</span> پایه منفی داخل پرانتز است، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> .</p>",
+      "conceptHint": "به محل پرانتز و علامت منفی توجه کن.",
+      "hints": [
+        "در عبارت اول علامت منفی بیرون از توان است.",
+        "ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3²=9</span> را حساب کن؛ در عبارت دوم پایهٔ توان خودِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span> است."
+      ],
+      "conceptExplanation": "تمایز پایهٔ منفی داخل پرانتز با علامت منفی بیرون از توان",
+      "commonMistake": "فرض اینکه هر علامت منفی کنار پایه با توان زوج حذف می‌شود.",
+      "optionFeedback": [
+        "درست؛ توان به ۳ اعمال می‌شود و منفی بیرون باقی می‌ماند.",
+        "علامت دو عبارت را جابه‌جا کرده‌ای.",
+        "منفی بیرون توان را با پایهٔ داخل پرانتز یکی گرفته‌ای.",
+        "هر دو عبارت را منفی فرض کرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-037",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "counterexample-root-of-sum",
+      "fingerprint": "s3-roots-simplify-counterexample-root-sum-not-sum-roots",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام مثال، نادرستی رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(a+b)=√a+√b</span> را برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a,b≥0</span> نشان می‌دهد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=9,b=16: √25=5 ولی 3+4=7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=9,b=16: √25=7 ولی 3+4=5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=9,b=16: √25=5 و 3+4=5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=4,b=0: √4=2 و 2+0=2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">در گزینهٔ اول، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(9+16)=√25=5</span>، ولی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√9+√16=3+4=7</span>؛ دو طرف برابر نیستند، پس این یک مثال نقض است.</p>",
+      "conceptHint": "یک مثال نقض کافی است؛ دو طرف رابطه را جداگانه محاسبه کن.",
+      "hints": [
+        "برای مثال نقض، دو عدد نامنفی انتخاب کن و دو طرف را جدا حساب کن.",
+        "با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>، رادیکالِ جمع برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> است اما جمع ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> می‌شود."
+      ],
+      "conceptExplanation": "ساده‌سازی رادیکال‌ها و تشخیص اینکه ریشهٔ جمع با جمع ریشه‌ها برابر نیست",
+      "commonMistake": "توزیع ریشه بر جمع، مانند توزیع توان روی جمع.",
+      "optionFeedback": [
+        "درست؛ دو مقدار ۵ و ۷ برابر نیستند.",
+        "محاسبهٔ دو طرف را برعکس نوشته‌ای.",
+        "این مثال تساوی را برقرار می‌کند، پس نقض نیست.",
+        "این مثال هم تساوی را برقرار می‌کند."
+      ],
+      "estimatedSeconds": 65,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-038",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "nested-roots-order-reciprocal-exponents",
+      "fingerprint": "s3-roots-nth-nested-cube-fourth-root-sum-4096",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(∛4096)+∛(⁴√4096</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4096=2¹²</span>، ریشهٔ سوم آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> و ریشهٔ چهارمِ ۱۶ برابر ۲ است. در عبارت دوم، ریشهٔ چهارم ۴۰۹۶ برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2³=8</span> و ریشهٔ سوم ۸ برابر ۲ است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2+2=4</span> .</p>",
+      "conceptHint": "عدد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4096</span> را به توان ۲ تبدیل کن و ریشه‌ها را مرحله‌به‌مرحله اعمال کن.",
+      "hints": [
+        "۴۰۹۶ را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2¹²</span> بنویس.",
+        "ریشهٔ سوم ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> می‌شود؛ ریشهٔ چهارمِ ۱۶ برابر ۲ است. ترتیب دوم هم به ۲ می‌رسد."
+      ],
+      "conceptExplanation": "ترکیب ریشه‌های سوم و چهارم و تحلیل توان‌های یک پایه",
+      "commonMistake": "جمع کردن فرجه‌ها یا جابه‌جایی ریشه و توان بدون اعمال مرحله‌ای.",
+      "optionFeedback": [
+        "درست؛ هر دو عبارت ریشه‌ای برابر ۲ می‌شوند.",
+        "فقط یکی از دو عبارت را حساب کرده‌ای.",
+        "فرجه‌ها را به‌جای توان‌ها ترکیب کرده‌ای.",
+        "ریشه‌ها را به‌جای توان‌های معکوس اعمال کرده‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-039",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 61,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "fractional-exponent-order-base-between-zero-one",
+      "fingerprint": "s3-exp-rational-order-negative-one-third-one-third-two-thirds",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0&lt;a&lt;1</span> باشد، کدام ترتیب درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)&gt;a^(1/3)&gt;a^(2/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(2/3)&gt;a^(1/3)&gt;a^(−1/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(−1/3)&gt;a^(2/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)&gt;a^(2/3)&gt;a^(1/3)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0&lt;a&lt;1</span>، توان منفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)</span> بزرگ‌تر از ۱ است. برای توان‌های مثبت، با افزایش توان مقدار کم می‌شود؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(2/3</span> . در نتیجه ترتیب گزینهٔ اول.</p>",
+      "conceptHint": "وقتی پایه بین صفر و یک است، افزایش توان مقدار را کاهش می‌دهد.",
+      "hints": [
+        "توان منفی را معکوس کن؛ این مقدار از ۱ بزرگ‌تر می‌شود.",
+        "برای توان‌های مثبت، چون پایه کمتر از ۱ است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(2/3</span> ."
+      ],
+      "conceptExplanation": "مقایسهٔ توان‌های گویا برای پایه‌های بین صفر و یک و توان منفی",
+      "commonMistake": "به‌کار بردن قانون افزایش توان برای پایهٔ بزرگ‌تر از یک در بازهٔ ۰ تا ۱.",
+      "optionFeedback": [
+        "درست؛ توان منفی از ۱ بزرگ‌تر و توان‌های مثبت با افزایش فرجه کاهش می‌یابند.",
+        "ترتیب را برعکس گرفته‌ای.",
+        "توان منفی را در جای درست قرار نداده‌ای.",
+        "توان‌های مثبت را اشتباه مرتب کرده‌ای."
+      ],
+      "estimatedSeconds": 65,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-040",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات عبارت‌های جبری",
+      "sourcePages": [
+        63,
+        68
+      ],
+      "bookPage": 66,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rectangle-area-difference-of-squares-reverse",
+      "fingerprint": "s3-poly-ops-rectangle-area-x-plus3-minus3",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">مستطیلی طول و عرض <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+3)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)</span> سانتی‌متر دارد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span> است. اگر مساحت آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40cm²</span> باشد، محیط مستطیل چند سانتی‌متر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">28</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+3)(x−3)=x²−9=40</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=7</span> . اضلاع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> هستند؛ محیط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2(10+4)=28</span> سانتی‌متر.</p>",
+      "conceptHint": "از اتحاد تفاضل دو مربع برای تبدیل مساحت به معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> استفاده کن.",
+      "hints": [
+        "مساحت را با اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+3)(x−3)=x²−9</span> ساده کن.",
+        "از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span> مقدار x را مشخص می‌کند؛ سپس محیط را بساز."
+      ],
+      "conceptExplanation": "مدل‌سازی مساحت مستطیل با عبارت‌های جبری، اتحاد تفاضل مربع‌ها و بازگشت به محیط",
+      "commonMistake": "حل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و انتخاب ریشهٔ منفی با وجود شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span> .",
+      "optionFeedback": [
+        "محیط را با جمع اضلاع اشتباه محاسبه کرده‌ای.",
+        "درست؛ اضلاع ۱۰ و ۴ هستند.",
+        "مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span> را به‌جای محیط یا فقط یک ضلع را گزارش کرده‌ای.",
+        "دو برابر طول یا عرض را بدون جمع هر دو حساب کرده‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-041",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات عبارت‌های جبری",
+      "sourcePages": [
+        63,
+        68
+      ],
+      "bookPage": 66,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "difference-of-squares-recover-sum",
+      "fingerprint": "s3-poly-ops-difference-square-recover-sum-x-y",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y=5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²=45</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²=(x−y)(x+y</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45=5(x+y</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=9</span> .</p>",
+      "conceptHint": "عبارتِ مربع‌ها را به حاصل‌ضرب دو عبارت تبدیل کن.",
+      "hints": [
+        "اتحاد تفاضل مربع‌ها را به کار ببر.",
+        "عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y</span> برابر ۵ است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45÷5</span> را حساب کن."
+      ],
+      "conceptExplanation": "استفادهٔ وارونه از اتحاد تفاضل مربع‌ها برای بازیابی مجموع",
+      "commonMistake": "تقسیم بر مقدار x یا y به‌جای عامل تفاضل.",
+      "optionFeedback": [
+        "حاصل تقسیم را کم کرده‌ای.",
+        "۸ به دست نمی‌آید.",
+        "درست؛ ۴۵÷۵=۹.",
+        "عامل ۵ را به‌جای مجموع گرفته‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-042",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        63,
+        68
+      ],
+      "bookPage": 67,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "cube-difference-expansion-missing-middle-terms",
+      "fingerprint": "s3-identities-cube-difference-expand-error-analysis",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموزی برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2x−3)³</span> فقط جمله‌های اول و آخر را مکعب کرده و نوشته <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³−27</span> . کدام بسط درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³−36x²+54x−27</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³−27</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³−12x²+18x−27</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³+36x²+54x−27</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−b)³=a³−3a²b+3ab²−b³</span> با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=3</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8x³−36x²+54x−27</span> . دو جملهٔ میانی از بسط حذف نمی‌شوند.</p>",
+      "conceptHint": "بسط مکعب تفاضل چهار جمله دارد.",
+      "hints": [
+        "از اتحاد مکعب تفاضل استفاده کن؛ دو جملهٔ میانی را حذف نکن.",
+        "با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=3</span>، جمله‌های میانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−36x²</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">+54x</span> می‌شوند."
+      ],
+      "conceptExplanation": "بسط اتحاد مکعب تفاضل و تشخیص حذف جمله‌های میانی",
+      "commonMistake": "مکعب کردن جداگانهٔ دو جمله و نادیده گرفتن جمله‌های میانی.",
+      "optionFeedback": [
+        "درست؛ هر چهار جملهٔ بسط حضور دارند.",
+        "جمله‌های میانی را حذف کرده‌ای.",
+        "ضریب‌های جمله‌های میانی را اشتباه گرفته‌ای.",
+        "علامت جملهٔ دوم را مثبت گرفته‌ای."
+      ],
+      "estimatedSeconds": 65,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-043",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        63,
+        68
+      ],
+      "bookPage": 67,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "sum-cubes-from-sum-and-product",
+      "fingerprint": "s3-identities-sum-cubes-from-sum-product-5-6",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b=5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ab=6</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³+b³</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">65</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">125</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³+b³=(a+b)³−3ab(a+b</span> استفاده می‌کنیم. جای‌گذاری: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5³−3×6×5=125−90=35</span> .</p>",
+      "conceptHint": "مجموع مکعب‌ها را با مجموع و حاصل‌ضرب دو عدد بیان کن.",
+      "hints": [
+        "از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³+b³=(a+b)³−3ab(a+b</span> استفاده کن.",
+        "۵³=۱۲۵ و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×6×5=90</span>؛ تفاضل را بگیر."
+      ],
+      "conceptExplanation": "ترکیب اتحاد مجموع مکعب‌ها با داده‌های مجموع و حاصل‌ضرب",
+      "commonMistake": "جایگزین کردن حاصل‌ضرب با مجموع مربع‌ها یا حذف ضریب ۳.",
+      "optionFeedback": [
+        "درست؛ ۱۲۵−۹۰=۳۵.",
+        "ضریب ۳ یا حاصل‌ضرب را اشتباه حساب کرده‌ای.",
+        "فقط مجموع را به توان سه رسانده‌ای.",
+        "محاسبهٔ حاصل‌ضرب یا تفاضل ناقص است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
-  "examInspiredQuestions": 10,
+  "examInspiredQuestions": 14,
   "examSources": [
     {
       "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
@@ -1607,6 +1967,58 @@
       "sourceUrl": "https://dyavari.com/questions/t10-riazi-f3-s-1/",
       "reference": "صفحهٔ مجموعه ۱۳ سؤال فصل ۳ از کنکورهای ۱۳۹۸ تا ۱۴۰۲؛ دانلود PDF به‌صورت application/octet-stream بود و سؤال‌های منفرد استخراج نشدند.",
       "adaptation": "فقط مجموعهٔ آزمون به‌عنوان زمینهٔ سبک ثبت شد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "1xAi — نمونه‌سؤال فصل ۳ ریاضی دهم (توان‌های گویا و عبارت‌های جبری)",
+      "sourceType": "exam-provider-ai-sample",
+      "sourceYear": "نامشخص؛ صفحه در 2026-11-30 بررسی شد",
+      "sourceUrl": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-3",
+      "reference": "صفحه ۱۲ نمونهٔ چهارگزینه‌ای و ۳ سؤال کنکور تجربی را اعلام می‌کند؛ نمونه‌های قابل مشاهده شامل شمارش جواب‌های ریشهٔ زوج/فرد، محاسبهٔ توان‌های گویا، گویا کردن مخرج ریشهٔ سوم و اتحاد مزدوج است.",
+      "adaptation": "q038 از محاسبهٔ توان‌های ریشه‌ای برای مقایسهٔ دو ترتیبِ ریشه‌گیری گسترش یافت؛ ساختار و داده‌ها جدیدند.",
+      "adaptedQuestionIds": [
+        "q2-season-03-038"
+      ]
+    },
+    {
+      "sourceName": "آموزش ملی — جزوه/تمرین فصل ۳ ریاضی دهم، مهرداد کشاورز",
+      "sourceType": "exam-preparation-packet",
+      "sourceYear": "نامشخص؛ متن PDF عبارت «۹۵» دارد اما سال دقیق تأیید نشد",
+      "sourceUrl": "https://amoozeshmelli.com/wp-content/uploads/2023/05/wp-jozve-TS-10-riazi1-moshtarak-f3-koli.pdf",
+      "reference": "PDF فصل ۳ شامل نکات ریشه و توان، مقایسهٔ ریشه‌ها، و سؤال ۸ دربارهٔ مقایسهٔ ریشهٔ سوم a با خود a برای حالت‌های مثبت و منفی است.",
+      "adaptation": "منبع برای مرور الگوهای امتحانی مقایسهٔ ریشه و توان استفاده شد؛ q039 مقایسهٔ سه توان گویا برای 0<a<1 را با ترتیب متفاوت می‌سنجد.",
+      "adaptedQuestionIds": [
+        "q2-season-03-039"
+      ]
+    },
+    {
+      "sourceName": "یادستان — آزمون نوبت اول ریاضی دهم (۲۷ سؤال، فصل‌های ۱ تا ۳)",
+      "sourceType": "exam-provider-mock",
+      "sourceYear": "نامشخص؛ صفحهٔ آنلاین بدون سال آزمون",
+      "sourceUrl": "https://yaadestan.com/school/math-10/nobat-1",
+      "reference": "سؤال ۲۵ بسط مکعب تفاضل، سؤال ۲۶ اتحاد تفاضل مکعب‌ها با دادهٔ a−b و ab، و سؤال ۲۷ گویا کردن مخرج را پوشش می‌دهند.",
+      "adaptation": "q042 از بسط مکعب تفاضل برای تشخیص حذف جمله‌های میانی استفاده می‌کند؛ q043 به اتحاد مجموع مکعب‌ها و داده‌های a+b و ab تغییر یافته است. متن/اعداد/گزینه‌ها کپی نشده‌اند.",
+      "adaptedQuestionIds": [
+        "q2-season-03-042",
+        "q2-season-03-043"
+      ]
+    },
+    {
+      "sourceName": "دکتر درس — آزمون فصل سوم ریاضی دهم",
+      "sourceType": "exam-provider-online-test",
+      "sourceYear": "نامشخص",
+      "sourceUrl": "https://drdars.ir/tests/fasl3-riazi10/",
+      "reference": "صفحهٔ آزمون آنلاین ۲۰ سؤال/۴۰ دقیقه را برای ریشه و توان، ریشهٔ nام، توان‌های گویا و عبارت‌های جبری با پاسخ تشریحی معرفی می‌کند؛ محتوای سؤال‌ها gated است.",
+      "adaptation": "برای تنوع پوشش فصل و زمان‌گذاری استفاده شد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "آکو — مجموعهٔ ۱۱۳ تست فصل ۳ ریاضی دهم",
+      "sourceType": "exam-provider-test-bank",
+      "sourceYear": "نامشخص",
+      "sourceUrl": "https://akoedu.ir/nemoone-soal/113%D8%AA%D8%B3%D8%AA-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B5%D9%84-%D8%B3%D9%87/",
+      "reference": "صفحه، ۱۱۳ تست فصل سوم با فایل PDF و پاسخ تشریحی را معرفی می‌کند؛ متن نمونهٔ سؤال‌ها در صفحه قابل استخراج نبود.",
+      "adaptation": "فقط برای شناسایی سطح و حجم آزمون‌های فصل ۳ استفاده شد؛ سؤال مشخصی به آن نسبت داده نشده.",
       "adaptedQuestionIds": []
     }
   ],
