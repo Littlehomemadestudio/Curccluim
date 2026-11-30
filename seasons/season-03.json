@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 10,
+  "totalQuestions": 19,
   "questions": [
     {
       "id": "q2-season-03-001",
@@ -443,6 +443,411 @@
       ],
       "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
       "commonMistake": "اشتباه گرفتن ریشهٔ سوم با ریشهٔ دوم.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-03-011",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "fourth-root-negative-power",
+      "fingerprint": "s3-roots-nth-fourth-root-negative-power",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√((-3)⁴</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">توان چهارم ۸۱ می‌شود؛ ریشهٔ چهارم اصلی آن ۳ است.</p>",
+      "conceptHint": "توان چهارمِ −۳ را حساب کن.",
+      "hints": [
+        "توان چهارمِ −۳ را حساب کن.",
+        "ریشهٔ زوج اصلی نامنفی است."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "انتخاب ریشهٔ منفی.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-012",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "odd-even-root-existence",
+      "fingerprint": "s3-roots-nth-odd-even-root-existence",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام زوج پاسخ درستِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64</span> در اعداد حقیقی است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2 ؛ ریشهٔ حقیقی ندارد</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2 ؛ −2</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2 ؛ ریشهٔ حقیقی ندارد</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ریشهٔ حقیقی ندارد ؛ −2</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ریشهٔ پنجمِ منفی وجود دارد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)=−2</span>؛ ریشهٔ ششمِ عدد منفی در حقیقی‌ها وجود ندارد.</p>",
+      "conceptHint": "زوج و فرد بودن درجهٔ ریشه را بررسی کن.",
+      "hints": [
+        "زوج و فرد بودن درجهٔ ریشه را بررسی کن.",
+        "درجهٔ فرد ریشهٔ منفی را می‌پذیرد؛ درجهٔ زوج نه."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "یکسان دانستن ریشه‌های زوج و فرد.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-013",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "fourth-root-equation-branch",
+      "fingerprint": "s3-roots-nth-fourth-root-equation-branch",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(x⁴)=x+2</span> در اعداد حقیقی چه جواب‌هایی دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">جواب ندارد</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(x⁴)=|x</span>، برای x≥0 معادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=x+2</span> ناممکن است. برای x<0، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−x=x+2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span>؛ این جواب شرط را دارد.</p>",
+      "conceptHint": "ریشهٔ چهارم x⁴ برابر قدرمطلق x است.",
+      "hints": [
+        "ریشهٔ چهارم x⁴ برابر قدرمطلق x است.",
+        "دو حالت x≥۰ و x<۰ را جدا حل کن."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "فرض کردن ریشهٔ چهارم x⁴ همیشه x است.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-014",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "even-root-negative-domain",
+      "fingerprint": "s3-roots-nth-even-root-negative-domain",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">کدام پاسخ برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(−16</span> در مجموعهٔ اعداد حقیقی درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "تعریف‌نشده در حقیقی‌ها",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−4</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">عدد منفی ریشهٔ زوج در حقیقی‌ها ندارد؛ بنابراین این عبارت تعریف نشده است.</p>",
+      "conceptHint": "درجهٔ ریشه زوج است.",
+      "hints": [
+        "درجهٔ ریشه زوج است.",
+        "عدد زیر رادیکال منفی است؛ جواب حقیقی ندارد."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "در نظر گرفتن ریشهٔ زوجِ عدد منفی.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-015",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "even-root-principal-negative-a",
+      "fingerprint": "s3-roots-nth-even-root-principal-negative-a",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a<0</span> و n زوج باشد، کدام رابطه همواره درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ⁿ√(aⁿ)=−a</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ⁿ√(aⁿ)=a</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ⁿ√(aⁿ)=|a|+a</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ⁿ√(aⁿ)=aⁿ</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ریشهٔ زوج اصلی نامنفی است و برای a منفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|a|=−a</span>؛ پس رابطهٔ اول درست است.</p>",
+      "conceptHint": "ریشهٔ زوج را با قدرمطلق مرتبط کن.",
+      "hints": [
+        "ریشهٔ زوج را با قدرمطلق مرتبط کن.",
+        "برای a منفی، قدرمطلق آن −a است."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "نادیده گرفتن نامنفی بودن ریشهٔ زوج.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-016",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "cube-root-equation-reverse",
+      "fingerprint": "s3-roots-nth-cube-root-equation-reverse",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛x=−2</span> باشد، x کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو طرف را به توان سوم می‌رسانیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(−2)³=−8</span>.</p>",
+      "conceptHint": "ریشهٔ سوم را با توان سوم خنثی کن.",
+      "hints": [
+        "ریشهٔ سوم را با توان سوم خنثی کن.",
+        "−۲ را به توان ۳ برسان."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "توان سوم منفی را مثبت کردن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-017",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "negative-cube-root-square-root",
+      "fingerprint": "s3-roots-nth-negative-cube-root-square-root",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">کدام رابطه بین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√4</span> درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">برابرند</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">اولی بزرگ‌تر است</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">دومی بزرگ‌تر است</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">حاصل‌ضربشان مثبت است</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)=−2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√4=−2</span>؛ پس برابرند.</p>",
+      "conceptHint": "هر عبارت را جدا محاسبه کن.",
+      "hints": [
+        "هر عبارت را جدا محاسبه کن.",
+        "ریشهٔ سوم −۸ و ریشهٔ دوم ۴ را پیدا کن."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "مقایسه قبل از محاسبه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-018",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "negative-root-sixth-vs-cube",
+      "fingerprint": "s3-roots-nth-negative-root-sixth-vs-cube",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<0</span> کدام رابطه همواره درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(x⁶)=x</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(x⁶)=−∛(x³)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(x⁶)<∛(x³)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(x⁶)=0</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای x منفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(x⁶)=|x|=−x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(x³)=x</span>؛ بنابراین اولی برابر منفی دومی است.</p>",
+      "conceptHint": "ریشهٔ ششم را به قدرمطلق تبدیل کن.",
+      "hints": [
+        "ریشهٔ ششم را به قدرمطلق تبدیل کن.",
+        "ریشهٔ سوم x³ برابر خود x است؛ با x<0 علامت را مقایسه کن."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "استفاده از x به جای |x| برای ریشهٔ زوج.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-019",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l2",
+      "skill": "roots-nth",
+      "skillName": "ریشهٔ nام",
+      "sourcePages": [
+        54,
+        58
+      ],
+      "bookPage": 56,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "fifth-root-negative-243",
+      "fingerprint": "s3-roots-nth-fifth-root-negative-243",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−243</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−3)⁵=−243</span>؛ پس ریشهٔ پنجم −۳.</p>",
+      "conceptHint": "عدد منفی ریشهٔ فرد دارد.",
+      "hints": [
+        "عدد منفی ریشهٔ فرد دارد.",
+        "−۳ را به توان پنجم برسان."
+      ],
+      "conceptExplanation": "ریشه‌های زوج و فرد، وجود ریشهٔ حقیقی، ریشهٔ اصلی و قدرمطلق",
+      "commonMistake": "علامت ریشهٔ فرد را عوض کردن.",
       "optionFeedback": [
         "",
         "",
