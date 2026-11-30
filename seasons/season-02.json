@@ -1750,7 +1750,7 @@
       "commonMistake": "جمع کردن نسبت‌ها قبل از انجام ضرب یا اشتباه گرفتن زاویهٔ ۴۵.",
       "optionFeedback": [
         "حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span> را نادیده گرفته‌ای.",
-        "درست؛ ابتدا ۱/۴ و سپس ۱ جمع می‌شود.",
+        "درست؛ ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span> و سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> جمع می‌شود.",
         "حاصل ضرب را با جمع اشتباه کرده‌ای.",
         "نسبت‌های خاص را درست ترکیب نکرده‌ای."
       ],
@@ -1795,7 +1795,7 @@
       "commonMistake": "فاصلهٔ دور تا پایه را به‌جای فاصلهٔ بین دو مشاهده‌گر گزارش کردن.",
       "optionFeedback": [
         "فقط فاصلهٔ نقطهٔ نزدیک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3</span> را حساب کرده‌ای.",
-        "درست؛ فاصلهٔ دور منهای فاصلهٔ نزدیک.",
+        "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√3−4√3</span> .",
         "فاصلهٔ دور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√3</span> را گزارش کرده‌ای، نه اختلافشان.",
         "تفاضل را با جمع فاصله‌ها اشتباه گرفته‌ای؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3+12√3</span> ."
       ],
@@ -1842,7 +1842,7 @@
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°+cos30°</span> برابر ۱ نیست؛ یک مثال هم اثبات کلی نمی‌کند.",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°+cos45°=√2</span>، نه ۱.",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin60°+cos60°</span> نیز ۱ نیست.",
-        "درست؛ برای هر زاویهٔ حاده مجموع از ۱ بیشتر است."
+        "درست؛ برای هر زاویهٔ حاده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ&gt;1</span> ."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
@@ -1884,7 +1884,7 @@
       "conceptExplanation": "بازسازی مختصات نقطهٔ دایرهٔ واحد از شرط مجموع و استفاده از برابری",
       "commonMistake": "فقط یک زاویهٔ مرجع انتخاب کردن بدون بررسی علامت‌های مختصات.",
       "optionFeedback": [
-        "درست؛ دو مؤلفه برابر و مثبت‌اند.",
+        "درست؛ دو مؤلفه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=y=√2/2</span> و مثبت‌اند.",
         "این زاویه در ربع سوم است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ</span> منفی دارد.",
         "در این زاویه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> نیست.",
         "این زاویه در ربع چهارم است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> کمتر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> است."
@@ -1921,13 +1921,13 @@
       "correctIndex": 0,
       "correctAnswer": "1",
       "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=−1/2</span> چون کسینوس منفی است. همچنین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)</span>؛ حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√3/4</span> و معکوس آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−4√3/3</span> است.</p>",
-      "conceptHint": "علامت کسینوس را از شرط ربع تعیین کن و سپس اتحاد tan+cot را به کار ببر.",
+      "conceptHint": "علامت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ</span> را از شرط ربع تعیین کن و سپس اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به کار ببر.",
       "hints": [
         "علامت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ</span> را از شرط ربع تعیین کن و سپس اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan+cot</span> را به کار ببر.",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(sinθcosθ</span> تبدیل کن و حاصل‌ضرب را حساب کن."
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(sinθcosθ)</span> تبدیل کن و حاصل‌ضرب را حساب کن."
       ],
       "conceptExplanation": "ترکیب اتحاد بنیادی، تعیین علامت در ربع و ساده‌سازی نسبت‌های تانژانت و کتانژانت",
-      "commonMistake": "استفاده از مقدار مثبت کسینوس یا محاسبهٔ tan و cot بدون اتحاد.",
+      "commonMistake": "استفاده از مقدار مثبت کسینوس یا محاسبهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cotθ</span> بدون اتحاد.",
       "optionFeedback": [
         "درست؛ حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=−√3/4</span> است.",
         "علامت منفیِ ربع دوم را جا انداخته‌ای؛ مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3/3</span> مثبت است.",
