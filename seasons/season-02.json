@@ -251,7 +251,7 @@
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cos(90°−θ)</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cosθ</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=sin(90°−θ)</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=sin(180°−θ</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=sin(180°−θ)</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
@@ -833,9 +833,9 @@
       "questionType": "conceptual",
       "question": "<p dir=\"rtl\">برای زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180°</span> کدام گزاره درست است؟</p>",
       "options": [
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=−1, sin=0, tan=0, cot تعریف‌نشده</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=0, sin=1, tan تعریف‌نشده, cot=0</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=1, sin=0, tan=0, cot تعریف‌نشده</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=−1, sin=0, tan=0, cot</span> تعریف‌نشده</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=0, sin=1, tan=</span> تعریف‌نشده، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cot=0</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=1, sin=0, tan=0, cot=</span> تعریف‌نشده</p>",
         "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=−1, sin=1, tan=−1, cot=−1</span></p>"
       ],
       "correctIndex": 0,
@@ -923,10 +923,10 @@
       "questionType": "conceptual",
       "question": "<p dir=\"rtl\">در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0°≤θ<360°</span> اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=−1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=0</span> باشد، پاسخ کامل کدام است؟</p>",
       "options": [
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=270°, tan تعریف‌نشده و cot=0</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=90°, tan=0 و cot تعریف‌نشده</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=180°, tan=0 و cot تعریف‌نشده</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=360°, tan=0 و cot=0</span></p>"
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=270°, tan=</span> تعریف‌نشده و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cot=0</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=90°, tan=0, cot=</span> تعریف‌نشده</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=180°, tan=0, cot=</span> تعریف‌نشده</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=360°, tan=0, cot=0</span></p>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
@@ -1335,7 +1335,7 @@
       ],
       "correctIndex": 1,
       "correctAnswer": "2",
-      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin/cos+cos/sin=(sin²+cos²)/(sin cos)=1/(sin cos</span> .</p>",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin/cos+cos/sin=(sin²+cos²)/(sin cos)=1/(sin cos)</span>؛ اتحاد بنیادی صورت را ۱ می‌کند.</p>",
       "conceptHint": "tan و cot را به sin و cos تبدیل کن.",
       "hints": [
         "tan و cot را به sin و cos تبدیل کن.",
@@ -1371,7 +1371,7 @@
       "fingerprint": "s2-identities-tan-denominator-identity",
       "difficulty": 3,
       "questionType": "algebraic",
-      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(1+tan²θ</span> برابر کدام است؟</p>",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(1+tan²θ)</span> برابر کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cos²θ</span>",
@@ -1416,7 +1416,7 @@
       "fingerprint": "s2-identities-conjugate-trig-rationalize",
       "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ≠1</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ/(1−sinθ</span> را ساده کنید.</p>",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ≠1</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ/(1−sinθ)</span> را ساده کنید.</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−sinθ</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+sinθ</span>",
@@ -1425,7 +1425,7 @@
       ],
       "correctIndex": 1,
       "correctAnswer": "2",
-      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ=(1−sinθ)(1+sinθ</span>؛ عامل مشترک حذف و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+sinθ</span> باقی می‌ماند.</p>",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ=(1−sinθ)(1+sinθ)</span>؛ عامل مشترک حذف و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+sinθ</span> باقی می‌ماند.</p>",
       "conceptHint": "cos² را به تفاضل مربع‌ها تبدیل کن.",
       "hints": [
         "cos² را به تفاضل مربع‌ها تبدیل کن.",
