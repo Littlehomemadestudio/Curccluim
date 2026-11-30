@@ -1,0 +1,1741 @@
+{
+  "version": 2,
+  "season": 4,
+  "chapterId": "ch4",
+  "chapterName": "معادله‌ها و نامعادله‌ها",
+  "printedPages": [
+    69,
+    93
+  ],
+  "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۷۰–۹۳.",
+  "totalQuestions": 34,
+  "examInspiredQuestions": 34,
+  "examSources": [
+    {
+      "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۴",
+      "year": null,
+      "url": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch4/",
+      "questionRef": "فهرست ۲۰ جلسهٔ حل نمونه‌سؤال",
+      "adaptationNote": "فقط تیپ و روش‌های امتحانیِ گزارش‌شده (معادله، سهمی، تعیین علامت) به‌عنوان الهام استفاده شده؛ صورت‌ها و اعداد جدید و بازطراحی شده‌اند.",
+      "id": "ch4-aligebra-sample",
+      "questionIds": [
+        "q2-season-04-001",
+        "q2-season-04-002",
+        "q2-season-04-003",
+        "q2-season-04-004",
+        "q2-season-04-013",
+        "q2-season-04-014",
+        "q2-season-04-015",
+        "q2-season-04-016",
+        "q2-season-04-024",
+        "q2-season-04-025",
+        "q2-season-04-026",
+        "q2-season-04-027"
+      ]
+    },
+    {
+      "sourceName": "علی جبرا — حل تمرین فصل ۴",
+      "year": null,
+      "url": "https://www.aligebra.com/school/10th/math-10t/exercises/ch4/",
+      "questionRef": "تمرین‌های صفحات ۷۶، ۷۷، ۸۱ و ۹۳ کتاب",
+      "adaptationNote": "روش‌های تشریحیِ تکمیل مربع، فرمول و مدل‌سازی به‌عنوان cue استفاده شده؛ هیچ متن یا پاسخ تمرین بازتولید نشده.",
+      "id": "ch4-aligebra-exercises",
+      "questionIds": [
+        "q2-season-04-005",
+        "q2-season-04-006",
+        "q2-season-04-017",
+        "q2-season-04-018",
+        "q2-season-04-019"
+      ]
+    },
+    {
+      "sourceName": "1xAI — نمونه‌سؤال فصل ۴ (تولیدشده با AI)",
+      "year": null,
+      "url": "https://mergedrop.1xai.ir/nemoone-soal/riazi-dahom/fasl-4",
+      "questionRef": "۱۲ سؤال نمونهٔ تولیدشدهٔ فصل ۴",
+      "adaptationNote": "این منبع خودْ سؤال‌های AI است، نه امتحان مدرسه؛ فقط قالب و حوزه‌های موضوعی بررسی شد، و سؤال‌ها مستقل نوشته شدند.",
+      "id": "ch4-1xai",
+      "questionIds": [
+        "q2-season-04-007",
+        "q2-season-04-008",
+        "q2-season-04-009",
+        "q2-season-04-020",
+        "q2-season-04-021",
+        "q2-season-04-022",
+        "q2-season-04-023",
+        "q2-season-04-028",
+        "q2-season-04-029",
+        "q2-season-04-030",
+        "q2-season-04-031",
+        "q2-season-04-032"
+      ]
+    },
+    {
+      "sourceName": "یاوران دانش / Dyavari — آزمون‌های آزمایشی فصل ۴",
+      "year": "۱۴۰۱–۱۴۰۲",
+      "url": "https://dyavari.com/questions/t10-riazi-f4-a-1/",
+      "questionRef": "۴۰ سؤال کنکور آزمایشی فصل ۴، سری اول",
+      "adaptationNote": "سبک چهارگزینه‌ای و تمرکز بر آزمون فصل‌محور اقتباس شد؛ سؤال‌ها و استدلال‌ها بازنویسی مستقل هستند، نه کپی.",
+      "id": "ch4-dyavari-mock",
+      "questionIds": [
+        "q2-season-04-010",
+        "q2-season-04-011",
+        "q2-season-04-012",
+        "q2-season-04-033",
+        "q2-season-04-034"
+      ]
+    },
+    {
+      "sourceName": "Farafile — جزوهٔ پیش‌خوانی و مرور فصل ۴",
+      "year": null,
+      "url": "https://farafile.ir/product/56613/",
+      "questionRef": "جزوهٔ مرور و نمونه‌سؤال‌های دسته‌بندی‌شدهٔ فصل ۴",
+      "adaptationNote": "فقط برای تنوع پوشش مهارت و نوع تمرین استفاده شده؛ این منبع به‌عنوان امتحان مدرسه معرفی نشده.",
+      "id": "ch4-farafile",
+      "questionIds": []
+    },
+    {
+      "sourceName": "MediaFarsi — جمع‌بندی فصل ۴",
+      "year": null,
+      "url": "https://mediafarsi.com/video/v1x1VT7YYDA",
+      "questionRef": "مرور معادلهٔ درجه‌دو، سهمی، تعیین علامت و نامعادله",
+      "adaptationNote": "ترتیب مرور و تیپ‌های اصلی به‌عنوان الهام استفاده شده؛ سؤال‌ها و گزینه‌ها جدیدند.",
+      "id": "ch4-mediafarsi",
+      "questionIds": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2-season-04-001",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "square-root-symmetric",
+      "fingerprint": "s4-unique-001",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">اگر 3x²=75 باشد، مجموعهٔ جواب کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=±5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=±25</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">با تقسیم بر ۳ داریم x²=25؛ بنابراین هر دو ریشهٔ مثبت و منفیِ ۵ مجازند.</p>",
+      "conceptHint": "ابتدا دو طرف را بر ۳ تقسیم کن.",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا دو طرف را بر ۳ تقسیم کن.</p>",
+        "<p dir=\"rtl\">از عدد مثبت ۲۵ دو ریشهٔ متقارن بگیر: ±۵.</p>"
+      ],
+      "conceptExplanation": "حل و روابط ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "نادیده گرفتن ریشهٔ منفی یا اشتباه گرفتن ۲۵ با ریشه.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-002",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "factor-root-reconstruction",
+      "fingerprint": "s4-unique-002",
+      "difficulty": 2,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">معادله‌ای با ضریبِ x² برابر 2 و ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²−7x+3=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²+7x+3=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²−5x+3=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²−7x−3=0</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مجموع ریشه‌ها ۳٫۵ و حاصل‌ضرب ۱٫۵ است. با ضریب ۲: b=−7 و c=3؛ پس 2x²−7x+3=0.</p>",
+      "conceptHint": "مجموع ریشه‌ها ۳٫۵ و حاصل‌ضربشان ۱٫۵ است.",
+      "hints": [
+        "<p dir=\"rtl\">مجموع ریشه‌ها ۳٫۵ و حاصل‌ضربشان ۱٫۵ است.</p>",
+        "<p dir=\"rtl\">برای ax²+bx+c، مجموع=−b/a و حاصل‌ضرب=c/a.</p>"
+      ],
+      "conceptExplanation": "حل و روابط ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "تبدیل مجموع و حاصل‌ضرب ریشه‌ها به ضرایب بدون درنظرگرفتن ضریب پیشرو.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-003",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "roots-leading-coefficient",
+      "fingerprint": "s4-unique-003",
+      "difficulty": 2,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">ریشه‌های یک معادله درجه دوم −2 و 5 هستند و ضریب x² آن 3 است. معادله کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²−9x−30=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²+9x−30=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²−3x−30=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²−9x+30=0</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مجموع ریشه‌ها ۳ و حاصل‌ضربشان −۱۰ است؛ بنابراین x²−3x−10=0 و با ضریب ۳، 3x²−9x−30=0.</p>",
+      "conceptHint": "مجموع و حاصل‌ضرب ریشه‌ها را حساب کن.",
+      "hints": [
+        "<p dir=\"rtl\">مجموع و حاصل‌ضرب ریشه‌ها را حساب کن.</p>",
+        "<p dir=\"rtl\">معادلهٔ مونیک را بساز و در ۳ ضرب کن.</p>"
+      ],
+      "conceptExplanation": "حل و روابط ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "اشتباه علامت در مجموع یا حاصل‌ضرب ریشه‌ها.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-004",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "solution-set-overlap",
+      "fingerprint": "s4-unique-004",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو معادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−4)²=9</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+2)²=9</span> داده شده‌اند. عددی که در مجموعهٔ جواب هر دو باشد کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\">هیچ عددی</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اولی جواب‌های ۱ و ۷ دارد؛ دومی جواب‌های −۵ و ۱. تنها عضو مشترک ۱ است.</p>",
+      "conceptHint": "هر معادله را جداگانه به دو ریشه تبدیل کن.",
+      "hints": [
+        "<p dir=\"rtl\">هر معادله را جداگانه به دو ریشه تبدیل کن.</p>",
+        "<p dir=\"rtl\">مجموعهٔ جواب‌ها را با هم مقایسه کن.</p>"
+      ],
+      "conceptExplanation": "حل و روابط ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "فقط یکی از معادله‌ها را حل کردن یا اشتراک را با اجتماع اشتباه گرفتن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-005",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "مربع کامل و فرمول کلی",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "completing-square-correction",
+      "fingerprint": "s4-unique-005",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−6x+5=0</span> نوشته <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)²=−4</span>. اصلاح درست کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)²=4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+3)²=4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)²=−4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−6)²=5</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">x²−6x+5=(x−3)²−4؛ پس با برابر صفر قرار دادن، (x−3)²=4 به دست می‌آید. خطا در انتقالِ −۴ بوده است.</p>",
+      "conceptHint": "سه جمله را به مربع کامل تبدیل کن.",
+      "hints": [
+        "<p dir=\"rtl\">سه جمله را به مربع کامل تبدیل کن.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)²−4=0</span> را به سمت راست منتقل کن.</p>"
+      ],
+      "conceptExplanation": "مربع کامل و فرمول کلی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "علامتِ −۴ پس از انتقال عوض نشده است.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-exercises"
+      ]
+    },
+    {
+      "id": "q2-season-04-006",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "حل معادله درجه دوم",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "known-root-vieta",
+      "fingerprint": "s4-unique-006",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">یکی از ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−8x+15=0</span> برابر 3 است. ریشهٔ دیگر را بدون تجزیهٔ دوباره پیدا کن.</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">مجموع ریشه‌ها ۸ است. چون یک ریشه ۳ است، ریشهٔ دیگر ۸−۳=۵.</p>",
+      "conceptHint": "مجموع ریشه‌ها را از ضرایب بخوان.",
+      "hints": [
+        "<p dir=\"rtl\">مجموع ریشه‌ها را از ضرایب بخوان.</p>",
+        "<p dir=\"rtl\">ریشهٔ معلوم را از مجموع کم کن.</p>"
+      ],
+      "conceptExplanation": "حل معادله درجه دوم در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "حاصل‌ضرب ریشه‌ها را به جای مجموع به کار گرفتن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-exercises"
+      ]
+    },
+    {
+      "id": "q2-season-04-007",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "حل معادله درجه دوم",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "consecutive-product-model",
+      "fingerprint": "s4-unique-007",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">حاصل‌ضرب دو عدد صحیح مثبتِ متوالی 72 است. عدد بزرگ‌تر کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اگر عدد کوچک n باشد، n(n+1)=72؛ پس n²+n−72=0 و (n−8)(n+9)=0. عدد مثبت n=8 است؛ عدد بزرگ‌تر ۹.</p>",
+      "conceptHint": "عددها را n و n+1 بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">عددها را n و n+1 بنویس.</p>",
+        "<p dir=\"rtl\">معادلهٔ درجه دوم را حل و ریشهٔ مثبت را انتخاب کن.</p>"
+      ],
+      "conceptExplanation": "حل معادله درجه دوم در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "پذیرفتن ریشهٔ منفی به‌عنوان عددِ کوچکِ مسئله.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-008",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "روابط ریشه‌های معادله",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vieta-square-sum",
+      "fingerprint": "s4-unique-008",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">اگر ریشه‌های معادله‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α+β=6</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">αβ=7</span> باشند، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α²+β²</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">29</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">22</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از رابطهٔ (α+β)²=α²+2αβ+β² استفاده می‌کنیم؛ ۳۶=α²+β²+۱۴، پس مقدار خواسته‌شده ۲۲ است.</p>",
+      "conceptHint": "مربعِ مجموع ریشه‌ها را بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">مربعِ مجموع ریشه‌ها را بنویس.</p>",
+        "<p dir=\"rtl\">دو برابرِ حاصل‌ضرب ریشه‌ها را کم کن.</p>"
+      ],
+      "conceptExplanation": "روابط ریشه‌های معادله در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "به‌جای کم کردن ۲αβ، آن را اضافه کردن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-009",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "فرمول کلی معادله درجه دوم",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "formula-noninteger-roots",
+      "fingerprint": "s4-unique-009",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">ریشه‌های معادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4x²−4x−3=0</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1/2, 3/2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/2, 1/2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1, 3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2, 3/2</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">Δ=16+48=64؛ x=(4±8)/8، پس ریشه‌ها −۱/۲ و ۳/۲ هستند.</p>",
+      "conceptHint": "ممیز را حساب کن.",
+      "hints": [
+        "<p dir=\"rtl\">ممیز را حساب کن.</p>",
+        "<p dir=\"rtl\">صورت فرمول را ۴±۸ و مخرج را ۸ قرار بده.</p>"
+      ],
+      "conceptExplanation": "فرمول کلی معادله درجه دوم در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "فراموش کردن علامتِ منفی در یکی از ریشه‌ها.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-010",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و تعداد ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "vieta-reconstruct-coefficients",
+      "fingerprint": "s4-unique-010",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">در معادلهٔ مونیک، مجموع ریشه‌ها 8 و مجموع مربع‌های ریشه‌ها 34 است. کدام معادله به دست می‌آید؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−8x+15=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−8x+17=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+8x+15=0</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−6x+15=0</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر α+β=8 و α²+β²=34، آنگاه αβ=(64−34)/2=15. معادلهٔ مونیک x²−8x+15=0 است.</p>",
+      "conceptHint": "از مربع مجموع ریشه‌ها استفاده کن.",
+      "hints": [
+        "<p dir=\"rtl\">از مربع مجموع ریشه‌ها استفاده کن.</p>",
+        "<p dir=\"rtl\">حاصل‌ضرب را از α²+β² به دست آور؛ سپس ضرایب را بنویس.</p>"
+      ],
+      "conceptExplanation": "ممیز و تعداد ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "استفاده از αβ=34 یا اشتباه علامتِ ضریب x.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-011",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و تعداد ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "discriminant-no-real-proof",
+      "fingerprint": "s4-unique-011",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">برای هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c>4</span>، معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+4x+c=0</span> چه نتیجه‌ای دارد؟</p>",
+      "options": [
+        "<span dir=\"rtl\">دو ریشهٔ حقیقی متمایز دارد.</span>",
+        "<span dir=\"rtl\">یک ریشهٔ حقیقی مضاعف دارد.</span>",
+        "<span dir=\"rtl\">هیچ ریشهٔ حقیقی ندارد.</span>",
+        "<span dir=\"rtl\">همیشه دو ریشهٔ مثبت دارد.</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">Δ=16−4c=4(4−c) منفی است؛ پس معادله ریشهٔ حقیقی ندارد.</p>",
+      "conceptHint": "ممیز را به صورت ۴(۴−c) بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">ممیز را به صورت ۴(۴−c) بنویس.</p>",
+        "<p dir=\"rtl\">با شرط c>4 علامت ممیز را تعیین کن.</p>"
+      ],
+      "conceptExplanation": "ممیز و تعداد ریشه‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "صرفاً نگاه کردن به c بدون بررسی ممیز.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-012",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "کاربرد معادله درجه دوم",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rectangle-area-diagonal",
+      "fingerprint": "s4-unique-012",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مستطیلی مساحت 48 و قطر 10 دارد. اگر طول از عرض بیشتر باشد، ابعاد آن کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,12</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,9</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6,8</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3,16</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اگر اضلاع a,b باشند، a²+b²=100 و ab=48. بنابراین (a+b)²=100+96=196 و a+b=14. اعداد با مجموع ۱۴ و حاصل‌ضرب ۴۸، ۶ و ۸ هستند.</p>",
+      "conceptHint": "از رابطهٔ قطر، مربعِ دو ضلع را جمع کن.",
+      "hints": [
+        "<p dir=\"rtl\">از رابطهٔ قطر، مربعِ دو ضلع را جمع کن.</p>",
+        "<p dir=\"rtl\">مربعِ مجموع را بساز و مجموع اضلاع را پیدا کن؛ سپس دو عدد را تعیین کن.</p>"
+      ],
+      "conceptExplanation": "کاربرد معادله درجه دوم در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "اشتباه گرفتن قطر با محیط یا نادیده گرفتن مثبت بودن اضلاع.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-013",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "opening-coefficient",
+      "fingerprint": "s4-unique-013",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=−3x²+2x+1</span> به کدام سمت باز می‌شود؟</p>",
+      "options": [
+        "<span dir=\"rtl\">رو به بالا</span>",
+        "<span dir=\"rtl\">رو به پایین</span>",
+        "<span dir=\"rtl\">به خط راست تبدیل می‌شود</span>",
+        "<span dir=\"rtl\">جهت بازشدگی مشخص نیست.</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ضریب x² منفی است؛ بنابراین سهمی رو به پایین باز می‌شود.</p>",
+      "conceptHint": "علامت ضریب x² را نگاه کن.",
+      "hints": [
+        "<p dir=\"rtl\">علامت ضریب x² را نگاه کن.</p>",
+        "<p dir=\"rtl\">ضریب منفی به معنی بازشدگی رو به پایین است.</p>"
+      ],
+      "conceptExplanation": "ویژگی‌های سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "توجه به علامت b یا c به جای a.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-014",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "رأس و محور تقارن سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "vertex-from-form",
+      "fingerprint": "s4-unique-014",
+      "difficulty": 2,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">رأس سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2(x+1)²−5</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,−5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,−5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,5)</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">فرم y=a(x−h)²+k رأس (h,k) می‌دهد؛ اینجا h=−1 و k=−5.</p>",
+      "conceptHint": "عبارت x+1 را به x−(−1) تبدیل کن.",
+      "hints": [
+        "<p dir=\"rtl\">عبارت x+1 را به x−(−1) تبدیل کن.</p>",
+        "<p dir=\"rtl\">مختصات رأس را از h و k بخوان.</p>"
+      ],
+      "conceptExplanation": "رأس و محور تقارن سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "برداشتن علامتِ داخل پرانتز بدون تغییر آن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-015",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ریشه‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "parabola-intercepts-shift",
+      "fingerprint": "s4-unique-015",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">ریشه‌های سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=(x−2)²−9</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1,5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3,3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2,9</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای برخورد با محور x، y=0: (x−2)²=9؛ پس x=2±3 و ریشه‌ها −۱ و ۵.</p>",
+      "conceptHint": "y را صفر قرار بده.",
+      "hints": [
+        "<p dir=\"rtl\">y را صفر قرار بده.</p>",
+        "<p dir=\"rtl\">از ریشه‌گیری مربع، دو حالت ±۳ را در نظر بگیر.</p>"
+      ],
+      "conceptExplanation": "ریشه‌های سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "فقط ریشهٔ مثبتِ عبارت مربع را در نظر گرفتن.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-016",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "مقایسهٔ نمودارهای سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "parabola-intersection",
+      "fingerprint": "s4-unique-016",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x²−2x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x²−6x+8</span> در کدام نقطه همدیگر را قطع می‌کنند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,0)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,−1)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,0)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,8)</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">برابر قرار دادن دو ضابطه: −2x=−6x+8، پس x=2. با جایگذاری در یکی، y=0.</p>",
+      "conceptHint": "دو ضابطه را برابر کن.",
+      "hints": [
+        "<p dir=\"rtl\">دو ضابطه را برابر کن.</p>",
+        "<p dir=\"rtl\">x را پیدا کن و در یکی از تابع‌ها جایگذاری کن.</p>"
+      ],
+      "conceptExplanation": "مقایسهٔ نمودارهای سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "حل کردن هر سهمی جداگانه به جای مقایسهٔ آن‌ها.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-017",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "رأس و ضابطهٔ سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vertex-point-coefficient",
+      "fingerprint": "s4-unique-017",
+      "difficulty": 3,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">سهمی رأس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,3)</span> دارد و از نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,−1)</span> می‌گذرد. ضابطهٔ آن کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=(x+2)²+3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2(x+2)²−1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=−(x+2)²+3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=−2(x−2)²+3</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">y=a(x+2)²+3. با نقطهٔ (0,−1): −1=4a+3، پس a=−1.</p>",
+      "conceptHint": "از رأس فرم y=a(x−h)²+k را بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">از رأس فرم y=a(x−h)²+k را بنویس.</p>",
+        "<p dir=\"rtl\">نقطهٔ داده‌شده را جایگذاری و a را حل کن.</p>"
+      ],
+      "conceptExplanation": "رأس و ضابطهٔ سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "علامت a را بدون جایگذاری تعیین کردن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-exercises"
+      ]
+    },
+    {
+      "id": "q2-season-04-018",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "رأس و محور تقارن سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vertex-sign-error",
+      "fingerprint": "s4-unique-018",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x²+4x+1</span> دانش‌آموز رأس را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,−3)</span> اعلام کرده است. رأس درست کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,−3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,−1)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">x رأس برابر −b/(2a)=−4/2=−2 است؛ y(−2)=4−8+1=−3، پس رأس (−2,−3).</p>",
+      "conceptHint": "مختصات x رأس از −b/(2a) به دست می‌آید.",
+      "hints": [
+        "<p dir=\"rtl\">مختصات x رأس از −b/(2a) به دست می‌آید.</p>",
+        "<p dir=\"rtl\">x=−2 را در ضابطه جایگذاری کن.</p>"
+      ],
+      "conceptExplanation": "رأس و محور تقارن سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "اشتباه گرفتن −b با b و در نتیجه جابه‌جایی رأس در محور افقی.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-exercises"
+      ]
+    },
+    {
+      "id": "q2-season-04-019",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vertex-roots-range",
+      "fingerprint": "s4-unique-019",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2(x−1)²−8</span> رأس، ریشه‌ها و برد کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\">رأس (1,−8)، ریشه‌ها −1 و 3، برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−8,+∞)</span></span>",
+        "<span dir=\"rtl\">رأس (1,8)، ریشه‌ها −1 و 3، برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,8]</span></span>",
+        "<span dir=\"rtl\">رأس (−1,−8)، ریشه‌ها 1 و 3، برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−8,+∞)</span></span>",
+        "<span dir=\"rtl\">رأس (1,−8)، ریشه‌ها −2 و 4، برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−8,+∞)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">رأس (1,−8) و سهمی رو به بالاست. برای y=0، (x−1)²=4 و x=−1,3؛ پس برد از −۸ به بالا است.</p>",
+      "conceptHint": "رأس را از فرم بنویس و جهت بازشدگی را تعیین کن.",
+      "hints": [
+        "<p dir=\"rtl\">رأس را از فرم بنویس و جهت بازشدگی را تعیین کن.</p>",
+        "<p dir=\"rtl\">برای ریشه‌ها y=0 بگذار؛ برای برد از کمینه استفاده کن.</p>"
+      ],
+      "conceptExplanation": "ویژگی‌های سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "فراموش کردن ضریب ۲ در حل ریشه‌ها یا وارونه کردن جهت برد.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-exercises"
+      ]
+    },
+    {
+      "id": "q2-season-04-020",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "مدل‌سازی سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "arch-height-model",
+      "fingerprint": "s4-unique-020",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">قوس سهمی‌شکلِ یک ورودی، رأس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,8)</span> دارد و از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,0)</span> می‌گذرد. ارتفاع قوس در فاصلهٔ افقی 2 متر از مرکز چند متر است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از تقارن و رأس: y=ax²+8. نقطهٔ (4,0) می‌دهد 16a+8=0، پس a=−1/2. در x=2 ارتفاع 6 است.</p>",
+      "conceptHint": "ضابطه را با رأس و a بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">ضابطه را با رأس و a بنویس.</p>",
+        "<p dir=\"rtl\">از نقطهٔ (4,0) مقدار a را پیدا کن، سپس x=2.</p>"
+      ],
+      "conceptExplanation": "مدل‌سازی سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "استفاده از ۴ به جای ۲ در محاسبهٔ ارتفاع یا فرض خطی بودن قوس.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-021",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "مقایسهٔ سهمی‌ها",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "parabola-above-below",
+      "fingerprint": "s4-unique-021",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">برای چه xهایی سهمیِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−(x−2)²+7</span> بالاتر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=(x−2)²−1</span> است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<x<4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤0 یا x≥4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<0 یا x>4</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">−(x−2)²+7>(x−2)²−1 یعنی 8>2(x−2)²، پس (x−2)²<4 و 0<x<4.</p>",
+      "conceptHint": "دو ضابطه را مقایسه کن و جمله‌های مربعی را یک طرف ببر.",
+      "hints": [
+        "<p dir=\"rtl\">دو ضابطه را مقایسه کن و جمله‌های مربعی را یک طرف ببر.</p>",
+        "<p dir=\"rtl\">نامعادلهٔ مربع را به صورت قدرمطلق یا بازه حل کن.</p>"
+      ],
+      "conceptExplanation": "مقایسهٔ سهمی‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "علامت نامعادله را در مرحلهٔ تقسیم اشتباه کردن یا نادیده گرفتن مرزها.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-022",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "رأس و ضابطهٔ سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "roots-vertex-leading",
+      "fingerprint": "s4-unique-022",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">سهمی ریشه‌های 1 و 5 دارد و مقدار رأس آن −8 است. ضریب x² کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=−1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=−2</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">y=a(x−1)(x−5). رأس در x=3 است؛ y=−4a. با −4a=−8، a=2.</p>",
+      "conceptHint": "میانهٔ دو ریشه محل رأس است.",
+      "hints": [
+        "<p dir=\"rtl\">میانهٔ دو ریشه محل رأس است.</p>",
+        "<p dir=\"rtl\">در x=3 مقدار y را با −4a برابر −8 قرار بده.</p>"
+      ],
+      "conceptExplanation": "رأس و ضابطهٔ سهمی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "به‌کار بردن مقدار رأس در یکی از ریشه‌ها که y=0 است.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-023",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "مقایسهٔ سهمی‌ها",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parabola-same-vertex-order",
+      "fingerprint": "s4-unique-023",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">دو سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2(x−3)²−4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=−(x−3)²−4</span> داده شده‌اند. کدام گزاره درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">برای همهٔ xها، f≤g.</span>",
+        "<span dir=\"rtl\">فقط در x=3 برابرند و در بقیهٔ نقاط f>g.</span>",
+        "<span dir=\"rtl\">هیچ نقطهٔ مشترکی ندارند.</span>",
+        "<span dir=\"rtl\">برای x=3، f>g و برای بقیه برابرند.</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">تفاضل f−g=3(x−3)²≥0 است. فقط در x=3 صفر می‌شود؛ پس f در همهٔ نقاط دیگر بالاتر است.</p>",
+      "conceptHint": "تفاضل دو تابع را بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">تفاضل دو تابع را بنویس.</p>",
+        "<p dir=\"rtl\">مربع همیشه نامنفی است و فقط در ۳ صفر می‌شود.</p>"
+      ],
+      "conceptExplanation": "مقایسهٔ سهمی‌ها در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "برابر بودن رأس را با برابر بودن کل نمودارها اشتباه گرفتن.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-024",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "linear-sign-basic",
+      "fingerprint": "s4-unique-024",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x−15>0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤3</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">5x>15؛ تقسیم بر عدد مثبت ۵ جهت را تغییر نمی‌دهد، پس x>3.</p>",
+      "conceptHint": "عدد ثابت را به طرف دیگر ببر.",
+      "hints": [
+        "<p dir=\"rtl\">عدد ثابت را به طرف دیگر ببر.</p>",
+        "<p dir=\"rtl\">بر ۵ تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ خطی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "اشتباه در جهت نامعادله یا شامل کردن ۳.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-025",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ قدرمطلق",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "absolute-distance-interval",
+      "fingerprint": "s4-unique-025",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|x−2|≤3</span> کدام بازه است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,5]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,5]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1]∪[5,+∞)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">−3≤x−2≤3؛ با افزودن ۲، −1≤x≤5.</p>",
+      "conceptHint": "قدرمطلق را به نام فاصله تبدیل کن.",
+      "hints": [
+        "<p dir=\"rtl\">قدرمطلق را به نام فاصله تبدیل کن.</p>",
+        "<p dir=\"rtl\">دو کران را با افزودن ۲ به دست بیاور.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ قدرمطلق در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "تبدیل ≤ به < یا فقط یک سمت نامعادله را حل کردن.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-026",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "تعیین علامت حاصل‌ضرب",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "product-sign-interval",
+      "fingerprint": "s4-unique-026",
+      "difficulty": 2,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−2)(x+3)≤0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−3]∪[2,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,2]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−3,2)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,2]</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ریشه‌ها −3 و 2 هستند. حاصل‌ضرب بین ریشه‌ها منفی یا صفر است، پس [−3,2].</p>",
+      "conceptHint": "دو ریشه را مشخص کن.",
+      "hints": [
+        "<p dir=\"rtl\">دو ریشه را مشخص کن.</p>",
+        "<p dir=\"rtl\">علامت حاصل‌ضرب را در بازهٔ بین ریشه‌ها بررسی کن.</p>"
+      ],
+      "conceptExplanation": "تعیین علامت حاصل‌ضرب در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "انتخاب بیرون بازه به جای داخل برای ضریب مثبت.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-027",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "negative-divide-direction",
+      "fingerprint": "s4-unique-027",
+      "difficulty": 2,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2x+6>0</span> به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>3</span> رسیده است. پاسخ درست چیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥3</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">−2x>−6؛ تقسیم بر −2 جهت نامعادله را عوض می‌کند، بنابراین x<3.</p>",
+      "conceptHint": "ابتدا −2x>−6 بنویس.",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا −2x>−6 بنویس.</p>",
+        "<p dir=\"rtl\">هنگام تقسیم بر عدد منفی جهت را عوض کن.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ خطی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "فراموش کردن وارون شدن جهت نامعادله در تقسیم بر عدد منفی.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-04-028",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "تعیین علامت مربع",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "square-nonnegative",
+      "fingerprint": "s4-unique-028",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−2)²≥0</span> برای چه مجموعه‌ای از xها برقرار است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>2</span></span>",
+        "<span dir=\"rtl\">همهٔ اعداد حقیقی</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<2</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">مربع هر عدد حقیقی نامنفی است؛ برای هر x برقرار و فقط در x=2 برابر صفر می‌شود.</p>",
+      "conceptHint": "به خاصیت مربع توجه کن.",
+      "hints": [
+        "<p dir=\"rtl\">به خاصیت مربع توجه کن.</p>",
+        "<p dir=\"rtl\">مربع منفی نمی‌شود و برای همهٔ x تعریف شده است.</p>"
+      ],
+      "conceptExplanation": "تعیین علامت مربع در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "تصور اینکه چون ریشهٔ عبارت ۲ است، فقط همان جواب مجاز است.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-029",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "تعیین علامت عبارت گویا",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "rational-sign-chart",
+      "fingerprint": "s4-unique-029",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">((x−2)(x+1))/(x−4)≥0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1]∪[2,4)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,2]∪(4,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,2]∪(4,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,2]</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">نقاط بحرانی −1، 2 و 4 هستند. علامت در بازه‌ها: منفی، مثبت، منفی، مثبت. ریشه‌های −1 و 2 شامل و ۴ حذف می‌شود.</p>",
+      "conceptHint": "صورت و مخرج را جدا صفر کن.",
+      "hints": [
+        "<p dir=\"rtl\">صورت و مخرج را جدا صفر کن.</p>",
+        "<p dir=\"rtl\">با جدول علامت چهار بازه را بررسی و نقطهٔ مخرج را حذف کن.</p>"
+      ],
+      "conceptExplanation": "تعیین علامت عبارت گویا در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "گنجاندن ۴ یا حذف ریشه‌های صورت با وجود ≥.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-030",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ درجه دوم",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-between-roots",
+      "fingerprint": "s4-unique-030",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−5x+6≤0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,2]∪[3,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,3]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,−2]</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">x²−5x+6=(x−2)(x−3). چون ضریب پیشرو مثبت است، عبارت بین ریشه‌ها منفی و در دو ریشه صفر است.</p>",
+      "conceptHint": "عبارت را تجزیه کن.",
+      "hints": [
+        "<p dir=\"rtl\">عبارت را تجزیه کن.</p>",
+        "<p dir=\"rtl\">برای ضریب مثبت، بین دو ریشه علامت منفی است.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ درجه دوم در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "انتخاب بازهٔ بیرونی برای ≤ یا باز گذاشتن ریشه‌ها.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-031",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ ترکیبی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "absolute-quadratic-intersection",
+      "fingerprint": "s4-unique-031",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">هم‌زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|x−1|<2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−4x+3≤0</span> برقرارند. جواب مشترک چیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,1]</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اولی (−1,3) و دومی [1,3] است؛ اشتراک [1,3).</p>",
+      "conceptHint": "هر نامعادله را جدا حل کن.",
+      "hints": [
+        "<p dir=\"rtl\">هر نامعادله را جدا حل کن.</p>",
+        "<p dir=\"rtl\">بازه‌ها را روی محور ذهنی یا عددی هم‌پوشانی بده.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ ترکیبی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "به جای اشتراک، اجتماع گرفتن یا اشتباه در باز/بسته بودن ۳.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-032",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "تعیین علامت ریشهٔ مضاعف",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "double-root-sign",
+      "fingerprint": "s4-unique-032",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+1)²>0</span> چه زمانی برقرار نیست؟</p>",
+      "options": [
+        "<span dir=\"rtl\">برای همهٔ اعداد حقیقی</span>",
+        "<span dir=\"rtl\">فقط در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span></span>",
+        "<span dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<−1</span></span>",
+        "<span dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>−1</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">مربع مثبت است مگر وقتی پایه صفر شود؛ اینجا تنها x=−1 عبارت را صفر می‌کند.</p>",
+      "conceptHint": "چه زمانی مربع صفر می‌شود؟",
+      "hints": [
+        "<p dir=\"rtl\">چه زمانی مربع صفر می‌شود؟</p>",
+        "<p dir=\"rtl\">نامعادله strict است؛ نقطهٔ صفر حذف می‌شود.</p>"
+      ],
+      "conceptExplanation": "تعیین علامت ریشهٔ مضاعف در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "نادیده گرفتن نقطهٔ ریشهٔ مضاعف.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-1xai"
+      ]
+    },
+    {
+      "id": "q2-season-04-033",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ ترکیبی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "absolute-sign-intersection",
+      "fingerprint": "s4-unique-033",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اشتراکِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|x−1|≤2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−4x+3>0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,1)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,1)∪(3,+∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,3]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,1]</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">قدرمطلق بازهٔ [−1,3] می‌دهد. عبارت درجه دوم (x−1)(x−3)>0 در بیرون ریشه‌ها برقرار است؛ اشتراک [−1,1).</p>",
+      "conceptHint": "بازهٔ قدرمطلق را به دست بیاور.",
+      "hints": [
+        "<p dir=\"rtl\">بازهٔ قدرمطلق را به دست بیاور.</p>",
+        "<p dir=\"rtl\">علامت درجه دوم را بیرون ریشه‌ها مثبت بگیر و اشتراک کن.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ ترکیبی در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "شامل کردن x=1 یا حذف −1 که از قدرمطلق مجاز است.",
+      "optionFeedback": [
+        "",
+        "رابطهٔ میانی را دوباره بررسی کن؛ این گزینه از خطای معمول در تبدیل به معادله ناشی می‌شود.",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-034",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ گویا",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "four-critical-points-rational",
+      "fingerprint": "s4-unique-034",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">((x+2)(x−1))/((x−3)(x−5))≤0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−2]∪[1,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1]∪(3,5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,1]∪(3,5)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1]∪[3,5]</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">نقاط بحرانی −2، 1، 3 و 5. علامت مثبت در بیرون، منفی در (−2,1) و (3,5) است؛ −2 و 1 شامل، ۳ و ۵ به علت مخرج حذف می‌شوند.</p>",
+      "conceptHint": "چهار نقطهٔ بحرانی را مرتب کن.",
+      "hints": [
+        "<p dir=\"rtl\">چهار نقطهٔ بحرانی را مرتب کن.</p>",
+        "<p dir=\"rtl\">علامت را در پنج بازه تعیین کن و فقط ریشه‌های صورت را وارد کن.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ گویا در فصل چهارم؛ تمرین بر اساس مهارت کتاب و صورت‌بندی امتحانی.",
+      "commonMistake": "درست شمردن ریشه‌های مخرج به‌عنوان جواب یا اشتباه علامت در یکی از بازه‌ها.",
+      "optionFeedback": [
+        "این گزینه با محاسبهٔ آغازین سازگار نیست؛ علامت یا شرط را بازبینی کن.",
+        "",
+        "حدها یا باز/بسته بودن نقاط را کنترل کن.",
+        "آخرین گام را با جایگذاری در صورت مسئله بسنج."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    }
+  ]
+}
