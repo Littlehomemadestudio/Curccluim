@@ -1837,7 +1837,7 @@
         "عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y</span> برابر ۵ است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45÷5</span> را حساب کن."
       ],
       "conceptExplanation": "استفادهٔ وارونه از اتحاد تفاضل مربع‌ها برای بازیابی مجموع",
-      "commonMistake": "تقسیم بر مقدار x یا y به‌جای عامل تفاضل.",
+      "commonMistake": "تقسیم بر مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y</span> به‌جای عامل تفاضل.",
       "optionFeedback": [
         "حاصل تقسیم را کم کرده‌ای.",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> به دست نمی‌آید.",
