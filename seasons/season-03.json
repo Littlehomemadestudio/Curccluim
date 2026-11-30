@@ -1,0 +1,489 @@
+{
+  "version": 2,
+  "totalQuestions": 10,
+  "questions": [
+    {
+      "id": "q2-season-03-001",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 50,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "same-base-power-combine",
+      "fingerprint": "s3-exp-laws-same-base-power-combine",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(3⁴×3⁻¹)/3²</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">توان‌ها را جمع و تفریق می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3^(4−1−2)=3</span>.</p>",
+      "conceptHint": "پایه‌ها یکسان‌اند؛ توان‌ها را جمع و تفریق کن.",
+      "hints": [
+        "پایه‌ها یکسان‌اند؛ توان‌ها را جمع و تفریق کن.",
+        "توان نهایی ۱ است."
+      ],
+      "conceptExplanation": "قوانین توان‌های صحیح و ساده‌سازی عبارت‌های توانی",
+      "commonMistake": "کم کردن توان منفی به شکل نادرست.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-002",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 50,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "division-negative-exponent-error",
+      "fingerprint": "s3-exp-laws-division-negative-exponent-error",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموزی ادعا می‌کند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x³/x⁻²=x</span> . برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≠0</span> پاسخ درست چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁵</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁻⁵</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁶</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در تقسیم توان‌های هم‌پایه، توان‌ها تفریق می‌شوند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3−(−2)=5</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁵</span>.</p>",
+      "conceptHint": "در تقسیم، توان مخرج از توان صورت کم می‌شود.",
+      "hints": [
+        "در تقسیم، توان مخرج از توان صورت کم می‌شود.",
+        "منفیِ توان مخرج را نیز کم کن."
+      ],
+      "conceptExplanation": "قوانین توان‌های صحیح و ساده‌سازی عبارت‌های توانی",
+      "commonMistake": "کم کردن عدد منفی را مثل کم کردن مثبت انجام دادن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-003",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 50,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "exponent-product-inverse",
+      "fingerprint": "s3-exp-laws-exponent-product-inverse",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">aˣ×a^(x+2)=a¹⁵</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a>0,a≠1</span> باشد، x کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با جمع توان‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x+2=15</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=13/2</span>.</p>",
+      "conceptHint": "پایه‌ها یکسان‌اند، توان‌ها را جمع کن.",
+      "hints": [
+        "پایه‌ها یکسان‌اند، توان‌ها را جمع کن.",
+        "معادلهٔ خطی ۲x+۲=۱۵ را حل کن."
+      ],
+      "conceptExplanation": "قوانین توان‌های صحیح و ساده‌سازی عبارت‌های توانی",
+      "commonMistake": "اشتباه جمع کردن توان‌ها یا حل معادله.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-004",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 50,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "positive-base-power-equation",
+      "fingerprint": "s3-exp-laws-positive-base-power-equation",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=x⁸</span> باشد، x کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁸−x²=0⇒x²(x⁶−1)=0</span>؛ چون x مثبت است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x⁶=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span>.</p>",
+      "conceptHint": "همهٔ جمله‌ها را به یک طرف ببر و عامل x² را جدا کن.",
+      "hints": [
+        "همهٔ جمله‌ها را به یک طرف ببر و عامل x² را جدا کن.",
+        "با x>0، تنها ریشهٔ مجاز ۱ است."
+      ],
+      "conceptExplanation": "قوانین توان‌های صحیح و ساده‌سازی عبارت‌های توانی",
+      "commonMistake": "نادیده گرفتن شرط مثبت بودن x.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-005",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "exp-laws",
+      "skillName": "قوانین توان‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 50,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "zero-exponent-base",
+      "fingerprint": "s3-exp-laws-zero-exponent-base",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−7)⁰</span> چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تعریف‌نشده</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">هر عدد ناصفر به توان صفر برابر ۱ است.</p>",
+      "conceptHint": "قانون توان صفر را به یاد بیاور.",
+      "hints": [
+        "قانون توان صفر را به یاد بیاور.",
+        "پایه صفر نیست؛ مقدار ۱."
+      ],
+      "conceptExplanation": "قوانین توان‌های صحیح و ساده‌سازی عبارت‌های توانی",
+      "commonMistake": "صفر گرفتن توان صفر.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-03-006",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "sqrt72-factor-square",
+      "fingerprint": "s3-roots-simplify-sqrt72-factor-square",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">ساده‌شدهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√72</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36√2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">72=36×2</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√72=6√2</span>.</p>",
+      "conceptHint": "یک مربع کامل را از زیر رادیکال بیرون بیاور.",
+      "hints": [
+        "یک مربع کامل را از زیر رادیکال بیرون بیاور.",
+        "۳۶ عامل مربع کامل است."
+      ],
+      "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
+      "commonMistake": "بیرون آوردن ۷۲ بدون ریشه‌گیری.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-007",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "sqrt-square-negative-counterexample",
+      "fingerprint": "s3-roots-simplify-sqrt-square-negative-counterexample",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام مثال ادعای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(x²)=x</span> برای همهٔ اعداد حقیقی را رد می‌کند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−5</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(x²)=√25=5≠−5</span>؛ ریشهٔ دوم اصلی نامنفی است.</p>",
+      "conceptHint": "ریشهٔ دوم اصلی نامنفی است.",
+      "hints": [
+        "ریشهٔ دوم اصلی نامنفی است.",
+        "عدد منفی انتخاب کن و دو طرف را مقایسه کن."
+      ],
+      "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
+      "commonMistake": "نادیده گرفتن قدرمطلق در ریشهٔ زوج.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-008",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "combine-radicals-multiple-squares",
+      "fingerprint": "s3-roots-simplify-combine-radicals-multiple-squares",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√48+√75−√27</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√48=4√3, √75=5√3, √27=3√3</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4+5−3=6</span> و جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6√3</span>.</p>",
+      "conceptHint": "هر رادیکال را با مربع کامل ساده کن.",
+      "hints": [
+        "هر رادیکال را با مربع کامل ساده کن.",
+        "پس از ساده‌سازی، ضرایب √۳ را جمع کن."
+      ],
+      "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
+      "commonMistake": "جمع کردن رادیکال‌های ناهم‌جنس قبل از ساده‌سازی.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-009",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "square-tile-root-estimate",
+      "fingerprint": "s3-roots-simplify-square-tile-root-estimate",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">مربع کاشی‌کاری‌شده مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180cm²</span> دارد. طول ضلع آن بین کدام دو عدد صحیح متوالی است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12 و 13</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13 و 14</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14 و 15</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15 و 16</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13²=169<180<196=14²</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13<√180<14</span>.</p>",
+      "conceptHint": "ضلع مربع ریشهٔ دوم مساحت است.",
+      "hints": [
+        "ضلع مربع ریشهٔ دوم مساحت است.",
+        "دو مربع کامل نزدیک ۱۸۰ را مقایسه کن."
+      ],
+      "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
+      "commonMistake": "تقریب ریشه را بدون بررسی مربع‌های مجاور.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-010",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l1",
+      "skill": "roots-simplify",
+      "skillName": "ساده‌سازی رادیکال‌ها",
+      "sourcePages": [
+        48,
+        53
+      ],
+      "bookPage": 51,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "cube-root-negative-integer",
+      "fingerprint": "s3-roots-simplify-cube-root-negative-integer",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−125</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−5)³=−125</span>، ریشهٔ سوم برابر −۵ است.</p>",
+      "conceptHint": "عدد مکعبی که −۱۲۵ می‌دهد پیدا کن.",
+      "hints": [
+        "عدد مکعبی که −۱۲۵ می‌دهد پیدا کن.",
+        "−۵ را به توان ۳ برسان."
+      ],
+      "conceptExplanation": "ساده‌سازی ریشه‌ها و برآورد مقدار رادیکال",
+      "commonMistake": "اشتباه گرفتن ریشهٔ سوم با ریشهٔ دوم.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    }
+  ],
+  "examInspiredQuestions": 10,
+  "examSources": [
+    {
+      "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
+      "sourceType": "school-question-bank",
+      "sourceYear": "۱۳۹۶–۱۳۹۷",
+      "sourceUrl": "https://mathplus-mds.ir/wp-content/uploads/2020/03/%D9%86%D9%85%D9%88%D9%86%D9%87-%D8%B3%D9%88%D8%A7%D9%84-%D8%B9%D8%A7%D9%84%DB%8C-%D9%81%D8%B5%D9%84-%D8%A8%D9%87-%D9%81%D8%B5%D9%84-%D8%AF%D9%87%D9%85-%D9%86%D8%AC%D8%B1%D8%A8%DB%8C.pdf",
+      "reference": "فصل ۳، سؤال‌های ۱ تا ۵؛ PDF صفحهٔ ۴۲. شامل ساده‌سازی توان‌ها، تبدیل توان/رادیکال، معادلهٔ ریشه و ساده‌سازی.",
+      "adaptation": "از تیپ و مهارت الهام گرفته شد؛ سؤال‌ها، اعداد و گزینه‌ها بازنویسی مستقل‌اند.",
+      "adaptedQuestionIds": [
+        "q2-season-03-001",
+        "q2-season-03-003",
+        "q2-season-03-004",
+        "q2-season-03-007",
+        "q2-season-03-008",
+        "q2-season-03-010",
+        "q2-season-03-020",
+        "q2-season-03-022",
+        "q2-season-03-026",
+        "q2-season-03-027"
+      ]
+    },
+    {
+      "sourceName": "سؤالات کنکور سراسری فصل سوم ریاضی دهم تجربی — یاوران دانش/دیوری",
+      "sourceType": "national-exam-collection",
+      "sourceYear": "۱۳۹۸–۱۴۰۲",
+      "sourceUrl": "https://dyavari.com/questions/t10-riazi-f3-s-1/",
+      "reference": "صفحهٔ مجموعه ۱۳ سؤال فصل ۳ از کنکورهای ۱۳۹۸ تا ۱۴۰۲؛ دانلود PDF به‌صورت application/octet-stream بود و سؤال‌های منفرد استخراج نشدند.",
+      "adaptation": "فقط مجموعهٔ آزمون به‌عنوان زمینهٔ سبک ثبت شد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    }
+  ],
+  "lastReviewedAt": "2026-11-30"
+}
