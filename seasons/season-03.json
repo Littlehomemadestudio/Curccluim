@@ -1686,7 +1686,7 @@
       "fingerprint": "s3-roots-nth-nested-cube-fourth-root-sum-4096",
       "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(∛4096)+∛(⁴√4096</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(∛4096)+∛(⁴√4096)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
@@ -1695,16 +1695,16 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4096=2¹²</span>، ریشهٔ سوم آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> و ریشهٔ چهارمِ ۱۶ برابر ۲ است. در عبارت دوم، ریشهٔ چهارم ۴۰۹۶ برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2³=8</span> و ریشهٔ سوم ۸ برابر ۲ است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2+2=4</span> .</p>",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4096=2¹²</span>، ریشهٔ سوم آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> و ریشهٔ چهارمِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> است. در عبارت دوم، ریشهٔ چهارم ۴۰۹۶ برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2³=8</span> و ریشهٔ سوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2+2=4</span> .</p>",
       "conceptHint": "عدد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4096</span> را به توان ۲ تبدیل کن و ریشه‌ها را مرحله‌به‌مرحله اعمال کن.",
       "hints": [
         "۴۰۹۶ را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2¹²</span> بنویس.",
-        "ریشهٔ سوم ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> می‌شود؛ ریشهٔ چهارمِ ۱۶ برابر ۲ است. ترتیب دوم هم به ۲ می‌رسد."
+        "ریشهٔ سوم ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2⁴=16</span> می‌شود؛ ریشهٔ چهارم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span> برابر ۲ است. ترتیب دوم هم به ۲ می‌رسد."
       ],
       "conceptExplanation": "ترکیب ریشه‌های سوم و چهارم و تحلیل توان‌های یک پایه",
       "commonMistake": "جمع کردن فرجه‌ها یا جابه‌جایی ریشه و توان بدون اعمال مرحله‌ای.",
       "optionFeedback": [
-        "درست؛ هر دو عبارت ریشه‌ای برابر ۲ می‌شوند.",
+        "درست؛ هر دو عبارت ریشه‌ای برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> می‌شوند.",
         "فقط یکی از دو عبارت را حساب کرده‌ای.",
         "فرجه‌ها را به‌جای توان‌ها ترکیب کرده‌ای.",
         "ریشه‌ها را به‌جای توان‌های معکوس اعمال کرده‌ای."
@@ -1740,16 +1740,16 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0&lt;a&lt;1</span>، توان منفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)</span> بزرگ‌تر از ۱ است. برای توان‌های مثبت، با افزایش توان مقدار کم می‌شود؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(2/3</span> . در نتیجه ترتیب گزینهٔ اول.</p>",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<a<1</span>، توان منفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3</span> بزرگ‌تر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> است. برای توان‌های مثبت، با افزایش توان مقدار کم می‌شود؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(2/3</span> . در نتیجه ترتیب گزینهٔ اول.</p>",
       "conceptHint": "وقتی پایه بین صفر و یک است، افزایش توان مقدار را کاهش می‌دهد.",
       "hints": [
-        "توان منفی را معکوس کن؛ این مقدار از ۱ بزرگ‌تر می‌شود.",
+        "توان منفی را معکوس کن؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3&gt;1</span> .",
         "برای توان‌های مثبت، چون پایه کمتر از ۱ است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)&gt;a^(2/3</span> ."
       ],
       "conceptExplanation": "مقایسهٔ توان‌های گویا برای پایه‌های بین صفر و یک و توان منفی",
-      "commonMistake": "به‌کار بردن قانون افزایش توان برای پایهٔ بزرگ‌تر از یک در بازهٔ ۰ تا ۱.",
+      "commonMistake": "به‌کار بردن قانون افزایش توان برای پایهٔ بزرگ‌تر از یک در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<a<1</span> .",
       "optionFeedback": [
-        "درست؛ توان منفی از ۱ بزرگ‌تر و توان‌های مثبت با افزایش فرجه کاهش می‌یابند.",
+        "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)>1</span> و توان‌های مثبت با افزایش فرجه کاهش می‌یابند.",
         "ترتیب را برعکس گرفته‌ای.",
         "توان منفی را در جای درست قرار نداده‌ای.",
         "توان‌های مثبت را اشتباه مرتب کرده‌ای."
@@ -1789,13 +1789,13 @@
       "conceptHint": "از اتحاد تفاضل دو مربع برای تبدیل مساحت به معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> استفاده کن.",
       "hints": [
         "مساحت را با اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+3)(x−3)=x²−9</span> ساده کن.",
-        "از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span> مقدار x را مشخص می‌کند؛ سپس محیط را بساز."
+        "از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>3</span> مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> را مشخص می‌کند؛ سپس محیط را بساز."
       ],
       "conceptExplanation": "مدل‌سازی مساحت مستطیل با عبارت‌های جبری، اتحاد تفاضل مربع‌ها و بازگشت به محیط",
-      "commonMistake": "حل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و انتخاب ریشهٔ منفی با وجود شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;3</span> .",
+      "commonMistake": "حل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=49</span> و انتخاب ریشهٔ منفی با وجود شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>3</span> .",
       "optionFeedback": [
         "محیط را با جمع اضلاع اشتباه محاسبه کرده‌ای.",
-        "درست؛ اضلاع ۱۰ و ۴ هستند.",
+        "درست؛ اضلاع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> هستند.",
         "مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span> را به‌جای محیط یا فقط یک ضلع را گزارش کرده‌ای.",
         "دو برابر طول یا عرض را بدون جمع هر دو حساب کرده‌ای."
       ],
@@ -1831,7 +1831,7 @@
       "correctIndex": 2,
       "correctAnswer": "3",
       "solution": "<p dir=\"rtl\">از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²=(x−y)(x+y</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45=5(x+y</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=9</span> .</p>",
-      "conceptHint": "عبارتِ مربع‌ها را به حاصل‌ضرب دو عبارت تبدیل کن.",
+      "conceptHint": "عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²</span> را به حاصل‌ضرب دو عبارت تبدیل کن.",
       "hints": [
         "اتحاد تفاضل مربع‌ها را به کار ببر.",
         "عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y</span> برابر ۵ است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45÷5</span> را حساب کن."
@@ -1841,7 +1841,7 @@
       "optionFeedback": [
         "حاصل تقسیم را کم کرده‌ای.",
         "۸ به دست نمی‌آید.",
-        "درست؛ ۴۵÷۵=۹.",
+        "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45÷5=9</span> .",
         "عامل ۵ را به‌جای مجموع گرفته‌ای."
       ],
       "estimatedSeconds": 85,
@@ -1927,12 +1927,12 @@
         "۵³=۱۲۵ و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×6×5=90</span>؛ تفاضل را بگیر."
       ],
       "conceptExplanation": "ترکیب اتحاد مجموع مکعب‌ها با داده‌های مجموع و حاصل‌ضرب",
-      "commonMistake": "جایگزین کردن حاصل‌ضرب با مجموع مربع‌ها یا حذف ضریب ۳.",
+      "commonMistake": "جایگزین کردن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ab</span> با مجموع مربع‌ها یا حذف ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> .",
       "optionFeedback": [
-        "درست؛ ۱۲۵−۹۰=۳۵.",
-        "ضریب ۳ یا حاصل‌ضرب را اشتباه حساب کرده‌ای.",
-        "فقط مجموع را به توان سه رسانده‌ای.",
-        "محاسبهٔ حاصل‌ضرب یا تفاضل ناقص است."
+        "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">125−90=35</span> .",
+        "ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> یا حاصل‌ضرب را اشتباه حساب کرده‌ای.",
+        "فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a+b)³</span> را حساب کرده‌ای.",
+        "محاسبهٔ حاصل‌ضرب یا تفاضل ناقص است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">125−90</span> ."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
