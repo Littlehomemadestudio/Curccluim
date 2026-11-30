@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 12,
+  "totalQuestions": 24,
   "questions": [
     {
       "id": "q2-season-02-001",
@@ -541,6 +541,546 @@
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-013",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "negative-angle-quadrant",
+      "fingerprint": "s2-unit-circle-negative-angle-quadrant",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−45°</span> در کدام ربع است و علامت‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin,cos,tan</span> آن چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\">ربع چهارم؛ −، +، −</p>",
+        "<p dir=\"rtl\">ربع دوم؛ +، −، −</p>",
+        "<p dir=\"rtl\">ربع سوم؛ −، −، +</p>",
+        "<p dir=\"rtl\">ربع اول؛ +، +، +</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">زاویهٔ منفی ساعت‌گرد اندازه‌گیری می‌شود؛ −۴۵ در ربع چهارم است و علامت‌ها منفی، مثبت، منفی‌اند.</p>",
+      "conceptHint": "زاویهٔ منفی ساعت‌گرد است.",
+      "hints": [
+        "زاویهٔ منفی ساعت‌گرد است.",
+        "ربع چهارم را مشخص و علامت‌ها را بخوان."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "زاویهٔ منفی را پادساعت‌گرد گرفتن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-02-014",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "radian-degree-7pi6",
+      "fingerprint": "s2-unit-circle-radian-degree-7pi6",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7π/6</span> رادیان برابر چند درجه است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">300°</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7π/6×180°/π=210°</span> .</p>",
+      "conceptHint": "π رادیان برابر ۱۸۰ درجه است.",
+      "hints": [
+        "π رادیان برابر ۱۸۰ درجه است.",
+        "۷/۶ را در ۱۸۰ ضرب کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "ضرب در ۱۸۰ بدون تقسیم بر π.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-015",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "signs-sine-tan-quadrant",
+      "fingerprint": "s2-unit-circle-signs-sine-tan-quadrant",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ<0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ>0</span> باشد، علامت cos و ربع زاویه کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">cos مثبت؛ ربع چهارم</p>",
+        "<p dir=\"rtl\">cos مثبت؛ ربع اول</p>",
+        "<p dir=\"rtl\">cos منفی؛ ربع سوم</p>",
+        "<p dir=\"rtl\">cos منفی؛ ربع دوم</p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">tan مثبت یعنی sin و cos هم‌علامت‌اند. سینوس منفی است؛ پس کسینوس هم منفی و زاویه در ربع سوم است.</p>",
+      "conceptHint": "tan مثبت یعنی sin و cos هم‌علامت‌اند.",
+      "hints": [
+        "tan مثبت یعنی sin و cos هم‌علامت‌اند.",
+        "با منفی بودن sin علامت cos را تعیین کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "استنتاج ربع فقط از سینوس.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-016",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-225-coordinate-tan",
+      "fingerprint": "s2-unit-circle-unit-circle-225-coordinate-tan",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°</span> روی دایرهٔ واحد است. کدام مختصات و تانژانت درست‌اند؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−√2/2,−√2/2), tanθ=1</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(√2/2,−√2/2), tanθ=−1</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−√2/2,√2/2), tanθ=−1</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(√2/2,√2/2), tanθ=1</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">۲۲۵ درجه در ربع سوم و مرجع ۴۵ درجه است؛ هر دو مختصات منفی‌اند و tan=1.</p>",
+      "conceptHint": "۲۲۵ را به ربع سوم و زاویهٔ مرجع ۴۵ تبدیل کن.",
+      "hints": [
+        "۲۲۵ را به ربع سوم و زاویهٔ مرجع ۴۵ تبدیل کن.",
+        "در ربع سوم هر دو مختصات منفی‌اند؛ نسبتشان را حساب کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "انتخاب علامت مثبت برای زاویهٔ مرجع.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-017",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-cos-quadrant-tan-cot",
+      "fingerprint": "s2-unit-circle-unit-circle-cos-quadrant-tan-cot",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=−3/5</span> و θ در ربع دوم باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cotθ</span> کدام‌اند؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan=−4/3, cot=−3/4</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan=4/3, cot=3/4</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan=−3/4, cot=−4/3</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan=4/5, cot=5/4</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²=16/25</span> و ربع دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin=4/5</span>؛ tan=−۴/۳ و cot=−۳/۴.</p>",
+      "conceptHint": "از اتحاد بنیادی sin را پیدا کن.",
+      "hints": [
+        "از اتحاد بنیادی sin را پیدا کن.",
+        "علامت sin در ربع دوم مثبت است؛ tan و معکوسش را حساب کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "نادیده گرفتن علامت سینوس در ربع دوم.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-018",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "line-slope-inclination-120",
+      "fingerprint": "s2-unit-circle-line-slope-inclination-120",
+      "difficulty": 3,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">خطی شیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√3</span> دارد و زاویهٔ میل آن بین ۰ و ۱۸۰ درجه است. زاویهٔ میل کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">135°</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">شیب برابر تانژانت زاویهٔ میل است؛ tan در ۱۲۰ درجه برابر −√۳.</p>",
+      "conceptHint": "شیب را tan زاویهٔ میل بدان.",
+      "hints": [
+        "شیب را tan زاویهٔ میل بدان.",
+        "زاویهٔ بین ۹۰ و ۱۸۰ با tan منفی √۳ را پیدا کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "انتخاب ۶۰ بدون توجه به بازه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-019",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "unit-circle-180-boundary",
+      "fingerprint": "s2-unit-circle-unit-circle-180-boundary",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">برای زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180°</span> کدام گزاره درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=−1, sin=0, tan=0, cot تعریف‌نشده</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=0, sin=1, tan تعریف‌نشده, cot=0</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=1, sin=0, tan=0, cot تعریف‌نشده</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos=−1, sin=1, tan=−1, cot=−1</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نقطهٔ ۱۸۰ درجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,0)</span> است؛ tan=0 و cot به علت مخرج صفر تعریف‌نشده.</p>",
+      "conceptHint": "۱۸۰ درجه روی محور منفی x است.",
+      "hints": [
+        "۱۸۰ درجه روی محور منفی x است.",
+        "مختصات و مخرج کتانژانت را بررسی کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "بررسی نکردن مخرج در زاویهٔ مرزی.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-020",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "unit-circle-coordinate-150",
+      "fingerprint": "s2-unit-circle-unit-circle-coordinate-150",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">روی دایرهٔ واحد، نقطهٔ P در ربع دوم و مختصات x آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√3/2</span> است. θ و سینوس آن کدام‌اند؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°, sin=1/2</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120°, sin=√3/2</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210°, sin=−1/2</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">330°, sin=−1/2</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">در ربع دوم y مثبت و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=1/2</span> و نقطه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−√3/2,1/2)</span> زاویهٔ ۱۵۰ درجه.</p>",
+      "conceptHint": "از رابطهٔ دایرهٔ واحد y را پیدا کن.",
+      "hints": [
+        "از رابطهٔ دایرهٔ واحد y را پیدا کن.",
+        "ربع دوم و زاویهٔ مرجع ۳۰ را تطبیق بده."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "انتخاب ریشهٔ منفی برای y.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-021",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-sin-minus-one",
+      "fingerprint": "s2-unit-circle-unit-circle-sin-minus-one",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0°≤θ<360°</span> اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=−1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=0</span> باشد، پاسخ کامل کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=270°, tan تعریف‌نشده و cot=0</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=90°, tan=0 و cot تعریف‌نشده</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=180°, tan=0 و cot تعریف‌نشده</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=360°, tan=0 و cot=0</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,−1)</span> فقط ۲۷۰ درجه است؛ tan مخرج صفر دارد و تعریف‌نشده، cot=0.</p>",
+      "conceptHint": "sin=−1 نقطهٔ پایین دایره است.",
+      "hints": [
+        "sin=−1 نقطهٔ پایین دایره است.",
+        "مخرج‌های tan و cot را جدا بررسی کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "اشتباه گرفتن tan و cot.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-022",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "quadrant-four-signs",
+      "fingerprint": "s2-unit-circle-quadrant-four-signs",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">اگر θ در ربع چهارم باشد، کدام گزاره همواره درست است؟</p>",
+      "options": [
+        "سینوس و کسینوس هم‌علامت‌اند.",
+        "تانژانت و کتانژانت هر دو منفی‌اند.",
+        "سینوس و تانژانت هر دو مثبت‌اند.",
+        "کسینوس و کتانژانت هر دو منفی‌اند."
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در ربع چهارم sin منفی و cos مثبت است؛ tan و cot هر دو منفی.</p>",
+      "conceptHint": "علامت sin و cos را مشخص کن.",
+      "hints": [
+        "علامت sin و cos را مشخص کن.",
+        "از علامت صورت و مخرج نتیجه بگیر."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "قضاوت بدون تعیین علامت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-023",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "coterminal-negative-150",
+      "fingerprint": "s2-unit-circle-coterminal-negative-150",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−150°</span> با کدام زاویهٔ مثبت هم‌پایان است و مختصات نقطهٔ انتهایی چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°, (−√3/2,1/2)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210°, (√3/2,−1/2)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210°, (−√3/2,−1/2)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">330°, (√3/2,−1/2)</span></p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−150°+360°=210°</span>؛ زاویه در ربع سوم و مرجع ۳۰ است؛ مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−√3/2,−1/2)</span> .</p>",
+      "conceptHint": "یک دور ۳۶۰ درجه اضافه کن.",
+      "hints": [
+        "یک دور ۳۶۰ درجه اضافه کن.",
+        "۲۱۰ در ربع سوم با زاویهٔ مرجع ۳۰ است."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "اضافه کردن ۱۸۰ به جای ۳۶۰.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-024",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 38,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "unit-circle-point-impossible",
+      "fingerprint": "s2-unit-circle-unit-circle-point-impossible",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام نقطه نمی‌تواند روی دایرهٔ واحد باشد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0.6,0.8)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−√3/2,1/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,−1)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1.2,0.4)</span>"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4",
+      "solution": "<p dir=\"rtl\">روی دایرهٔ واحد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span>؛ نقطهٔ آخر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1.2²+0.4²=1.6</span> است، پس روی آن نیست.</p>",
+      "conceptHint": "مختصات هر نقطه باید در رابطهٔ دایره قرار بگیرد.",
+      "hints": [
+        "مختصات هر نقطه باید در رابطهٔ دایره قرار بگیرد.",
+        "مربع x و y را جمع کن و با ۱ مقایسه کن."
+      ],
+      "conceptExplanation": "مختصات روی دایرهٔ واحد، ربع‌ها و زاویه‌های مرزی",
+      "commonMistake": "بررسی نکردن شرط دایره.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
     }
   ],
   "examInspiredQuestions": 8,
