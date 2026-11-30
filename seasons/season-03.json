@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 27,
+  "totalQuestions": 35,
   "questions": [
     {
       "id": "q2-season-03-001",
@@ -1208,6 +1208,366 @@
       ],
       "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
       "commonMistake": "مستقیم برابر گرفتن a با ۴.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-028",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات چندجمله‌ای‌ها",
+      "sourcePages": [
+        63,
+        65
+      ],
+      "bookPage": 64,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "like-terms-add",
+      "fingerprint": "s3-poly-ops-like-terms-add",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(3x²−5x)+(2x²+x)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x²−4x</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x²−6x</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−4x</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x²+4x</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">جمله‌های هم‌درجه را جمع می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²+2x²=5x²</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5x+x=−4x</span> .</p>",
+      "conceptHint": "جمله‌های هم‌درجه را جدا کن.",
+      "hints": [
+        "جمله‌های هم‌درجه را جدا کن.",
+        "ضرایب x² و x را مستقل جمع کن."
+      ],
+      "conceptExplanation": "جمع، تفریق و ضرب چندجمله‌ای‌ها و درجهٔ عبارت",
+      "commonMistake": "جمع جمله‌های ناهم‌درجه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-03-029",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات چندجمله‌ای‌ها",
+      "sourcePages": [
+        63,
+        65
+      ],
+      "bookPage": 64,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "binomial-product-expand",
+      "fingerprint": "s3-poly-ops-binomial-product-expand",
+      "difficulty": 2,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+2)(x−3)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−x−6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+5x−6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−x+6</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با توزیع: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−3x+2x−6=x²−x−6</span> .</p>",
+      "conceptHint": "هر جملهٔ پرانتز اول را در هر جملهٔ دوم ضرب کن.",
+      "hints": [
+        "هر جملهٔ پرانتز اول را در هر جملهٔ دوم ضرب کن.",
+        "جمله‌های x را جمع کن."
+      ],
+      "conceptExplanation": "جمع، تفریق و ضرب چندجمله‌ای‌ها و درجهٔ عبارت",
+      "commonMistake": "فراموش کردن یکی از چهار ضرب.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-030",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات چندجمله‌ای‌ها",
+      "sourcePages": [
+        63,
+        65
+      ],
+      "bookPage": 64,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "leading-term-cancellation-degree",
+      "fingerprint": "s3-poly-ops-leading-term-cancellation-degree",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=2x³+x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q=−2x³+5</span> باشد، درجهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P+Q</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">جمله‌های درجهٔ ۳ حذف می‌شوند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P+Q=x+5</span> و درجه ۱ است.</p>",
+      "conceptHint": "جمله‌های درجهٔ بالاتر را جمع کن.",
+      "hints": [
+        "جمله‌های درجهٔ بالاتر را جمع کن.",
+        "ضریب‌های x³ حذف می‌شوند؛ درجهٔ باقی‌مانده را ببین."
+      ],
+      "conceptExplanation": "جمع، تفریق و ضرب چندجمله‌ای‌ها و درجهٔ عبارت",
+      "commonMistake": "فرض کردن درجهٔ جمع همیشه برابر بیشینهٔ درجه‌هاست.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-031",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "poly-ops",
+      "skillName": "عملیات چندجمله‌ای‌ها",
+      "sourcePages": [
+        63,
+        65
+      ],
+      "bookPage": 64,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "difference-cubes-factor-evaluate",
+      "fingerprint": "s3-poly-ops-difference-cubes-factor-evaluate",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x³−8</span> را تجزیه کن و سپس مقدار آن را در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=3</span> پیدا کن.</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">19</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">17</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x³−8=(x−2)(x²+2x+4</span>؛ در x=3 حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1×(9+6+4)=19</span> است.</p>",
+      "conceptHint": "تفاضل مکعب‌ها را تجزیه کن.",
+      "hints": [
+        "تفاضل مکعب‌ها را تجزیه کن.",
+        "x=3 را در عامل‌ها قرار بده و حاصل را حساب کن."
+      ],
+      "conceptExplanation": "جمع، تفریق و ضرب چندجمله‌ای‌ها و درجهٔ عبارت",
+      "commonMistake": "محاسبهٔ مقدار بدون تجزیه یا خطا در اتحاد.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-032",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        66,
+        68
+      ],
+      "bookPage": 67,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "square-binomial-a-plus-five",
+      "fingerprint": "s3-identities-notable-square-binomial-a-plus-five",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">بسط درست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a+5)²</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²+10a+25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²+5a+25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²+25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²−10a+25</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a+b)²=a²+2ab+b²</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²+10a+25</span> .</p>",
+      "conceptHint": "الگوی مربع مجموع را به یاد بیاور.",
+      "hints": [
+        "الگوی مربع مجموع را به یاد بیاور.",
+        "جملهٔ وسط دو برابر حاصل‌ضرب است."
+      ],
+      "conceptExplanation": "اتحادهای مربع، مزدوج و تجزیهٔ عبارت‌های جبری",
+      "commonMistake": "کم کردن یا نصف کردن جملهٔ وسط.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-03-033",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        66,
+        68
+      ],
+      "bookPage": 67,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "conjugate-radicals-product",
+      "fingerprint": "s3-identities-notable-conjugate-radicals-product",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(√7+√3)(√7−√3)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√21</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اتحاد مزدوج: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7−3=4</span> .</p>",
+      "conceptHint": "از اتحاد مزدوج استفاده کن.",
+      "hints": [
+        "از اتحاد مزدوج استفاده کن.",
+        "دو مربع را تفریق کن."
+      ],
+      "conceptExplanation": "اتحادهای مربع، مزدوج و تجزیهٔ عبارت‌های جبری",
+      "commonMistake": "ضرب کردن رادیکال‌های هم‌علامت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-034",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        66,
+        68
+      ],
+      "bookPage": 67,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "difference-cubes-identity",
+      "fingerprint": "s3-identities-notable-difference-cubes-identity",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">کدام تجزیه برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³−27</span> درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−3)(a²+3a+9)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−3)(a²−3a+9)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−9)(a²+3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−3)(a²+9)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">تفاضل مکعب‌ها: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³−3³=(a−3)(a²+3a+9</span> .</p>",
+      "conceptHint": "فرمول تفاضل مکعب‌ها را به یاد بیاور.",
+      "hints": [
+        "فرمول تفاضل مکعب‌ها را به یاد بیاور.",
+        "در جملهٔ میانی، علامت مثبت است."
+      ],
+      "conceptExplanation": "اتحادهای مربع، مزدوج و تجزیهٔ عبارت‌های جبری",
+      "commonMistake": "استفاده از فرمول مجموع مکعب‌ها.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-035",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l4",
+      "skill": "identities-notable",
+      "skillName": "اتحادهای جبری",
+      "sourcePages": [
+        66,
+        68
+      ],
+      "bookPage": 67,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "cube-conjugate-rationalize",
+      "fingerprint": "s3-identities-notable-cube-conjugate-rationalize",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(∛2−1)</span> پس از گویا کردن مخرج کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛4+∛2+1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛4−∛2+1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛4+∛2−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−∛2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u=∛2</span>، از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−1)(u²+u+1)=u³−1=1</span> استفاده می‌کنیم؛ بنابراین معکوس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u²+u+1=∛4+∛2+1</span> است.</p>",
+      "conceptHint": "از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−1)(u²+u+1)</span> استفاده کن.",
+      "hints": [
+        "از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−1)(u²+u+1)</span> استفاده کن.",
+        "u=∛۲ است و u³−۱=۱؛ عامل گویاکننده را بنویس."
+      ],
+      "conceptExplanation": "اتحادهای مربع، مزدوج و تجزیهٔ عبارت‌های جبری",
+      "commonMistake": "ضرب در مزدوج دوجمله‌ای به جای عامل مکعبی.",
       "optionFeedback": [
         "",
         "",
