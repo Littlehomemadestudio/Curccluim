@@ -1659,7 +1659,7 @@
       "conceptExplanation": "ساده‌سازی رادیکال‌ها و تشخیص اینکه ریشهٔ جمع با جمع ریشه‌ها برابر نیست",
       "commonMistake": "توزیع ریشه بر جمع، مانند توزیع توان روی جمع.",
       "optionFeedback": [
-        "درست؛ دو مقدار ۵ و ۷ برابر نیستند.",
+        "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5≠7</span> .",
         "محاسبهٔ دو طرف را برعکس نوشته‌ای.",
         "این مثال تساوی را برقرار می‌کند، پس نقض نیست.",
         "این مثال هم تساوی را برقرار می‌کند."
@@ -1840,9 +1840,9 @@
       "commonMistake": "تقسیم بر مقدار x یا y به‌جای عامل تفاضل.",
       "optionFeedback": [
         "حاصل تقسیم را کم کرده‌ای.",
-        "۸ به دست نمی‌آید.",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> به دست نمی‌آید.",
         "درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45÷5=9</span> .",
-        "عامل ۵ را به‌جای مجموع گرفته‌ای."
+        "عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> را به‌جای مجموع گرفته‌ای."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
