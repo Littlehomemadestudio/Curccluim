@@ -206,7 +206,7 @@
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−7</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تعریف‌نشده</span>"
+        "تعریف‌نشده"
       ],
       "correctIndex": 2,
       "correctAnswer": "3",
@@ -383,10 +383,10 @@
       "questionType": "word-problem",
       "question": "<p dir=\"rtl\">مربع کاشی‌کاری‌شده مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180cm²</span> دارد. طول ضلع آن بین کدام دو عدد صحیح متوالی است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12 و 13</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13 و 14</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14 و 15</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15 و 16</span>"
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12<√180<13</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13<√180<14</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14<√180<15</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15<√180<16</span></p>"
       ],
       "correctIndex": 1,
       "correctAnswer": "2",
@@ -426,7 +426,7 @@
       "fingerprint": "s3-roots-simplify-cube-root-negative-integer",
       "difficulty": 1,
       "questionType": "numeric",
-      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−125</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−125)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
@@ -471,7 +471,7 @@
       "fingerprint": "s3-roots-nth-fourth-root-negative-power",
       "difficulty": 2,
       "questionType": "numeric",
-      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√((-3)⁴</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√((-3)⁴)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
@@ -516,12 +516,12 @@
       "fingerprint": "s3-roots-nth-odd-even-root-existence",
       "difficulty": 3,
       "questionType": "conceptual",
-      "question": "<p dir=\"rtl\">کدام زوج پاسخ درستِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64</span> در اعداد حقیقی است؟</p>",
+      "question": "<p dir=\"rtl\">کدام زوج پاسخ درستِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64)</span> در اعداد حقیقی است؟</p>",
       "options": [
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2 ؛ ریشهٔ حقیقی ندارد</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2 ؛ −2</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2 ؛ ریشهٔ حقیقی ندارد</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ریشهٔ حقیقی ندارد ؛ −2</span></p>"
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)=−2</span>؛ ریشهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64)</span> در حقیقی‌ها وجود ندارد</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)=−2</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64)=−2</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−32)=2</span>؛ ریشهٔ حقیقی ندارد</p>",
+        "<p dir=\"rtl\">ریشهٔ پنجم در حقیقی‌ها وجود ندارد؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁶√(−64)=−2</span></p>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
@@ -566,7 +566,7 @@
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−2</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">جواب ندارد</span>"
+        "جواب ندارد"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
@@ -743,10 +743,10 @@
       "questionType": "comparison",
       "question": "<p dir=\"rtl\">کدام رابطه بین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√4</span> درست است؟</p>",
       "options": [
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">برابرند</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">اولی بزرگ‌تر است</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">دومی بزرگ‌تر است</span></p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">حاصل‌ضربشان مثبت است</span></p>"
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)=−√4</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)>−√4</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∛(−8)<−√4</span></p>",
+        "<p dir=\"rtl\">حاصل‌ضربشان مثبت است</p>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
@@ -831,7 +831,7 @@
       "fingerprint": "s3-roots-nth-fifth-root-negative-243",
       "difficulty": 1,
       "questionType": "numeric",
-      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−243</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(−243)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
@@ -876,7 +876,7 @@
       "fingerprint": "s3-exp-rational-rational-power-division-mix",
       "difficulty": 2,
       "questionType": "numeric",
-      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27^(2/3)/9^(1/2</span> را ساده کنید.</p>",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27^(2/3)/9^(1/2)</span> را ساده کنید.</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
@@ -921,7 +921,7 @@
       "fingerprint": "s3-exp-rational-linear-to-area-scale",
       "difficulty": 3,
       "questionType": "word-problem",
-      "question": "<p dir=\"rtl\">اگر طول‌های یک شکل با ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32^(1/5</span> تغییر کند، ضریب تغییر مساحت کدام است؟</p>",
+      "question": "<p dir=\"rtl\">اگر طول‌های یک شکل با ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32^(1/5)</span> تغییر کند، ضریب تغییر مساحت کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
@@ -1380,7 +1380,7 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x³−8=(x−2)(x²+2x+4</span>؛ در x=3 حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1×(9+6+4)=19</span> است.</p>",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x³−8=(x−2)(x²+2x+4)</span>؛ در x=3 حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1×(9+6+4)=19</span> است.</p>",
       "conceptHint": "تفاضل مکعب‌ها را تجزیه کن.",
       "hints": [
         "تفاضل مکعب‌ها را تجزیه کن.",
@@ -1515,7 +1515,7 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">تفاضل مکعب‌ها: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³−3³=(a−3)(a²+3a+9</span> .</p>",
+      "solution": "<p dir=\"rtl\">تفاضل مکعب‌ها: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a³−3³=(a−3)(a²+3a+9)</span> .</p>",
       "conceptHint": "فرمول تفاضل مکعب‌ها را به یاد بیاور.",
       "hints": [
         "فرمول تفاضل مکعب‌ها را به یاد بیاور.",
