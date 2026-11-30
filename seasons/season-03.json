@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 23,
+  "totalQuestions": 27,
   "questions": [
     {
       "id": "q2-season-03-001",
@@ -1036,6 +1036,186 @@
       ],
       "estimatedSeconds": 60,
       "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-024",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "nested-rational-power",
+      "fingerprint": "s3-exp-rational-nested-rational-power",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(8^(2/3))^(3/2)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8^(2/3)=4</span>؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4^(3/2)=√(4³)=8</span> .</p>",
+      "conceptHint": "توان ۲/۳ را به ریشه تبدیل کن.",
+      "hints": [
+        "توان ۲/۳ را به ریشه تبدیل کن.",
+        "نتیجه را به توان ۳/۲ برسان."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "ضرب نکردن توان‌ها یا انتخاب ریشهٔ نادرست.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-025",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "compare-negative-rational-powers",
+      "fingerprint": "s3-exp-rational-compare-negative-rational-powers",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">کدام مقایسه درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(−3/2)>4^(−1/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(−3/2)<4^(−1/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(−3/2)=4^(−1/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(−3/2)=4^(1/2)</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(−3/2)=1/(2√2)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4^(−1/2)=1/2</span>؛ چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2>1/(2√2)</span> ، عبارت دوم بزرگ‌تر است.</p>",
+      "conceptHint": "توان منفی را به معکوس تبدیل کن.",
+      "hints": [
+        "توان منفی را به معکوس تبدیل کن.",
+        "هر دو را به مقدار ساده تبدیل و مقایسه کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "مقایسه بدون تبدیل توان منفی به معکوس.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-026",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "root-to-rational-exponent",
+      "fingerprint": "s3-exp-rational-root-to-rational-exponent",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x∈R</span>، عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(x³)</span> به کدام توان کسری برابر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^(5/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^(3/5)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^(1/5)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^(3/4)</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در ریشهٔ پنجم، توان داخل رادیکال بر ۵ تقسیم می‌شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁵√(x³)=x^(3/5)</span> .</p>",
+      "conceptHint": "در توان کسری، مخرج برابر درجهٔ ریشه است.",
+      "hints": [
+        "در توان کسری، مخرج برابر درجهٔ ریشه است.",
+        "صورت توان ۳ و مخرج ۵ است."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "جابه‌جا کردن صورت و مخرج توان کسری.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-027",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rational-power-inverse-base",
+      "fingerprint": "s3-exp-rational-rational-power-inverse-base",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(2/3)=4</span> باشد، a کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">64</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو طرف را به توان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> می‌رسانیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=4^(3/2)=8</span> .</p>",
+      "conceptHint": "توان معکوس ۳/۲ را اعمال کن.",
+      "hints": [
+        "توان معکوس ۳/۲ را اعمال کن.",
+        "ریشهٔ دوم ۴ و سپس توان ۳ را حساب کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "مستقیم برابر گرفتن a با ۴.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
   "examInspiredQuestions": 10,
