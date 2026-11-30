@@ -426,23 +426,23 @@
       "fingerprint": "s2-s-special-sine-cosine-pair",
       "difficulty": 2,
       "questionType": "conceptual",
-      "question": "<p dir=\"rtl\">کدام تساوی برای زاویه‌های خاص درست است؟</p>",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°+cos30°</span> کدام است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin60°=cos30°</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°=cos30°</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=tan60°</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos60°=sin45°</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1+√3)/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(√3−1)/2</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">سینوس ۶۰ و کسینوس ۳۰ هر دو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3/2</span> هستند.</p>",
-      "conceptHint": "مقادیر دقیق ۳۰ و ۶۰ را بنویس.",
+      "solution": "<p dir=\"rtl\">مقادیر دقیق <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°=1/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos30°=√3/2</span> را جمع می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1+√3)/2</span>.</p>",
+      "conceptHint": "مقادیر دقیق سینوس و کسینوس ۳۰ درجه را بنویس.",
       "hints": [
-        "مقادیر دقیق ۳۰ و ۶۰ را بنویس.",
-        "سینوس و کسینوس مکمل برابرند."
+        "مقادیر دقیق سینوس و کسینوس ۳۰ درجه را بنویس.",
+        "دو مقدار را با مخرج مشترک ۲ جمع کن."
       ],
       "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
-      "commonMistake": "برابر دانستن سینوس و کسینوس یک زاویه.",
+      "commonMistake": "نادیده گرفتن رادیکال در cos30.",
       "optionFeedback": [
         "",
         "",
@@ -968,10 +968,10 @@
       "questionType": "comparison",
       "question": "<p dir=\"rtl\">اگر θ در ربع چهارم باشد، کدام گزاره همواره درست است؟</p>",
       "options": [
-        "سینوس و کسینوس هم‌علامت‌اند.",
-        "تانژانت و کتانژانت هر دو منفی‌اند.",
-        "سینوس و تانژانت هر دو مثبت‌اند.",
-        "کسینوس و کتانژانت هر دو منفی‌اند."
+        "<p dir=\"rtl\">سینوس و کسینوس هم‌علامت‌اند.</p>",
+        "<p dir=\"rtl\">تانژانت و کتانژانت هر دو منفی‌اند.</p>",
+        "<p dir=\"rtl\">سینوس و تانژانت هر دو مثبت‌اند.</p>",
+        "<p dir=\"rtl\">کسینوس و کتانژانت هر دو منفی‌اند.</p>"
       ],
       "correctIndex": 1,
       "correctAnswer": "2",
