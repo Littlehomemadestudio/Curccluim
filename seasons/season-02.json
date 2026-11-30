@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 35,
+  "totalQuestions": 43,
   "questions": [
     {
       "id": "q2-season-02-001",
@@ -1576,9 +1576,369 @@
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-036",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 31,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "sin-opposite-hypotenuse-misidentified",
+      "fingerprint": "s2-ratio-sin-5-12-13-denominator-error",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">در مثلث قائم‌الزاویه‌ای ضلع‌های آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,12,13</span> هستند، دانش‌آموزی برای زاویه‌ای که روبه‌روی ضلع ۵ است نوشته <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/12</span> . کدام اصلاح درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/13</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosA=5/13</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA=13/5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای زاویهٔ موردنظر، ضلع مقابل ۵ و وتر ۱۳ است؛ سینوس نسبت مقابل به وتر می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/13</span> . عدد ۱۲ ضلع مجاور است و در تعریف سینوس قرار نمی‌گیرد.</p>",
+      "conceptHint": "در تعریف سینوس، وتر را از ضلع مجاور جدا کن.",
+      "hints": [
+        "وتر بزرگ‌ترین ضلع و روبه‌روی زاویهٔ قائمه است.",
+        "سینوس = ضلع مقابل ÷ وتر؛ ضلع ۱۲ در این نسبت نمی‌آید."
+      ],
+      "conceptExplanation": "تشخیص ضلع مقابل، مجاور و وتر و تعریف نسبت‌های مثلثاتی",
+      "commonMistake": "تقسیم ضلع مقابل بر ضلع مجاور به‌جای وتر.",
+      "optionFeedback": [
+        "",
+        "",
+        "ضلع ۵ بر وتر ۱۳ تقسیم می‌شود، نه بر ۱۲.",
+        "۱۳ بر ۵ نسبت تانژانت یا کتانژانت نیست."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-037",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 34,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "compare-sin45-tan30",
+      "fingerprint": "s2-special-angles-compare-sin45-tan30",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">کدام مقایسه میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°</span> درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°&gt;tan30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°&lt;tan30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°=tan30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°=tan60°</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مقادیر مثبت‌اند؛ مربع آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²45°=1/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²30°=1/3</span> است. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2&gt;1/3</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin45°&gt;tan30°</span> .</p>",
+      "conceptHint": "مقادیر دقیق زاویه‌های ۴۵ و ۳۰ درجه را به یاد بیاور.",
+      "hints": [
+        "مقادیر دقیق را بنویس: سینوس ۴۵ و تانژانت ۳۰.",
+        "برای مقایسهٔ مثبت‌ها، مربع‌ها را مقایسه کن: ۱/۲ و ۱/۳."
+      ],
+      "conceptExplanation": "مقادیر دقیق زاویه‌های ۳۰، ۴۵ و ۶۰ درجه و مقایسهٔ آن‌ها",
+      "commonMistake": "مقایسهٔ تقریبی یا جابه‌جایی مقدار تانژانت و سینوس.",
+      "optionFeedback": [
+        "درست؛ سینوس ۴۵ از تانژانت ۳۰ بزرگ‌تر است.",
+        "نسبت‌ها را برعکس مقایسه کرده‌ای.",
+        "این دو مقدار برابر نیستند.",
+        "تانژانت ۶۰ برابر √۳ است و با سینوس ۴۵ برابر نیست."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-038",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 39,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "unit-circle-distance-axis-angle-count",
+      "fingerprint": "s2-unit-circle-abs-sine-count-four-angles",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">نقطهٔ انتهایی زاویه روی دایرهٔ مثلثاتی قرار دارد و فاصلهٔ آن از محور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span> است. در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0°≤θ&lt;360°</span> چند زاویه با این ویژگی وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">فاصله از محور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> برابر قدرمطلق مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y</span>، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|sinθ|</span> است. شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|sinθ|=1/2</span> چهار زاویهٔ مرجع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span> با دو علامت سینوس را می‌دهد: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°,150°,210°,330°</span>؛ بنابراین ۴ زاویه.</p>",
+      "conceptHint": "فاصله از محور x را با مختصات عمودی دایرهٔ واحد مرتبط کن.",
+      "hints": [
+        "فاصله از محور x برابر |y| است و روی دایرهٔ واحد y=sinθ.",
+        "پس |sinθ|=1/2؛ زاویهٔ مرجع ۳۰ درجه و دو علامت سینوس را بررسی کن."
+      ],
+      "conceptExplanation": "مختصات دایرهٔ واحد و شمارش زاویه‌های هم‌ویژگی در بازهٔ یک دور",
+      "commonMistake": "شمردن فقط زاویه‌های دارای سینوس مثبت یا منفی.",
+      "optionFeedback": [
+        "دو زاویه را فقط با یک علامت سینوس شمرده‌ای.",
+        "یک زاویهٔ مرجع را جا انداخته‌ای.",
+        "درست؛ چهار زاویه در یک دور.",
+        "دو زاویهٔ اضافی شمرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-039",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 34,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "special-angle-product-sum",
+      "fingerprint": "s2-special-angle-sin30-cos60-plus-tan45",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°×cos60°+tan45°</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°=1/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos60°=1/2</span>؛ حاصل‌ضربشان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span> است. سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan45°=1</span> را اضافه می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4+1=5/4</span> .</p>",
+      "conceptHint": "هر نسبت زاویهٔ خاص را جداگانه جای‌گذاری کن.",
+      "hints": [
+        "سینوس ۳۰ و کسینوس ۶۰ هر دو ۱/۲ هستند.",
+        "حاصل ضرب ۱/۴ است؛ تانژانت ۴۵ برابر ۱ را اضافه کن."
+      ],
+      "conceptExplanation": "استفاده از جدول نسبت‌های زاویه‌های خاص در عبارت چندعملی",
+      "commonMistake": "جمع کردن نسبت‌ها قبل از انجام ضرب یا اشتباه گرفتن زاویهٔ ۴۵.",
+      "optionFeedback": [
+        "حاصل ضرب را نادیده گرفته‌ای.",
+        "درست؛ ابتدا ۱/۴ و سپس ۱ جمع می‌شود.",
+        "حاصل ضرب را با جمع اشتباه کرده‌ای.",
+        "نسبت‌های خاص را درست ترکیب نکرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-040",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 33,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "two-observer-tower-height-reverse",
+      "fingerprint": "s2-ratio-two-elevation-angles-known-height-distance-gap",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">برجی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span> متر ارتفاع دارد. دو نقطهٔ مشاهده روی زمینِ هموار و در یک سمت برج‌اند؛ زاویهٔ ارتفاع از نقطهٔ نزدیک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span> و از نقطهٔ دور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span> است. فاصلهٔ دو نقطه کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3 m</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8√3 m</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√3 m</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16√3 m</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اگر فاصلهٔ نقطهٔ نزدیک تا پایه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan60°=12/x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4√3</span> . برای نقطهٔ دور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=12/y</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=12√3</span> . فاصلهٔ دو نقطه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y−x=12√3−4√3=8√3</span> متر است.</p>",
+      "conceptHint": "با تانژانت، فاصلهٔ هر نقطه تا پایه را جداگانه پیدا کن.",
+      "hints": [
+        "در هر مثلث، tan زاویه = ارتفاع ÷ فاصلهٔ افقی.",
+        "فاصلهٔ نزدیک ۴√۳ و فاصلهٔ دور ۱۲√۳ می‌شود؛ تفاضل بگیر."
+      ],
+      "conceptExplanation": "مدل‌سازی با دو زاویهٔ دید و بازیابی فاصلهٔ افقی از ارتفاع معلوم",
+      "commonMistake": "فاصلهٔ دور تا پایه را به‌جای فاصلهٔ بین دو مشاهده‌گر گزارش کردن.",
+      "optionFeedback": [
+        "فقط فاصلهٔ نقطهٔ نزدیک را حساب کرده‌ای.",
+        "درست؛ فاصلهٔ دور منهای فاصلهٔ نزدیک.",
+        "فاصلهٔ دور را گزارش کرده‌ای، نه اختلافشان.",
+        "تفاضل را با جمع فاصله‌ها اشتباه گرفته‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-041",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 34,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "acute-sine-cosine-sum-impossibility",
+      "fingerprint": "s2-special-angles-acute-sin-plus-cos-equals-one-impossible",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> حاده باشد، آیا ممکن است <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=1</span> برقرار شود؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span>",
+        "هیچ زاویهٔ حاده‌ای؛ مجموع همیشه بزرگ‌تر از ۱ است"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4",
+      "solution": "<p dir=\"rtl\">برای زاویهٔ حاده، هر دو سینوس و کسینوس مثبت‌اند. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ+cosθ)²=sin²θ+cos²θ+2sinθcosθ=1+2sinθcosθ&gt;1</span>؛ در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ&gt;1</span> و هیچ زاویهٔ حاده‌ای جواب نمی‌دهد.</p>",
+      "conceptHint": "چون هر دو نسبت مثبت‌اند، از مربع مجموع استفاده کن.",
+      "hints": [
+        "در زاویهٔ حاده، sinθ و cosθ هر دو مثبت‌اند.",
+        "مربع مجموع را باز کن؛ جملهٔ ۲sinθcosθ مثبت است و اتحاد بنیادی مقدار ۱ می‌دهد."
+      ],
+      "conceptExplanation": "استدلال ناممکن بودن یک شرط با اتحاد بنیادی و مثبت بودن نسبت‌ها",
+      "commonMistake": "آزمودن یک یا دو زاویهٔ خاص به جای اثبات برای همهٔ زاویه‌های حاده.",
+      "optionFeedback": [
+        "۳۰ درجه مقدار مجموعش ۱ نیست و یک مثال نمی‌تواند جواب کلی باشد.",
+        "۴۵ درجه مجموع √۲ است، نه ۱.",
+        "۶۰ درجه نیز مجموعش ۱ نیست.",
+        "درست؛ برای هر زاویهٔ حاده مجموع از ۱ بیشتر است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-042",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 40,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-sum-equality-coordinate-recovery",
+      "fingerprint": "s2-unit-circle-sin-cos-sum-max-coordinate-tan",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0°≤θ&lt;360°</span> است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=√2</span> . اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ&gt;0</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°, 1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°, 1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">135°, −1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">315°, −1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=cosθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=sinθ</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=√2</span> . از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+y)²=2</span> نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">xy=1/2</span>؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−y)²=1+1−4xy=0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=y=√2/2</span> . چون مجموع مثبت است، هر دو مثبت‌اند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=45°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=1</span> .</p>",
+      "conceptHint": "شرط مجموع را با معادلهٔ دایرهٔ واحد ترکیب کن.",
+      "hints": [
+        "مختصات را x=cosθ و y=sinθ بگذار؛ x²+y²=1.",
+        "از مربع x+y، حاصل xy را به دست بیاور؛ سپس x−y را بررسی کن."
+      ],
+      "conceptExplanation": "بازسازی مختصات نقطهٔ دایرهٔ واحد از شرط مجموع و استفاده از برابری",
+      "commonMistake": "فقط یک زاویهٔ مرجع انتخاب کردن بدون بررسی علامت‌های مختصات.",
+      "optionFeedback": [
+        "درست؛ دو مؤلفه برابر و مثبت‌اند.",
+        "این زاویه در ربع سوم است و cos منفی دارد.",
+        "در این زاویه مجموع سینوس و کسینوس √2 نیست.",
+        "این زاویه در ربع چهارم است و مجموع کمتر از √2 است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-043",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌های مثلثاتی",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-cot-sum-quadrant-synthesis",
+      "fingerprint": "s2-identities-tan-cot-sum-known-sine-quadrant",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=√3/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ&lt;0</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−4√3/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√3/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3√3/4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=−1/2</span> چون کسینوس منفی است. همچنین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)</span>؛ حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√3/4</span> و معکوس آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−4√3/3</span> است.</p>",
+      "conceptHint": "علامت کسینوس را از شرط ربع تعیین کن و سپس اتحاد tan+cot را به کار ببر.",
+      "hints": [
+        "sin مثبت و cos منفی؛ از اتحاد بنیادی مقدار cos را پیدا کن.",
+        "tan+cot را به ۱/(sin·cos) تبدیل کن و مقدار حاصل‌ضرب را حساب کن."
+      ],
+      "conceptExplanation": "ترکیب اتحاد بنیادی، تعیین علامت در ربع و ساده‌سازی نسبت‌های تانژانت و کتانژانت",
+      "commonMistake": "استفاده از مقدار مثبت کسینوس یا محاسبهٔ tan و cot بدون اتحاد.",
+      "optionFeedback": [
+        "درست؛ حاصل‌ضرب sin و cos منفی √۳/۴ است.",
+        "علامت منفیِ ربع دوم را جا انداخته‌ای.",
+        "فقط یکی از نسبت‌ها یا حاصل‌ضرب را حساب کرده‌ای.",
+        "از ضریب ۳/۴ استفاده کرده‌ای، نه معکوس sin·cos."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
-  "examInspiredQuestions": 8,
+  "examInspiredQuestions": 10,
   "examSources": [
     {
       "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
@@ -1605,6 +1965,36 @@
       "sourceUrl": "https://s6.uupload.ir/filelink/YKLz30onnQVq_bbe5c4bec4/95656_gama.ir_q_lv65nf_cmxk.pdf",
       "reference": "صفحهٔ معرفی آزمون فصل ۲ و پاسخ تشریحی؛ لینک PDF فعلی 404 و شمارهٔ سؤال‌ها تأیید نشد.",
       "adaptation": "فقط به‌عنوان زمینهٔ سبک آزمون ثبت شد؛ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "1xAi — نمونه‌سؤال فصل ۲ ریاضی دهم (مثلثات)",
+      "sourceType": "exam-provider-ai-sample",
+      "sourceYear": "نامشخص؛ صفحه در 2026-11-30 بررسی شد",
+      "sourceUrl": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-2",
+      "reference": "سؤال ۱ دربارهٔ مختصات نقطهٔ انتهایی روی دایرهٔ واحد و رابطهٔ sin/cos؛ سؤال ۲ مدل دو نقطهٔ مشاهدهٔ برج با زاویه‌های ۳۰° و ۶۰° و فاصلهٔ ۲۰ متر. صفحه ۱۱ نمونهٔ چهارگزینه‌ای و ۱۴ سؤال کنکور تجربی را اعلام می‌کند.",
+      "adaptation": "q038 از رابطهٔ مؤلفهٔ عمودی/سینوس به شمارش زاویه‌های سازگار گسترش یافت؛ q040 صورت معکوس مدل دو مشاهده را می‌پرسد (ارتفاع معلوم، فاصلهٔ دو مشاهده‌گر مجهول) و زاویه‌ها/داده‌ها تغییر کرده‌اند. متن یا گزینه‌ها کپی نشده‌اند.",
+      "adaptedQuestionIds": [
+        "q2-season-02-038",
+        "q2-season-02-040"
+      ]
+    },
+    {
+      "sourceName": "گاما — آزمون‌های تستی فصل ۲ ریاضی دهم (درس‌های ۱ تا ۳)",
+      "sourceType": "exam-provider-test-list",
+      "sourceYear": "نامشخص",
+      "sourceUrl": "https://gama.ir/search?type=azmoon",
+      "reference": "پست رسمی کانال گاما فهرست آزمون‌های فصل ۲، درس ۱ (نسبت‌های مثلثاتی)، درس ۲ (دایرهٔ مثلثاتی) و درس ۳ (روابط بین نسبت‌ها) را معرفی می‌کند؛ فایل سؤال‌های مستقیم در این run بازیابی نشد.",
+      "adaptation": "فقط برای تأیید پوشش سه درس و تنوع سبک آزمون استفاده شد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "آزمون فصل ۲ ریاضی دهم — آوای خوزستان / گاما، آبان ۱۴۰۱",
+      "sourceType": "school-exam-link-archived",
+      "sourceYear": "۱۴۰۱",
+      "sourceUrl": "https://asgharbojari10.blogfa.com/",
+      "reference": "صفحهٔ بایگانی عنوان آزمون فصل ۲ و تاریخ آبان ۱۴۰۱ را نشان می‌دهد؛ لینک PDF مستقیم فعلی به فایل حذف‌شده/۴۰۴ می‌رسد.",
+      "adaptation": "منبع برای تأیید سبک امتحان مدرسه ثبت شد، اما چون PDF قابل بازیابی نبود، هیچ سؤال مشخصی به آن نسبت داده نشد.",
       "adaptedQuestionIds": []
     }
   ],
