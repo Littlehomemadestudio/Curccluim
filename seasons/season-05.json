@@ -212,7 +212,7 @@
       "template": "function-not-injective",
       "fingerprint": "s5-unique-003",
       "difficulty": 2,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">رابطهٔ<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,4),(2,4),(3,5)</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>تابع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است،<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>اما<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>یک‌به‌یک<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>نیست<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">. </span>دلیل<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>کدام<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
       "options": [
         "<span dir=\"rtl\">چون<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>دو<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>ورودی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>خروجی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>مشترک<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> ۴ </span>دارند<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">.</span></span>",
@@ -1460,7 +1460,7 @@
       "template": "opposite-quadratic-ranges",
       "fingerprint": "s5-unique-029",
       "difficulty": 2,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">برد<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>دو<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>تابع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x²</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>و<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=−x²</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>روی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>اعداد<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>حقیقی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>چه<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>اشتراکی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>دارد؟</p>",
       "options": [
         "<span dir=\"rtl\">فقط<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span></span>",
@@ -1652,7 +1652,7 @@
       "template": "absolute-quadratic-equality",
       "fingerprint": "s5-unique-033",
       "difficulty": 3,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>چه<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> x</span>هایی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|x−2|=(x−2)²</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برقرار<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span></span>",
