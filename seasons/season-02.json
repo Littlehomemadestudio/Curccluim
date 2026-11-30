@@ -1,0 +1,577 @@
+{
+  "version": 2,
+  "totalQuestions": 12,
+  "questions": [
+    {
+      "id": "q2-season-02-001",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "cos-sine-product-difference",
+      "fingerprint": "s2-r-cos-sine-product-difference",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">زاویهٔ A حاده است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosA=4/5</span> . مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−sinA·cosA</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13/25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12/25</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از فیثاغورس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=3/5</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−12/25=13/25</span>.</p>",
+      "conceptHint": "از فیثاغورس سینوس را پیدا کن.",
+      "hints": [
+        "از فیثاغورس سینوس را پیدا کن.",
+        "سینوس و کسینوس را ضرب و از ۱ کم کن."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "به جای سینوس از کسینوس استفاده کردن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-002",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "similar-triangle-scale",
+      "fingerprint": "s2-r-similar-triangle-scale",
+      "difficulty": 3,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">دو مثلث قائم‌الزاویه مشابه‌اند. در مثلث کوچک ضلع مقابل زاویهٔ مشترک ۶ و وتر ۱۰ است. اگر وتر مثلث بزرگ ۲۵ باشد، ضلع مقابل آن زاویه چند است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6/10=3/5</span> ثابت است؛ ضلع مقابل بزرگ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25×3/5=15</span> می‌شود.</p>",
+      "conceptHint": "نسبت متناظر در مثلث‌های مشابه ثابت است.",
+      "hints": [
+        "نسبت متناظر در مثلث‌های مشابه ثابت است.",
+        "۳/۵ را در ۲۵ ضرب کن."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "جمع به جای ضرب در ضریب تشابه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-003",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "tan30-reverse-sides",
+      "fingerprint": "s2-s-tan30-reverse-sides",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموزی می‌گوید در مثلث ۳۰-۶۰-۹۰، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=√3</span> . اصلاح درست چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=√3/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=√3/2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ضلع مقابل ۳۰ کوتاه‌تر است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=1/√3=√3/3</span>.</p>",
+      "conceptHint": "تانژانت = مقابل ÷ مجاور.",
+      "hints": [
+        "تانژانت = مقابل ÷ مجاور.",
+        "ضلع کوتاه را بر ضلع بلند قائم تقسیم کن."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "معکوس گرفتن تانژانت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-004",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "area-sine-acute-inference",
+      "fingerprint": "s2-s-area-sine-acute-inference",
+      "difficulty": 4,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">مساحت مثلثی با دو ضلع ۶ و ۱۰ و زاویهٔ حادهٔ بین آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15√3</span> است. زاویه چند درجه است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">90°</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">S=30sinθ</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=√3/2</span>؛ حاده بودن یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span>.</p>",
+      "conceptHint": "فرمول مساحت با دو ضلع و سینوس را بنویس.",
+      "hints": [
+        "فرمول مساحت با دو ضلع و سینوس را بنویس.",
+        "سینوس را با زاویه‌های خاص تطبیق بده."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "نادیده گرفتن شرط حاده.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-005",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "sun-shadow-tan",
+      "fingerprint": "s2-r-sun-shadow-tan",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">تیر عمودی ۱۲ متر ارتفاع دارد و سایهٔ آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12√3</span> متر است. زاویهٔ ارتفاع خورشید کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">75°</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=12/(12√3)=√3/3</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=30°</span>.</p>",
+      "conceptHint": "ارتفاع و سایه دو ضلع قائم‌اند.",
+      "hints": [
+        "ارتفاع و سایه دو ضلع قائم‌اند.",
+        "ارتفاع را بر سایه تقسیم کن."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "استفاده از سینوس به جای تانژانت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-006",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "complement-sine-cosine-rule",
+      "fingerprint": "s2-s-complement-sine-cosine-rule",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">چرا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin60°=cos30°</span> ؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cos(90°−θ)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=sin(90°−θ)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=sin(180°−θ</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">سینوس هر زاویه برابر کسینوس مکمل آن است؛ ۶۰ و ۳۰ مکمل‌اند.</p>",
+      "conceptHint": "۶۰ و ۳۰ را از نظر مجموع بررسی کن.",
+      "hints": [
+        "۶۰ و ۳۰ را از نظر مجموع بررسی کن.",
+        "رابطهٔ سینوس و کسینوس مکمل را به یاد بیاور."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "برابر دانستن sin و cos یک زاویه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-007",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "tan-leg-ratio",
+      "fingerprint": "s2-r-tan-leg-ratio",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در مثلث قائم‌الزاویه، ضلع مقابل A به ضلع مجاور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/12</span> دارد. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA=9/12=3/4</span>.</p>",
+      "conceptHint": "تعریف تانژانت را به یاد بیاور.",
+      "hints": [
+        "تعریف تانژانت را به یاد بیاور.",
+        "۹/۱۲ را ساده کن."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "انتخاب نسبت معکوس.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-02-008",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "acute-sine-angle",
+      "fingerprint": "s2-s-acute-sine-angle",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر A حاده و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=1/2</span> باشد، اندازهٔ آن کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">سینوس ۳۰ درجه نیم است؛ چون A حاده است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=30°</span>.</p>",
+      "conceptHint": "سینوس نیم را در جدول پیدا کن.",
+      "hints": [
+        "سینوس نیم را در جدول پیدا کن.",
+        "شرط حاده زاویهٔ ۱۵۰ را رد می‌کند."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "نادیده گرفتن حاده بودن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-009",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-area-hypotenuse",
+      "fingerprint": "s2-r-tan-area-hypotenuse",
+      "difficulty": 4,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">مثلث قائم‌الزاویه‌ای مساحت ۶۰ و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA=3/4</span> دارد. طول وتر کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5√10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3√10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10√5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ضلع‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3k,4k</span>؛ از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6k²=60</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=√10</span> و وتر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5√10</span>.</p>",
+      "conceptHint": "تانژانت ۳/۴ یعنی ضلع‌ها ۳k و ۴k.",
+      "hints": [
+        "تانژانت ۳/۴ یعنی ضلع‌ها ۳k و ۴k.",
+        "از مساحت k و سپس وتر را پیدا کن."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "پیدا کردن وتر قبل از تعیین k.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-010",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "special-sine-cosine-pair",
+      "fingerprint": "s2-s-special-sine-cosine-pair",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام تساوی برای زاویه‌های خاص درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin60°=cos30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin30°=cos30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan30°=tan60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos60°=sin45°</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">سینوس ۶۰ و کسینوس ۳۰ هر دو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3/2</span> هستند.</p>",
+      "conceptHint": "مقادیر دقیق ۳۰ و ۶۰ را بنویس.",
+      "hints": [
+        "مقادیر دقیق ۳۰ و ۶۰ را بنویس.",
+        "سینوس و کسینوس مکمل برابرند."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "برابر دانستن سینوس و کسینوس یک زاویه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-011",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "included-angle-two-solutions",
+      "fingerprint": "s2-r-included-angle-two-solutions",
+      "difficulty": 3,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">مساحت مثلثی با ضلع‌های ۸ و ۱۰ و زاویهٔ بین آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40√3</span> است. زاویهٔ بین ۰ و ۱۸۰ درجه کدام می‌تواند باشد؟</p>",
+      "options": [
+        "<p dir=\"rtl\">فقط ۶۰°</p>",
+        "<p dir=\"rtl\">فقط ۱۲۰°</p>",
+        "<p dir=\"rtl\">۶۰° یا ۱۲۰°</p>",
+        "<p dir=\"rtl\">۹۰°</p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=40√3/40=√3/2</span>؛ زاویه‌های ۶۰ و ۱۲۰ هر دو ممکن‌اند.</p>",
+      "conceptHint": "مساحت را به سینوس تبدیل کن.",
+      "hints": [
+        "مساحت را به سینوس تبدیل کن.",
+        "سینوس زاویه‌های مکمل یکسان است."
+      ],
+      "conceptExplanation": "نسبت اضلاع و چهار نسبت مثلثاتی",
+      "commonMistake": "فرض کردن زاویه حتماً حاده.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-012",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 32,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-cot-relation-inverse",
+      "fingerprint": "s2-s-tan-cot-relation-inverse",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">زاویهٔ حادهٔ θ شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=3cotθ</span> را دارد. θ کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">75°</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cotθ=1/tanθ</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ=3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=√3</span>؛ زاویه ۶۰ است.</p>",
+      "conceptHint": "cot را معکوس tan بنویس.",
+      "hints": [
+        "cot را معکوس tan بنویس.",
+        "با ضرب در tan مربع آن را پیدا کن."
+      ],
+      "conceptExplanation": "مقادیر دقیق نسبت‌های زاویه‌های ۳۰، ۴۵ و ۶۰ درجه",
+      "commonMistake": "فراموش کردن انتخاب علامت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    }
+  ],
+  "examInspiredQuestions": 8,
+  "examSources": [
+    {
+      "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
+      "sourceType": "school-question-bank",
+      "sourceYear": "۱۳۹۶–۱۳۹۷",
+      "sourceUrl": "https://mathplus-mds.ir/wp-content/uploads/2020/03/%D9%86%D9%85%D9%88%D9%86%D9%87-%D8%B3%D9%88%D8%A7%D9%84-%D8%B9%D8%A7%D9%84%DB%8C-%D9%81%D8%B5%D9%84-%D8%A8%D9%87-%D9%81%D8%B5%D9%84-%D8%AF%D9%87%D9%85-%D9%86%D8%AC%D8%B1%D8%A8%DB%8C.pdf",
+      "reference": "فصل ۲، سؤال‌های ۱ تا ۷؛ PDF صفحهٔ ۲۳ (حرکت روی دایره، مقایسهٔ نسبت‌ها، شیب، اندازه‌گیری و ربع).",
+      "adaptation": "از تیپ استدلال و مهارت الهام گرفته شد؛ صورت، داده‌ها و گزینه‌ها تازه‌اند.",
+      "adaptedQuestionIds": [
+        "q2-season-02-005",
+        "q2-season-02-014",
+        "q2-season-02-015",
+        "q2-season-02-018",
+        "q2-season-02-020",
+        "q2-season-02-023",
+        "q2-season-02-024",
+        "q2-season-02-034"
+      ]
+    },
+    {
+      "sourceName": "آزمون فصل دوم ریاضی (۱) دهم — مثلثات، آبان ۱۴۰۱ (آوای خوزستان/Gama mirror)",
+      "sourceType": "exam-reference-expired-link",
+      "sourceYear": "۱۴۰۱",
+      "sourceUrl": "https://s6.uupload.ir/filelink/YKLz30onnQVq_bbe5c4bec4/95656_gama.ir_q_lv65nf_cmxk.pdf",
+      "reference": "صفحهٔ معرفی آزمون فصل ۲ و پاسخ تشریحی؛ لینک PDF فعلی 404 و شمارهٔ سؤال‌ها تأیید نشد.",
+      "adaptation": "فقط به‌عنوان زمینهٔ سبک آزمون ثبت شد؛ سؤال مشخصی به این منبع نسبت داده نشده.",
+      "adaptedQuestionIds": []
+    }
+  ],
+  "lastReviewedAt": "2026-11-30"
+}
