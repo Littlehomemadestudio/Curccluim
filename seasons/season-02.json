@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 24,
+  "totalQuestions": 35,
   "questions": [
     {
       "id": "q2-season-02-001",
@@ -471,7 +471,7 @@
       "fingerprint": "s2-r-included-angle-two-solutions",
       "difficulty": 3,
       "questionType": "geometry",
-      "question": "<p dir=\"rtl\">مساحت مثلثی با ضلع‌های ۸ و ۱۰ و زاویهٔ بین آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40√3</span> است. زاویهٔ بین ۰ و ۱۸۰ درجه کدام می‌تواند باشد؟</p>",
+      "question": "<p dir=\"rtl\">مساحت مثلثی با ضلع‌های ۸ و ۱۰ و زاویهٔ بین آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20√3</span> است. زاویهٔ بین ۰ و ۱۸۰ درجه کدام می‌تواند باشد؟</p>",
       "options": [
         "<p dir=\"rtl\">فقط ۶۰°</p>",
         "<p dir=\"rtl\">فقط ۱۲۰°</p>",
@@ -480,7 +480,7 @@
       ],
       "correctIndex": 2,
       "correctAnswer": "3",
-      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=40√3/40=√3/2</span>؛ زاویه‌های ۶۰ و ۱۲۰ هر دو ممکن‌اند.</p>",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">S=40sinθ</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=20√3/40=√3/2</span>؛ زاویهٔ بین دو ضلع می‌تواند ۶۰ یا ۱۲۰ درجه باشد.</p>",
       "conceptHint": "مساحت را به سینوس تبدیل کن.",
       "hints": [
         "مساحت را به سینوس تبدیل کن.",
@@ -1081,6 +1081,501 @@
       ],
       "estimatedSeconds": 22,
       "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-02-025",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "identity-square-proof",
+      "fingerprint": "s2-identities-identity-square-proof",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام گزاره برای هر زاویهٔ حقیقی درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ−cos²θ=1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">رابطهٔ بنیادی از فیثاغورس به دست می‌آید: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> .</p>",
+      "conceptHint": "به اتحاد بنیادی فکر کن.",
+      "hints": [
+        "به اتحاد بنیادی فکر کن.",
+        "در اتحاد هر دو نسبت به توان دوم هستند."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "حذف توان دوم از سینوس و کسینوس.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-026",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "tan-cot-equality-quadrant",
+      "fingerprint": "s2-identities-tan-cot-equality-quadrant",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=cotθ</span> و θ در ربع دوم باشد، زاویهٔ θ کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">135°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ=1</span> و در ربع دوم tan منفی است؛ بنابراین زاویهٔ ۱۳۵ درجه.</p>",
+      "conceptHint": "cot را معکوس tan بنویس.",
+      "hints": [
+        "cot را معکوس tan بنویس.",
+        "در ربع دوم tan=−1."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "فراموش کردن علامت تانژانت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-027",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-identity-proof",
+      "fingerprint": "s2-identities-tan-identity-proof",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">کدام زنجیره با شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> اثبات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+tan²θ=1/cos²θ</span> است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ/cos²θ+1=1/cos²θ</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ/sin²θ=1/cos²θ</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sin²+cos²)/cos²=sin²+cos²</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=cos²</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span> را بر cos² تقسیم می‌کنیم؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²/cos²+cos²/cos²=1/cos²</span> .</p>",
+      "conceptHint": "اتحاد بنیادی را بر cos² تقسیم کن.",
+      "hints": [
+        "اتحاد بنیادی را بر cos² تقسیم کن.",
+        "هر جمله را جدا تقسیم کن و tan² را تشخیص بده."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "تقسیم نکردن همهٔ جمله‌ها.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-028",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "sin-cos-sum-counterexample",
+      "fingerprint": "s2-identities-sin-cos-sum-counterexample",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> نمی‌توان نتیجه گرفت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=1</span> . برای رد ادعا با زاویهٔ ۴۵ درجه، مقدار جمع چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در ۴۵ درجه هر دو نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2/2</span> و جمع آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> است، نه ۱.</p>",
+      "conceptHint": "مقادیر دقیق ۴۵ درجه را بنویس.",
+      "hints": [
+        "مقادیر دقیق ۴۵ درجه را بنویس.",
+        "دو مقدار √۲/۲ را جمع کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "جمع نسبت‌ها را با جمع مربع‌ها اشتباه گرفتن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-029",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "sine-square-cos-simplify",
+      "fingerprint": "s2-identities-sine-square-cos-simplify",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1−sin²θ)/cosθ</span> ساده‌شده کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−sin²θ=cos²θ</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ/cosθ=cosθ</span> .</p>",
+      "conceptHint": "صورت را با اتحاد بنیادی تبدیل کن.",
+      "hints": [
+        "صورت را با اتحاد بنیادی تبدیل کن.",
+        "cos² را بر cos ساده کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "ساده‌سازی نادرست توان.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-030",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "tan-cot-sum-identity",
+      "fingerprint": "s2-identities-tan-cot-sum-identity",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">با فرض تعریف شدن هر دو نسبت، کدام تساوی درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=sinθ+cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1/(sinθcosθ)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ−cotθ=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ×cotθ=sin²θ</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin/cos+cos/sin=(sin²+cos²)/(sin cos)=1/(sin cos</span> .</p>",
+      "conceptHint": "tan و cot را به sin و cos تبدیل کن.",
+      "hints": [
+        "tan و cot را به sin و cos تبدیل کن.",
+        "مخرج مشترک بگیر و اتحاد بنیادی را اعمال کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "جمع نسبت‌ها بدون مخرج مشترک.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-02-031",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "tan-denominator-identity",
+      "fingerprint": "s2-identities-tan-denominator-identity",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/(1+tan²θ</span> برابر کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cos²θ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+tan²θ=1/cos²θ</span>؛ پس معکوس آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ</span> است.</p>",
+      "conceptHint": "مخرج را با اتحاد تانژانت جایگزین کن.",
+      "hints": [
+        "مخرج را با اتحاد تانژانت جایگزین کن.",
+        "معکوسِ ۱/cos² را بنویس."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "معکوس گرفتن فقط از tan².",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-032",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "conjugate-trig-rationalize",
+      "fingerprint": "s2-identities-conjugate-trig-rationalize",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ≠1</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ/(1−sinθ</span> را ساده کنید.</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cosθ</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ=(1−sinθ)(1+sinθ</span>؛ عامل مشترک حذف و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+sinθ</span> باقی می‌ماند.</p>",
+      "conceptHint": "cos² را به تفاضل مربع‌ها تبدیل کن.",
+      "hints": [
+        "cos² را به تفاضل مربع‌ها تبدیل کن.",
+        "عامل ۱−sin را حذف کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "حذف عامل بدون توجه به شرط.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-033",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "tan-sin-cos-relationship",
+      "fingerprint": "s2-identities-tan-sin-cos-relationship",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">برای زاویه‌ای که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ≠0</span> است، تانژانت با کدام عبارت برابر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ/sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ×cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">تعریف تانژانت: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=sinθ/cosθ</span> .</p>",
+      "conceptHint": "تعریف تانژانت را به یاد بیاور.",
+      "hints": [
+        "تعریف تانژانت را به یاد بیاور.",
+        "صورت سینوس و مخرج کسینوس است."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "جابجا کردن سینوس و کسینوس.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-02-034",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "tan-square-ratio-evaluate",
+      "fingerprint": "s2-identities-tan-square-ratio-evaluate",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=2</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ−cos²θ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²=4/5, cos²=1/5</span>؛ تفاضل ۳/۵.</p>",
+      "conceptHint": "tan را به نسبت مربع sin و cos تبدیل کن.",
+      "hints": [
+        "tan را به نسبت مربع sin و cos تبدیل کن.",
+        "از مجموع مربع‌ها برابر یک استفاده کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "فرض کردن tan=2 یعنی sin=2.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-035",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "identity-synthesis-known-sine",
+      "fingerprint": "s2-identities-identity-synthesis-known-sine",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">زاویهٔ θ حاده و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=3/5</span> است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1+tan²θ)cos²θ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25/16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16/25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/25</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=4/5, tanθ=3/4</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1+9/16)×16/25=1</span> .</p>",
+      "conceptHint": "ابتدا با اتحاد بنیادی cos را پیدا کن.",
+      "hints": [
+        "ابتدا با اتحاد بنیادی cos را پیدا کن.",
+        "tan را به دست آور و کل عبارت را حساب کن."
+      ],
+      "conceptExplanation": "اتحاد بنیادی و ساده‌سازی نسبت‌های مثلثاتی",
+      "commonMistake": "فراموش کردن ضرب نهایی.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
   "examInspiredQuestions": 8,
