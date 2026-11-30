@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 19,
+  "totalQuestions": 23,
   "questions": [
     {
       "id": "q2-season-03-001",
@@ -856,6 +856,186 @@
       ],
       "estimatedSeconds": 22,
       "masteryWeight": 0.8
+    },
+    {
+      "id": "q2-season-03-020",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "rational-power-division-mix",
+      "fingerprint": "s3-exp-rational-rational-power-division-mix",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27^(2/3)/9^(1/2</span> را ساده کنید.</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"> <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27^(2/3)=9</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9^(1/2)=3</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/3=3</span>.</p>",
+      "conceptHint": "توان کسری را به ریشه تبدیل کن.",
+      "hints": [
+        "توان کسری را به ریشه تبدیل کن.",
+        "حساب صورت و مخرج جداگانه، سپس تقسیم کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "ساده کردن قبل از محاسبهٔ دو توان.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1
+    },
+    {
+      "id": "q2-season-03-021",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "linear-to-area-scale",
+      "fingerprint": "s3-exp-rational-linear-to-area-scale",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">اگر طول‌های یک شکل با ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32^(1/5</span> تغییر کند، ضریب تغییر مساحت کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ضریب مساحت ضریب طول را به توان ۲ می‌رساند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(32^(1/5))²=32^(2/5)=4</span> .</p>",
+      "conceptHint": "مساحت با مربع ضریب طول تغییر می‌کند.",
+      "hints": [
+        "مساحت با مربع ضریب طول تغییر می‌کند.",
+        "توان ۱/۵ را دو برابر کن و مقدار را حساب کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "استفاده از ضریب طول به جای ضریب مساحت.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-03-022",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rational-power-equation-27",
+      "fingerprint": "s3-exp-rational-rational-power-equation-27",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^(3/2)=27</span> باشد، x کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">27</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">81</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دو طرف را به توان ۲/۳ می‌رسانیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=27^(2/3)=9</span> .</p>",
+      "conceptHint": "توان ۳/۲ را با توان معکوس خنثی کن.",
+      "hints": [
+        "توان ۳/۲ را با توان معکوس خنثی کن.",
+        "۲/۳ را به ۲۷ اعمال کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "به اشتباه x را برابر ۲۷ گرفتن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-03-023",
+      "chapterId": "ch3",
+      "sectionId": "ch3-l3",
+      "skill": "exp-rational",
+      "skillName": "توان‌های گویا",
+      "sourcePages": [
+        59,
+        62
+      ],
+      "bookPage": 60,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "compare-rational-exponents-a-greater-one",
+      "fingerprint": "s3-exp-rational-compare-rational-exponents-a-greater-one",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a>1</span> کدام عبارت بزرگ‌تر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(2/3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(3/4)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">برای پایهٔ بزرگ‌تر از ۱، توان بزرگ‌تر مقدار بزرگ‌تری می‌دهد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4>2/3>1/3>−1/3</span> .</p>",
+      "conceptHint": "پایه از ۱ بزرگ‌تر است؛ ترتیب توان‌ها را مقایسه کن.",
+      "hints": [
+        "پایه از ۱ بزرگ‌تر است؛ ترتیب توان‌ها را مقایسه کن.",
+        "توان‌ها را از کوچک به بزرگ مرتب کن."
+      ],
+      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
+      "commonMistake": "مقایسهٔ توان‌ها بدون توجه به پایه.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
     }
   ],
   "examInspiredQuestions": 10,
