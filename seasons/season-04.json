@@ -269,7 +269,7 @@
       "template": "solution-set-overlap",
       "fingerprint": "s4-unique-004",
       "difficulty": 2,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">دو<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>معادله<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−4)²=9</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>و<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+2)²=9</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>داده<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>شده‌اند<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">. </span>عددی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>که<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>در<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>مجموعهٔ<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>جواب<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>هر<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>دو<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>باشد<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>کدام<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5</span></span>",
@@ -845,7 +845,7 @@
       "template": "parabola-intersection",
       "fingerprint": "s4-unique-016",
       "difficulty": 2,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">دو<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>سهمی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x²−2x</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>و<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x²−6x+8</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>در<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>کدام<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>نقطه<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>همدیگر<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>را<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>قطع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>می‌کنند؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,0)</span></span>",
@@ -1085,7 +1085,7 @@
       "template": "parabola-above-below",
       "fingerprint": "s4-unique-021",
       "difficulty": 3,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>چه<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> x</span>هایی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>سهمیِ<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−(x−2)²+7</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>بالاتر<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>از<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=(x−2)²−1</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<x<4</span></span>",
@@ -1613,7 +1613,7 @@
       "template": "double-root-sign",
       "fingerprint": "s4-unique-032",
       "difficulty": 3,
-      "questionType": "comparison",
+      "questionType": "conceptual",
       "question": "<p dir=\"rtl\">عبارت<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+1)²>0</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>چه<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>زمانی<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برقرار<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>نیست؟</p>",
       "options": [
         "<span dir=\"rtl\">برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>همهٔ<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>اعداد<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>حقیقی</span>",
