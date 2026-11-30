@@ -1830,7 +1830,7 @@
       ],
       "correctIndex": 2,
       "correctAnswer": "3",
-      "solution": "<p dir=\"rtl\">از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²=(x−y)(x+y)</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45=5(x+y</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=9</span> .</p>",
+      "solution": "<p dir=\"rtl\">از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²=(x−y)(x+y)</span> استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45=5(x+y)</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=9</span> .</p>",
       "conceptHint": "عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−y²</span> را به حاصل‌ضرب دو عبارت تبدیل کن.",
       "hints": [
         "اتحاد تفاضل مربع‌ها را به کار ببر.",
