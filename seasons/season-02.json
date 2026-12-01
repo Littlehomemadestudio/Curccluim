@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 51,
+  "totalQuestions": 59,
   "questions": [
     {
       "id": "q2-season-02-001",
@@ -2296,9 +2296,369 @@
       ],
       "estimatedSeconds": 60,
       "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-052",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 33,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "rise-run-tangent-difference",
+      "fingerprint": "s2-run2-rise-run-tangent-difference",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو مسیر شیب‌دار A و B نسبت ارتفاع به افقِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6/8</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span> دارند. کدام تانژانت بزرگ‌تر است و اختلاف دو مقدار چقدر است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">مسیر B، به اندازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span></span>",
+        "<span dir=\"rtl\">برابرند</span>",
+        "<span dir=\"rtl\">مسیر A، به اندازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span></span>",
+        "<span dir=\"rtl\">مسیر A، به اندازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan A=6/8=3/4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan B=5/12</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4=9/12</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan A−tan B=9/12−5/12=1/3</span> . مسیر A بزرگ‌تر است و اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">تانژانت زاویهٔ مسیر، نسبت ارتفاع به فاصلهٔ افقی است؛ دو کسر را مقایسه کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تانژانت زاویهٔ مسیر، نسبت ارتفاع به فاصلهٔ افقی است؛ دو کسر را مقایسه کن.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4=9/12</span>؛ حال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/12</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span> را کم کن.</p>"
+      ],
+      "conceptExplanation": "مقایسهٔ دو تانژانت از نسبت ارتفاع و افق با تفاضل دقیق کسرها",
+      "commonMistake": "کسرها را بدون ساده‌سازی یا با مخرج‌های متفاوت مستقیم مقایسه کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span> کوچک‌تر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span> است؛ پس مسیر B برنده نیست.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span> برابر نیستند.</p>",
+        "",
+        "<p dir=\"rtl\">تفاضل درست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/12−5/12=1/3</span> است، نه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span> .</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-053",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-special-angles",
+      "skillName": "زاویه‌های خاص",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 33,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "special-angle-area-perimeter-reconstruction",
+      "fingerprint": "s2-run2-special-angle-area-perimeter",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">در مثلث قائم‌الزاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°–60°–90°</span>، ضلع کوتاه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> و ضلع روبه‌روی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60°</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x√3</span> است. اگر مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24√3</span> باشد، محیط کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12+12√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12+8√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24+4√3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24+12√3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²√3/2=24√3</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=48</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4√3</span> . ضلع بلند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span> و وتر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8√3</span> است؛ محیط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4√3+12+8√3=12+12√3</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">نسبت ضلع‌های مثلث <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°–60°–90°</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1:√3:2</span> است؛ هر سه را برحسب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نسبت ضلع‌های مثلث <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°–60°–90°</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1:√3:2</span> است؛ هر سه را برحسب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> بنویس.</p>",
+        "<p dir=\"rtl\">از مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²√3/2=24√3</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> را به دست آور؛ سپس سه ضلع را جمع کن.</p>"
+      ],
+      "conceptExplanation": "ترکیب نسبت‌های مثلث ۳۰–۶۰–۹۰ با مساحت و بازسازی محیط",
+      "commonMistake": "نسبت ضلع‌ها را نادرست نسبت داده یا پس از یافتن ضلع کوتاه، محیط را کامل جمع نکرده است.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">ضلع بلند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span> است، اما محیط شامل ضلع کوتاه و وتر هم می‌شود.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4√3</span> است؛ محیط به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12+12√3</span> می‌رسد.</p>",
+        "<p dir=\"rtl\">وتر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8√3</span> است؛ سه ضلع را جداگانه جمع کن.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-054",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 39,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "unit-circle-equal-sine-cosine-period-count",
+      "fingerprint": "s2-run2-unit-circle-equal-sine-cosine-period-count",
+      "difficulty": 3,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0°≤θ&lt;720°</span> شرط‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cosθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ&lt;0</span> برقرارند. چند زاویه وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cosθ</span> در یک دور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°</span> است. شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ&lt;0</span> فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°</span> را نگه می‌دارد. در دور دوم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">585°</span> نیز پذیرفته می‌شود؛ پس دو زاویه.</p>",
+      "conceptHint": "<p dir=\"rtl\">برابری سینوس و کسینوس، خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> را روی دایرهٔ واحد مشخص می‌کند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برابری سینوس و کسینوس، خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> را روی دایرهٔ واحد مشخص می‌کند.</p>",
+        "<p dir=\"rtl\">در یک دور، شرط کسینوس منفی فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">225°</span> را نگه می‌دارد؛ یک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360°</span> اضافه کن و بشمار.</p>"
+      ],
+      "conceptExplanation": "حل برابری نسبت‌ها روی دایرهٔ واحد همراه با شرط ربع و دورهٔ ۳۶۰ درجه",
+      "commonMistake": "هر دو زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=cosθ</span> را نگه داشته یا برای دور دوم زاویهٔ نامعتبر را هم شمرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">یک زاویه در دور اول و یک هم‌پایان در دور دوم وجود دارد.</p>",
+        "",
+        "<p dir=\"rtl\">شرط کسینوس منفی، یکی از دو زاویهٔ دور اول را حذف می‌کند.</p>",
+        "<p dir=\"rtl\">در هر دور فقط یک زاویه با شرط کسینوس منفی داریم؛ دو دور، دو پاسخ.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-055",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 39,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-line-intersection-coordinate",
+      "fingerprint": "s2-run2-unit-circle-line-intersection-coordinate",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2x</span> دایرهٔ واحد را قطع می‌کند. نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> در ربع سوم قرار دارد. مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> و مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(−2/√5,−1/√5), tanθ=1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(−1/√5,−2/√5), tanθ=2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(1/√5,2/√5), tanθ=2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(−1/√5,2/√5), tanθ=−2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span> می‌دهد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x²=1</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=±1/√5</span> . ربع سوم هر دو مختصات را منفی می‌کند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(−1/√5,−2/√5)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=y/x=2</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">رابطهٔ خط را در معادلهٔ دایرهٔ واحد جای‌گذاری کن تا فقط x باقی بماند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">رابطهٔ خط را در معادلهٔ دایرهٔ واحد جای‌گذاری کن تا فقط x باقی بماند.</p>",
+        "<p dir=\"rtl\">پس از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²=1/5</span>، علامت هر دو مختصات را از ربع سوم انتخاب کن و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y/x</span> را حساب کن.</p>"
+      ],
+      "conceptExplanation": "تقاطع خط از مبدأ با دایرهٔ واحد و تعیین مختصات از ربع",
+      "commonMistake": "علامت مختصات را از ربع سوم درست انتخاب نکرده یا نسبت y به x را وارونه کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">در خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2x</span>، نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y/x=2</span> است؛ این گزینه آن را نقض می‌کند.</p>",
+        "",
+        "<p dir=\"rtl\">مختصات مثبت به ربع اول تعلق دارند، نه ربع سوم.</p>",
+        "<p dir=\"rtl\">در ربع سوم y نیز منفی است؛ تانژانت نسبت دو مختصات هم‌علامت، مثبت می‌شود.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-056",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "identity-sum-to-product-tan-cot",
+      "fingerprint": "s2-run2-identity-sum-to-product-tan-cot",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">زاویه در ربع دوم است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=1/2</span> . مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−8/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ+cosθ)²=1+2sinθcosθ</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=−3/8</span> . از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)</span> نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−8/3</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">مربع مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> را باز کن تا حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ</span> پیدا شود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مربع مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> را باز کن تا حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ</span> پیدا شود.</p>",
+        "<p dir=\"rtl\">حاصل‌ضرب را پیدا کن؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1/(sinθcosθ</span> را به کار ببر.</p>"
+      ],
+      "conceptExplanation": "استنتاج حاصل‌ضرب از مربع مجموع و تبدیل به tan و cot",
+      "commonMistake": "مربع مجموع را بدون جملهٔ میانی نوشته یا حاصل‌ضرب را به جای معکوس آن در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> گذاشته است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">علامت مثبت با ربع دوم سازگار نیست؛ حاصل‌ضرب سینوس و کسینوس منفی است.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/8</span> حاصل‌ضرب است، نه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> .</p>",
+        "",
+        "<p dir=\"rtl\">علامت مثبت نادرست است و کسر نیز معکوسِ حاصل‌ضرب را لازم دارد.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-057",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 44,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "identity-tan-cot-to-sine-cosine-difference",
+      "fingerprint": "s2-run2-identity-tan-cot-to-difference",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">در ربع دوم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=−4</span> . مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√6/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√6/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1/(sinθcosθ)</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=−1/4</span> . آنگاه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ−cosθ)²=1−2sinθcosθ=3/2</span> . در ربع دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ&gt;0</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(3/2)=√6/2</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به حاصل‌ضرب سینوس و کسینوس تبدیل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به حاصل‌ضرب سینوس و کسینوس تبدیل کن.</p>",
+        "<p dir=\"rtl\">مربع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ</span> را با اتحاد بنیادی محاسبه کن و علامت را از ربع دوم تعیین کن.</p>"
+      ],
+      "conceptExplanation": "ترکیب رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> با مربع تفاضل سینوس و کسینوس و انتخاب علامت",
+      "commonMistake": "حاصل‌ضرب را نادرست وارونه کرده یا ریشهٔ مثبت/منفی را بدون توجه به ربع انتخاب کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">مربع تفاضل برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> است، پس ریشه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√6/2</span> می‌شود.</p>",
+        "",
+        "<p dir=\"rtl\">در ربع دوم سینوس مثبت و کسینوس منفی است؛ تفاضل نمی‌تواند منفی باشد.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> با مقدار مربع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> سازگار نیست.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-058",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 45,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "identity-tangent-to-square-sum",
+      "fingerprint": "s2-run2-identity-tangent-to-square-sum",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">در ربع اول و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=2</span>، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ+cosθ)²</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/9</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=2</span> می‌دهد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ=4/5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ=1/5</span>؛ در ربع اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=2/5</span> . پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ+cosθ)²=1+2sinθcosθ=9/5</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span>، مقدار مربع‌های سینوس و کسینوس را تعیین کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span>، مقدار مربع‌های سینوس و کسینوس را تعیین کن.</p>",
+        "<p dir=\"rtl\">در ربع اول حاصل‌ضرب مثبت است؛ از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sin+cos)²=1+2sin cos</span> استفاده کن.</p>"
+      ],
+      "conceptExplanation": "استنتاج مربع مجموع سینوس و کسینوس از تانژانت و اتحاد بنیادی",
+      "commonMistake": "از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> به جای مربع آن استفاده کرده یا علامت حاصل‌ضرب را نادرست انتخاب کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²θ</span> است، نه مربع مجموع.</p>",
+        "",
+        "<p dir=\"rtl\">این <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ</span> است، نه مربع مجموع.</p>",
+        "<p dir=\"rtl\">معکوسِ جواب درست است؛ مربع مجموع از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+2sin cos</span> محاسبه می‌شود.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-059",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 46,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-cot-absolute-sum-proof",
+      "fingerprint": "s2-run2-tan-cot-absolute-sum-proof",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">برای هر زاویه‌ای که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cotθ</span> تعریف شده‌اند، کدام گزاره همواره درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ≥2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|tanθ+cotθ|≥2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|tanθ+cotθ|≤2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ·cotθ=2</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">بگذارید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t=tanθ</span>؛ چون نسبت‌ها تعریف شده‌اند، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t≠0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cotθ=1/t</span> . از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(t−1/t)²≥0</span> نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²+1/t²≥2</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(t+1/t)²=t²+1/t²+2≥4</span> و بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|tanθ+cotθ|≥2</span> . تساوی زمانی رخ می‌دهد که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t=±1</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">تانژانت و کتانژانت را با یک متغیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/t</span> جایگزین کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تانژانت و کتانژانت را با یک متغیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/t</span> جایگزین کن.</p>",
+        "<p dir=\"rtl\">از نامنفی بودن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(t−1/t)²</span>، کران <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²+1/t²</span> را بگیر؛ سپس مربع مجموع را بررسی کن.</p>"
+      ],
+      "conceptExplanation": "اثبات کران مطلق مجموع tan و cot از نامنفی بودن مربع",
+      "commonMistake": "شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθcotθ=1</span> را با کران مجموع اشتباه گرفته یا علامت را حذف کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">در ربع دوم مجموع منفی است؛ گزارهٔ بدون قدرمطلق همواره برقرار نیست.</p>",
+        "",
+        "<p dir=\"rtl\">این کران برعکس است؛ مقدار مطلق مجموع دست‌کم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> است.</p>",
+        "<p dir=\"rtl\">حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθcotθ</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> است، نه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> .</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     }
   ],
-  "examInspiredQuestions": 18,
+  "examInspiredQuestions": 26,
   "examSources": [
     {
       "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
@@ -2315,7 +2675,57 @@
         "q2-season-02-020",
         "q2-season-02-023",
         "q2-season-02-024",
-        "q2-season-02-034"
+        "q2-season-02-034",
+        "q2-season-02-052",
+        "q2-season-02-053",
+        "q2-season-02-054",
+        "q2-season-02-055",
+        "q2-season-02-056",
+        "q2-season-02-057",
+        "q2-season-02-058",
+        "q2-season-02-059"
+      ],
+      "questionAdaptations": [
+        {
+          "questionId": "q2-season-02-052",
+          "reference": "Q109",
+          "adaptationNote": "مقایسهٔ دو نسبت مثلثاتی؛ صورت تازه با دو نسبت ارتفاع/افق و تفاضل تانژانت‌ها."
+        },
+        {
+          "questionId": "q2-season-02-053",
+          "reference": "Q97 و Q98",
+          "adaptationNote": "از مسائل مساحت مثلث و شش‌ضلعی با زاویه‌های خاص الهام گرفته شد؛ داده‌ها و مسیر حل جدیدند."
+        },
+        {
+          "questionId": "q2-season-02-054",
+          "reference": "Q105 و Q106",
+          "adaptationNote": "از تعیین علامت و مختصات دایرهٔ مثلثاتی الهام گرفته شد؛ شرط دوره‌ای و شمارش تازه است."
+        },
+        {
+          "questionId": "q2-season-02-055",
+          "reference": "Q106",
+          "adaptationNote": "خط از مبدأ و دایرهٔ واحد؛ بازسازی مختصات از معادلهٔ خط و شرط ربع."
+        },
+        {
+          "questionId": "q2-season-02-056",
+          "reference": "Q99 و Q101",
+          "adaptationNote": "از اتحادهای ترکیبی الهام گرفته شد؛ مجموع معلوم به حاصل‌ضرب و سپس tan/cot تبدیل می‌شود."
+        },
+        {
+          "questionId": "q2-season-02-057",
+          "reference": "Q104 و Q108",
+          "adaptationNote": "از اثبات روابط مثلثاتی الهام گرفته شد؛ رابطهٔ tan/cot داده‌شده به تفاضل sin و cos بازگردانده می‌شود."
+        },
+        {
+          "questionId": "q2-season-02-058",
+          "reference": "Q101 و Q104",
+          "adaptationNote": "از محاسبات اتحادها الهام گرفته شد؛ تانژانت معلوم و مربع مجموع استنتاج می‌شود."
+        },
+        {
+          "questionId": "q2-season-02-059",
+          "reference": "Q104 و Q108",
+          "adaptationNote": "از قالب اثبات/اتحاد الهام گرفته شد؛ کران عمومی مجموع tan و cot با نامنفی بودن مربع ثابت می‌شود."
+        }
       ]
     },
     {
@@ -2425,7 +2835,130 @@
       "reference": "صفحهٔ معرفی، ۵ مجموعهٔ معلم‌تهیه‌شده (بشیر، شرفی، لهراب، اسکندری، قادری) و لینک‌های دانلود. دانلود PDF در این run با 502 شکست خورد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشد.",
       "adaptation": "فقط وجود و تنوع منابع امتحانی فصل را تأیید کرد؛ سؤال‌ها به‌طور مستقیم از PDFهای غیرقابل‌دسترسی اقتباس نشده‌اند.",
       "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "آزمون نوبت اول ریاضی (۱) دهم دبیرستان — دی ۱۳۹۹ (آوای خوزستان/Gama mirror)",
+      "sourceType": "school-exam-reference-unavailable",
+      "sourceYear": "۱۳۹۹",
+      "sourceUrl": "https://asgharbojari10.blogfa.com/?p=3",
+      "reference": "فهرست آزمون نوبت اول دی ۱۳۹۹ فصل‌های ۱ تا ۴ را در دامنهٔ آزمون معرفی می‌کند؛ فصل‌های ۲ و ۳ در فهرست هستند. لینک PDFهای درج‌شده قابل بازبینی نبودند.",
+      "adaptation": "فقط برای ثبت دامنهٔ آزمون مدرسه استفاده شد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشده است.",
+      "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-12-01"
+  "lastReviewedAt": "2026-12-01",
+  "auditSummary": {
+    "lastReviewedAt": "2026-12-01",
+    "addedQuestionIds": [
+      "q2-season-02-052",
+      "q2-season-02-053",
+      "q2-season-02-054",
+      "q2-season-02-055",
+      "q2-season-02-056",
+      "q2-season-02-057",
+      "q2-season-02-058",
+      "q2-season-02-059"
+    ],
+    "addedCount": 8,
+    "totalQuestions": 59,
+    "tierDistribution": {
+      "1": 4,
+      "2": 8,
+      "3": 25,
+      "4": 22
+    },
+    "lessonCoverage": {
+      "ch2-l1": 21,
+      "ch2-l2": 19,
+      "ch2-l3": 19
+    },
+    "skillCoverage": {
+      "trig-ratios": 11,
+      "trig-special-angles": 10,
+      "trig-unit-circle": 19,
+      "trig-identities": 19
+    },
+    "familyDistribution": {
+      "multi-step": 12,
+      "comparison": 10,
+      "error-id": 3,
+      "application": 5,
+      "conceptual": 6,
+      "direct": 7,
+      "reverse": 9,
+      "challenge": 7
+    },
+    "highTierCount": 47,
+    "highTierPct": 79.7,
+    "tier4Count": 22,
+    "tier4Pct": 37.3,
+    "uniqueIds": true,
+    "uniqueFingerprints": true,
+    "allOptionsDistinct": true,
+    "correctIndexConsistency": true,
+    "progressiveHints": true,
+    "examSourceCoverage": true,
+    "duplicateAudit": {
+      "exactTextMatchesAgainstExisting": 0,
+      "nearDuplicateThreshold": 0.55,
+      "nearDuplicateCandidatesReviewed": 2,
+      "maBankQuestionsCompared": 732,
+      "repositorySeasonsCompared": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSeasonFiles": [
+        6,
+        7
+      ],
+      "highestSimilarityScores": [
+        {
+          "questionId": "q2-season-02-056",
+          "score": 0.474,
+          "matchId": "q2-season-02-035",
+          "template": "identity-synthesis-known-sine"
+        },
+        {
+          "questionId": "q2-season-02-058",
+          "score": 0.471,
+          "matchId": "q2-season-02-043",
+          "template": "tan-cot-sum-quadrant-synthesis"
+        },
+        {
+          "questionId": "q2-season-02-057",
+          "score": 0.412,
+          "matchId": "q2-season-02-043",
+          "template": "tan-cot-sum-quadrant-synthesis"
+        },
+        {
+          "questionId": "q2-season-02-053",
+          "score": 0.333,
+          "matchId": "q2-season-02-045",
+          "template": "right-triangle-perimeter-area-reconstruction"
+        },
+        {
+          "questionId": "q2-season-02-059",
+          "score": 0.333,
+          "matchId": "q2-season-02-025",
+          "template": "identity-square-proof"
+        }
+      ]
+    },
+    "nearDuplicateReviewNotes": [
+      {
+        "questionId": "q2-season-02-056",
+        "matchId": "q2-season-02-035",
+        "note": "Sum-to-product reverse inference followed by tan+cot; unlike the known-sine identity simplification."
+      },
+      {
+        "questionId": "q2-season-02-058",
+        "matchId": "q2-season-02-043",
+        "note": "Derives a squared sum from tangent; the matched item derives tan+cot from quadrant and known sine/cosine."
+      }
+    ],
+    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation."
+  }
 }
