@@ -9,7 +9,7 @@
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
   "totalQuestions": 51,
-  "examInspiredQuestions": 43,
+  "examInspiredQuestions": 51,
   "examSources": [
     {
       "id": "ch6-aligebra-sample",
@@ -2678,38 +2678,38 @@
     }
   ],
   "auditSummary": {
-    "run": "run-2",
-    "totalQuestions": 43,
+    "run": "run-3",
+    "totalQuestions": 51,
     "tierDistribution": {
       "1": 2,
       "2": 4,
-      "3": 19,
-      "4": 18
+      "3": 23,
+      "4": 22
     },
     "lessonCoverage": {
-      "ch6-l1": 15,
-      "ch6-l2": 15,
-      "ch6-l3": 13
+      "ch6-l1": 17,
+      "ch6-l2": 18,
+      "ch6-l3": 16
     },
     "skillCoverage": {
-      "counting-principle": 15,
-      "permutation": 15,
-      "combination": 13
+      "counting-principle": 17,
+      "permutation": 18,
+      "combination": 16
     },
     "familyDistribution": {
-      "direct": 7,
+      "direct": 9,
       "error-id": 4,
-      "reverse": 6,
-      "multi-step": 6,
-      "comparison": 3,
-      "conceptual": 3,
-      "application": 6,
-      "challenge": 8
+      "reverse": 7,
+      "multi-step": 7,
+      "comparison": 4,
+      "conceptual": 4,
+      "application": 7,
+      "challenge": 9
     },
-    "highTierCount": 37,
-    "highTierPct": 86.05,
-    "tier4Count": 18,
-    "tier4Pct": 41.86,
+    "highTierCount": 45,
+    "highTierPct": 88.24,
+    "tier4Count": 22,
+    "tier4Pct": 43.14,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -2722,9 +2722,10 @@
     "formulaIsolationAudit": true,
     "allMathLTR": true,
     "scopeNotes": [
-      "پوشش سه درس فصل ۶؛ هر مهارت دارای سؤال مستقیم، سخت و خبره است.",
-      "run-2: هشت سؤال تازه افزوده شد؛ ۳ سؤال tier3 و ۵ سؤال tier4.",
-      "سؤال‌های جدید مستقل‌اند؛ منابع امتحانی فقط الهام ساختاری است و متن آزمون‌ها کپی نشده."
+      "پوشش سه درس فصل ۶؛ اصل شمارش، جایگشت و ترکیب با سؤال‌های مستقیم و سخت/خبره.",
+      "run-3: هشت سؤال جدید؛ ۴ سؤال tier3 و ۴ سؤال tier4.",
+      "q011 توضیح شمارش رنگ‌آمیزی مربع دقیق شد؛ q036 پاسخ شمارش به ۱۴۰ اصلاح شد.",
+      "متن کامل بعضی منابع ویدیویی در دسترس نبود؛ سؤال‌های جدید مستقل‌اند و از متن ندیده اقتباس ادعا نمی‌شود."
     ]
   },
   "lastReviewedAt": "2026-12-01"
