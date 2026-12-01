@@ -8,7 +8,7 @@
     170
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۷، صفحات چاپی ۱۴۱–۱۷۰؛ سه درس احتمال یا اندازه‌گیری شانس، مقدمه‌ای بر علم آمار/جامعه و نمونه، متغیر و انواع آن.",
-  "totalQuestions": 35,
+  "totalQuestions": 39,
   "examInspiredQuestions": 35,
   "examSources": [
     {
@@ -140,6 +140,29 @@
         "q2-season-07-034",
         "q2-season-07-035"
       ]
+    },
+    {
+      "id": "ch7-yaadestan-test",
+      "sourceName": "یادستان — آزمون و درسنامهٔ فصل ۷ آمار و احتمال",
+      "year": null,
+      "url": "https://yaadestan.com/school/math-10/ch-7-statistics-probability/",
+      "questionRef": "صفحهٔ فصل ۷: آزمون ۲۷ سؤال، ۲۰ دقیقه؛ مفاهیم جامعه/نمونه، فرایند علم آمار و انواع متغیر.",
+      "adaptationNote": "صفحهٔ عمومی آزمون و درسنامه بررسی شد. q036–q039 از مفاهیم و قالب آزمون الهام گرفته‌اند، اما صورت‌بندی، اعداد و راه‌حل‌ها مستقل هستند و متن سؤال کپی نشده است.",
+      "questionIds": [
+        "q2-season-07-036",
+        "q2-season-07-037",
+        "q2-season-07-038",
+        "q2-season-07-039"
+      ]
+    },
+    {
+      "id": "ch7-dyavari-national",
+      "sourceName": "یاوران دانش / Dyavari — سؤال‌های کنکور فصل ۷",
+      "year": "1398–1402",
+      "url": "https://dyavari.com/questions/t10-riazi-f7-s-1/",
+      "questionRef": "فهرست ۷ سؤال کنکور داخل و خارج ۱۳۹۸ تا ۱۴۰۲؛ صفحهٔ فهرست قابل مشاهده بود، متن کامل سؤال‌ها در این اجرا دسترسی نداشت.",
+      "adaptationNote": "برای ثبت مرجع آزمون واقعی؛ چون متن سؤال‌ها باز نشد، هیچ سؤال جدیدی به این منبع نسبت داده نشده است.",
+      "questionIds": []
     }
   ],
   "questions": [
@@ -1862,6 +1885,198 @@
         "ch7-aligebra-sample",
         "ch7-riazi-worksheet"
       ]
+    },
+    {
+      "id": "q2-season-07-036",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 153,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "census-all-32-class",
+      "fingerprint": "s7-original-036",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">در یک کلاس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفره، پژوهشگر می‌خواهد تعداد دقیق دانش‌آموزانی را بداند که در طرح کتاب‌خوانی شرکت کرده‌اند. او پاسخ هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> دانش‌آموز را ثبت می‌کند. کدام گزینه درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">جامعه و نمونه هر دو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفرند؛ بررسی کامل جامعه انجام شده است.</p>",
+        "<p dir=\"rtl\">جامعه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفر و نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span> نفر است.</p>",
+        "<p dir=\"rtl\">جامعه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span> نفر و نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفر است.</p>",
+        "<p dir=\"rtl\">چون نمونه‌گیری نشده، هیچ داده‌ای وجود ندارد.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">هدف، همهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> دانش‌آموز کلاس است و همه بررسی شده‌اند؛ بنابراین جامعه و نمونه هر دو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفرند و این سرشماری است.</p>",
+      "conceptHint": "<p dir=\"rtl\">جامعه را با هدف پژوهش برابر بگیر و ببین آیا همهٔ اعضایش بررسی شده‌اند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">جامعه را با هدف پژوهش برابر بگیر و ببین آیا همهٔ اعضایش بررسی شده‌اند.</p>",
+        "<p dir=\"rtl\">همهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span> نفر بررسی شده‌اند؛ نمونه تمام جامعه است، نه بخشی از آن.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه و سرشماری در یک مطالعهٔ محدود.",
+      "commonMistake": "فرض کردن نمونه باید حتماً کوچک‌تر از جامعه باشد.",
+      "optionFeedback": [
+        "",
+        "نمونه به اندازهٔ کل جامعه است، نه نصف آن.",
+        "جامعه را کوچک‌تر از نمونه گرفته‌ای.",
+        "بررسی کامل هم داده تولید می‌کند؛ فقط نمونه‌گیری انجام نشده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-yaadestan-test"
+      ]
+    },
+    {
+      "id": "q2-season-07-037",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 156,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "sample-frame-single-school-city-inference",
+      "fingerprint": "s7-original-037",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">پژوهشی دربارهٔ علاقهٔ همهٔ دانش‌آموزان پایهٔ دهم یک شهر انجام می‌شود، اما پژوهشگر فقط از دانش‌آموزان یک مدرسه نمونه می‌گیرد و نتیجه را به کل شهر تعمیم می‌دهد. ایراد اصلی چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\">قاب نمونه‌گیری فقط یک مدرسه را پوشش می‌دهد؛ تعمیم به کل شهر بدون نمونهٔ نماینده موجه نیست.</p>",
+        "<p dir=\"rtl\">چون نمونه ۵۰ نفر است، هر نتیجه‌ای حتماً نمایندهٔ کل شهر می‌شود.</p>",
+        "<p dir=\"rtl\">جامعهٔ پژوهش همیشه همان ۵۰ نفر پاسخ‌دهنده است.</p>",
+        "<p dir=\"rtl\">انتخاب تصادفی داخل یک مدرسه، نمایندگی کل شهر را تضمین می‌کند.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نمونه فقط از یک مدرسه انتخاب شده و ممکن است سایر مدارس و گروه‌ها را نمایندگی نکند. هدف شهر است، اما قاب نمونه‌گیری محدود به یک مدرسه؛ تعمیم به کل شهر قابل اتکا نیست.</p>",
+      "conceptHint": "<p dir=\"rtl\">به جامعهٔ هدف و محدوده‌ای که افراد از آن انتخاب شده‌اند دقت کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به جامعهٔ هدف و محدوده‌ای که افراد از آن انتخاب شده‌اند دقت کن.</p>",
+        "<p dir=\"rtl\">نمونه از یک مدرسه، همهٔ مدارس شهر را پوشش نمی‌دهد؛ تعمیم نیازمند نمونهٔ نماینده از کل جامعهٔ هدف است.</p>"
+      ],
+      "conceptExplanation": "تشخیص جامعهٔ هدف، قاب نمونه‌گیری و محدودیت تعمیم.",
+      "commonMistake": "تصور اینکه نمونهٔ تصادفی از یک بخش کوچک لزوماً نمایندهٔ کل شهر است.",
+      "optionFeedback": [
+        "",
+        "حجم نمونه به‌تنهایی سوگیری پوشش را رفع نمی‌کند.",
+        "پاسخ‌دهندگان نمونه‌اند؛ جامعه هدف شهر است.",
+        "تصادفی بودن درون یک مدرسه، پوشش کل شهر را تضمین نمی‌کند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-yaadestan-test"
+      ]
+    },
+    {
+      "id": "q2-season-07-038",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 154,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "statistical-process-next-after-display",
+      "fingerprint": "s7-original-038",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">پس از جمع‌آوری داده‌های تعداد مراجعه‌کنندگان کتابخانه در روزهای هفته، پژوهشگر آن‌ها را در جدول و نمودار سازمان‌دهی کرده است. گام بعدی در فرایند علم آمار چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\">تحلیل و تفسیر داده‌ها، سپس نتیجه‌گیری.</p>",
+        "<p dir=\"rtl\">نتیجه‌گیری قطعی پیش از تحلیل.</p>",
+        "<p dir=\"rtl\">تعریف جامعهٔ جدید، بدون بررسی داده‌ها.</p>",
+        "<p dir=\"rtl\">پایان پژوهش؛ نمودار به تنهایی کافی است.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">پس از گردآوری و سازمان‌دهی/نمایش داده‌ها، نوبت تحلیل و تفسیر است؛ سپس نتیجه‌گیری و پیش‌بینی انجام می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">فرایند را از گردآوری تا نتیجه‌گیری به ترتیب مرور کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فرایند را از گردآوری تا نتیجه‌گیری به ترتیب مرور کن.</p>",
+        "<p dir=\"rtl\">بعد از جدول و نمودار، داده‌ها باید تحلیل و تفسیر شوند؛ نتیجه‌گیری مرحلهٔ بعد است.</p>"
+      ],
+      "conceptExplanation": "ترتیب مراحل علم آمار: گردآوری، سازمان‌دهی/نمایش، تحلیل/تفسیر، نتیجه‌گیری/پیش‌بینی.",
+      "commonMistake": "نتیجه‌گیری را بلافاصله پس از نمایش داده‌ها انجام دادن.",
+      "optionFeedback": [
+        "",
+        "نتیجه‌گیری قبل از تحلیل قرار گرفته است.",
+        "این گزینه فرایند تحلیل را حذف می‌کند.",
+        "نمایش داده‌ها بخشی از فرایند است، نه پایان آن."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-yaadestan-test"
+      ]
+    },
+    {
+      "id": "q2-season-07-039",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 157,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "valid-sample-frame-clean-then-estimate",
+      "fingerprint": "s7-original-039",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">برای برآورد تعداد کتاب‌های آسیب‌دیده در مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span> کتاب کتابخانه، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">80</span> کتاب انتخاب شده‌اند. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> کتابِ انتخاب‌شده خارج از مجموعهٔ هدف‌اند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span> کتاب از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">70</span> کتابِ معتبر آسیب‌دیده‌اند. اگر این <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">70</span> کتاب نمونهٔ تصادفیِ معتبر باشند، برآورد تعداد کتاب‌های آسیب‌دیده در کل مجموعه کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">280</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> کتاب خارج از جامعهٔ هدف را حذف می‌کنیم. در نمونهٔ معتبر، نسبت آسیب‌دیده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/70=0.2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20%</span> است. برآورد کل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200×0.2=240</span> کتاب.</p>",
+      "conceptHint": "<p dir=\"rtl\">نمونه باید فقط اعضای جامعهٔ هدف را شامل شود؛ تعداد کتاب‌های نامعتبر را از مخرج کنار بگذار.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نمونه باید فقط اعضای جامعهٔ هدف را شامل شود؛ تعداد کتاب‌های نامعتبر را از مخرج کنار بگذار.</p>",
+        "<p dir=\"rtl\">نسبت معتبر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/70=20%</span> است؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20%</span> از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span> را حساب کن.</p>"
+      ],
+      "conceptExplanation": "تعریف جامعه و نمونه، نسبت نمونه و برآورد به کل جامعه.",
+      "commonMistake": "استفاده از ۸۰ به جای ۷۰ در مخرج، چون ۱۰ مورد خارج از جامعهٔ هدف‌اند.",
+      "optionFeedback": [
+        "",
+        "نسبت معتبر ۱۴/۷۰ برابر ۲۰٪ است؛ برآورد ۱۸۰ نیست.",
+        "این گزینه از نسبت نادرست ۱۴/۸۰ (شامل موارد خارج از جامعه) به دست می‌آید.",
+        "۲۰٪ از ۱۲۰۰ برابر ۲۴۰ است، نه ۲۸۰."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-yaadestan-test"
+      ]
     }
   ],
   "auditSummary": {
@@ -1916,5 +2131,8 @@
       "۳۵ سؤال مستقل؛ ۲۱ سؤال tier3/4 و ۸ سؤال tier4؛ گزینه‌های غلط بازبینی و feedbackهای تشخیصی تکمیل شد."
     ]
   },
-  "lastReviewedAt": "2026-12-01"
+  "lastReviewedAt": "2026-12-01",
+  "coverageNotes": [
+    "مهارت stats-central در فرادادهٔ MA دیده می‌شود، اما در صفحات چاپی ۱۴۱ تا ۱۷۰ کتاب بارگذاری‌شده، میانگین/میانه/مد یافت نشد؛ به‌دلیل دامنهٔ فقط کتاب، سؤال از این مهارت خارج از فصل اضافه نشده است."
+  ]
 }
