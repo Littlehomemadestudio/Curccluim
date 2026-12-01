@@ -652,32 +652,32 @@
       "familyLabel": "چندمرحله‌ای",
       "tier": 4,
       "tierLabel": "خبره",
-      "template": "union-sum-eight-or-at-least-one-two",
+      "template": "union-ticket-multiples-of-three-or-above-eight",
       "fingerprint": "s7-original-011",
       "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">دو تاس سالم می‌اندازیم. احتمال اینکه مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> شود یا دست‌کم یکی از تاس‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> باشد، چقدر است؟</p>",
+      "question": "<p dir=\"rtl\">از یک مجموعهٔ بلیت شماره‌دار از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>، یک بلیت هم‌شانس انتخاب می‌شود. پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> «شماره مضرب ۳» و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> «شماره بزرگ‌تر از ۸» است. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span> چقدر است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/18</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/9</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">مجموع ۸، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> حالت دارد. دست‌کم یک ۲، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span> حالت دارد. اشتراک این دو، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,6),(6,2)</span> یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> حالت است. پس اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+11−2=14</span> حالت از ۳۶ و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/36=7/18</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">برای هر دو پیشامد، تعداد حالت‌های مطلوب را جدا پیدا کن.</p>",
+      "solution": "<p dir=\"rtl\">از ۱۲ بلیت، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={3,6,9,12}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={9,10,11,12}</span> هستند. اشتراک دو پیشامد دو عضو (۹ و ۱۲) و اجتماع شش عضو دارد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6/12=1/2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو پیشامد را به صورت مجموعه‌ای از شماره‌ها بنویس.</p>",
       "hints": [
-        "<p dir=\"rtl\">برای هر دو پیشامد، تعداد حالت‌های مطلوب را جدا پیدا کن.</p>",
-        "<p dir=\"rtl\">اشتراک را دوبار شمرده‌ای؛ دو حالت مشترک را یک بار کم کن.</p>"
+        "<p dir=\"rtl\">دو پیشامد را به صورت مجموعه‌ای از شماره‌ها بنویس.</p>",
+        "<p dir=\"rtl\">مضرب‌های ۳ و شماره‌های ۹ تا ۱۲ را جدا کن؛ عضوهای مشترک را فقط یک بار در اجتماع بشمار.</p>"
       ],
       "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
-      "commonMistake": "کم نکردن اشتراک یا شمارش نادرست حالت‌های دارای ۲.",
+      "commonMistake": "جمع اندازهٔ دو پیشامد بدون حذف هم‌پوشانی.",
       "optionFeedback": [
         "",
-        "دو حالت مشترک را دوبار شمرده.",
-        "مجموع حالت‌های مطلوب را بیش از ۱۴ گرفته.",
-        "فقط یکی از دو پیشامد را شمرده."
+        "",
+        "",
+        ""
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6,
@@ -902,7 +902,7 @@
       "fingerprint": "s7-original-016",
       "difficulty": 3,
       "questionType": "error-id",
-      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. دانش‌آموز برای احتمال «مجموع ۷ یا ۱۱» می‌نوید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(6+2−1)/36</span>، چون فکر می‌کند باید همیشه یک حالت مشترک کم کند. اصلاح درست چیست؟</p>",
+      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. دانش‌آموز برای احتمال «مجموع ۷ یا ۱۱» می‌نویسد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(6+2−1)/36</span>، چون فکر می‌کند باید همیشه یک حالت مشترک کم کند. اصلاح درست چیست؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/9</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
@@ -996,32 +996,32 @@
       "familyLabel": "چالشی",
       "tier": 4,
       "tierLabel": "خبره",
-      "template": "union-exactly-one-six-and-odd-sum",
+      "template": "symmetric-difference-odd-vs-greater-four",
       "fingerprint": "s7-original-018",
       "difficulty": 4,
       "questionType": "challenge",
-      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> «دقیقاً یک ۶» و پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> «مجموع فرد» است. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span> را پیدا کنید.</p>",
+      "question": "<p dir=\"rtl\">در یک تاس سالم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> آمدن عدد فرد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> آمدن عدد بزرگ‌تر از ۴ است. اگر «دقیقاً یکی از A یا B رخ دهد» را بخواهیم، احتمال آن چقدر است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11/18</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/9</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> ده حالت دارد (۶ در یکی از تاس‌ها و تاس دیگر ۱ تا ۵). <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> هجده حالت دارد. اشتراک: یک ۶ و عدد فرد در تاس دیگر، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> حالت. اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10+18−6=22</span> از ۳۶؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">22/36=11/18</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">برای هر پیشامد، تعداد حالات را جداگانه بشمار.</p>",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={1,3,5}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={5,6}</span> هستند. فقط A: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,3}</span>؛ فقط B: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{6}</span>. پس ۳ حالت از ۶، و احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/6=1/2</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">«دقیقاً یکی» یعنی در A ولی نه B، یا در B ولی نه A.</p>",
       "hints": [
-        "<p dir=\"rtl\">برای هر پیشامد، تعداد حالات را جداگانه بشمار.</p>",
-        "<p dir=\"rtl\">در اشتراک، تاس غیر۶ باید فرد باشد؛ سه انتخاب در هر ترتیب، یعنی ۶ حالت.</p>"
+        "<p dir=\"rtl\">«دقیقاً یکی» یعنی در A ولی نه B، یا در B ولی نه A.</p>",
+        "<p dir=\"rtl\">اعضای اشتراک را کنار بگذار؛ فقط ۱، ۳ و ۶ می‌مانند.</p>"
       ],
       "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
-      "commonMistake": "اشتباه شمردن اشتراک یا فرض ناسازگاری پیشامدها.",
+      "commonMistake": "شمارش اجتماع یا اشتراک به جای اعضایی که دقیقاً در یکی از دو پیشامدند.",
       "optionFeedback": [
         "",
-        "اشتراک را صفر فرض کرده است.",
-        "حالت‌های اشتراک را بیش از شش گرفته.",
-        "فقط یکی از پیشامدها را شمرده."
+        "",
+        "",
+        ""
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6,
@@ -1041,36 +1041,36 @@
         151
       ],
       "bookPage": 150,
-      "family": "multi-step",
-      "familyLabel": "چندمرحله‌ای",
-      "tier": 4,
-      "tierLabel": "خبره",
-      "template": "union-low-sum-or-both-odd",
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "explicit-set-difference-ten-outcomes",
       "fingerprint": "s7-original-019",
-      "difficulty": 4,
-      "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">دو تاس سالم می‌اندازیم. احتمال اینکه مجموع حداکثر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> باشد یا هر دو عدد فرد باشند، چقدر است؟</p>",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">فضای نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">S={1,2,…,10}</span> هم‌شانس است. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={1,2,3,4,5,6}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={4,5,6,7,8}</span>. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A−B</span> چقدر است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">مجموع حداکثر ۴، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+2+3=6</span> حالت دارد. هر دو فرد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3=9</span> حالت؛ اشتراک آن‌ها (مجموع ۲ یا ۴) <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> حالت. اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6+9−3=12</span> از ۳۶، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">مجموع‌های ۲، ۳ و ۴ را شمارش کن؛ سپس دو تاس فرد را جدا حساب کن.</p>",
+      "solution": "<p dir=\"rtl\">تفاضل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A−B</span> اعضای A را که در B نیستند نگه می‌دارد؛ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,2,3}</span>. سه عضو از ده حالت هم‌شانس: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/10</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">در تفاضل A−B، اعضای مشترک را از A حذف کن.</p>",
       "hints": [
-        "<p dir=\"rtl\">مجموع‌های ۲، ۳ و ۴ را شمارش کن؛ سپس دو تاس فرد را جدا حساب کن.</p>",
-        "<p dir=\"rtl\">حالت‌های مشترک، دو تاس فرد با مجموع ۴ و حالت (۱،۱) هستند؛ اشتراک را یک بار کم کن.</p>"
+        "<p dir=\"rtl\">در تفاضل A−B، اعضای مشترک را از A حذف کن.</p>",
+        "<p dir=\"rtl\">A−B فقط ۱، ۲ و ۳ را نگه می‌دارد؛ آن را بر ۱۰ تقسیم کن.</p>"
       ],
-      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
-      "commonMistake": "حذف نکردن اشتراک یا شمارش نادرست حالت‌های فرد.",
+      "conceptExplanation": "تفاضل دو پیشامد و محاسبه احتمال با شمارش حالت‌های مطلوب.",
+      "commonMistake": "حساب کردن اشتراک یا اجتماع به جای تفاضل.",
       "optionFeedback": [
         "",
-        "اشتراک را دوبار شمرده.",
-        "حالت‌های هر دو فرد را کمتر از ۹ گرفته.",
-        "فقط پیشامد مجموع حداکثر ۴ را شمرده."
+        "اشتراک A و B را شمارده.",
+        "تعداد حالات را به جای احتمال داده.",
+        "احتمال اجتماع را محاسبه کرده."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6,
@@ -1865,13 +1865,13 @@
     }
   ],
   "auditSummary": {
-    "run": "run-1",
+    "run": "run-1.1-audit",
     "totalQuestions": 35,
     "tierDistribution": {
       "1": 4,
       "2": 10,
-      "3": 12,
-      "4": 9
+      "3": 13,
+      "4": 8
     },
     "lessonCoverage": {
       "ch7-l1": 20,
@@ -1888,17 +1888,17 @@
     "familyDistribution": {
       "direct": 9,
       "conceptual": 3,
-      "multi-step": 5,
+      "multi-step": 4,
       "application": 4,
-      "reverse": 4,
+      "reverse": 5,
       "comparison": 5,
       "error-id": 3,
       "challenge": 2
     },
     "highTierCount": 21,
     "highTierPct": 60,
-    "tier4Count": 9,
-    "tier4Pct": 25.71,
+    "tier4Count": 8,
+    "tier4Pct": 22.86,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -1913,7 +1913,7 @@
     "scopeNotes": [
       "پوشش سه درس فصل ۷؛ مهارت‌های احتمال پایه، متمم، پیشامدهای مرکب، جامعه/نمونه و انواع متغیرها پوشش داده شدند.",
       "مهارت stats-central در MA به فصل ۷ نسبت داده شده، اما میانگین/میانه/مد در صفحات چاپی ۱۴۱–۱۷۰ کتاب یافت نشد؛ برای رعایت محدودهٔ کتاب عمداً سؤال خارج از منبع اضافه نشد.",
-      "۳۵ سؤال مستقل؛ ۲۲ سؤال tier3/4 و ۸ سؤال tier4؛ متن منابع امتحانی کپی نشده."
+      "۳۵ سؤال مستقل؛ ۲۱ سؤال tier3/4 و ۸ سؤال tier4؛ متن منابع امتحانی کپی نشده."
     ]
   },
   "lastReviewedAt": "2026-12-01"
