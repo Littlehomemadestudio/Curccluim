@@ -2216,10 +2216,10 @@
       ],
       "correctIndex": 2,
       "correctAnswer": "3",
-      "solution": "<p dir=\"rtl\">برای xهای ۰،۱،۲،۳ خروجی‌های ۴،۳،۲،۱ به دست می‌آید. هر ورودی دقیقاً یک خروجی دارد، همهٔ خروجی‌ها متفاوت‌اند و تمام B پوشش داده شده است؛ پس تابع یک‌به‌یک و پوشاست.</p>",
-      "conceptHint": "<p dir=\"rtl\">برای هر عضو A یک خروجی حساب کن و ببین آیا همهٔ خروجی‌ها در B هستند.</p>",
+      "solution": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span>های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0,1,2,3</span> خروجی‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,3,2,1</span> به دست می‌آید. هر ورودی دقیقاً یک خروجی دارد، همهٔ خروجی‌ها متفاوت‌اند و تمام <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> پوشش داده شده است؛ پس تابع یک‌به‌یک و پوشاست.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر عضو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> یک خروجی حساب کن و ببین آیا همهٔ خروجی‌ها در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> هستند.</p>",
       "hints": [
-        "<p dir=\"rtl\">برای هر عضو A یک خروجی حساب کن و ببین آیا همهٔ خروجی‌ها در B هستند.</p>",
+        "<p dir=\"rtl\">برای هر عضو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> یک خروجی حساب کن و ببین آیا همهٔ خروجی‌ها در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> هستند.</p>",
         "<p dir=\"rtl\">خروجی‌ها ۴،۳،۲،۱ هستند؛ هرکدام یک بار آمده و تمام B را پوشانده‌اند.</p>"
       ],
       "conceptExplanation": "مفهوم تابع و بازنمایی در فصل 5؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
@@ -2265,9 +2265,9 @@
       "correctIndex": 1,
       "correctAnswer": "2",
       "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)=1+m+2=0</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=−3</span> . بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−2)=4+6+2=12</span> .</p>",
-      "conceptHint": "<p dir=\"rtl\">ابتدا شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)=0</span> را در ضابطه جایگذاری کن تا m معلوم شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)=0</span> را در ضابطه جایگذاری کن تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> معلوم شود.</p>",
       "hints": [
-        "<p dir=\"rtl\">ابتدا شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)=0</span> را در ضابطه جایگذاری کن تا m معلوم شود.</p>",
+        "<p dir=\"rtl\">ابتدا شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)=0</span> را در ضابطه جایگذاری کن تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> معلوم شود.</p>",
         "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=−3</span>؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span> را در ضابطهٔ کامل جایگذاری کن.</p>"
       ],
       "conceptExplanation": "مقدار تابع و ضابطه در فصل 5؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
@@ -2369,9 +2369,9 @@
       "conceptExplanation": "دامنهٔ تابع در فصل 5؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
       "commonMistake": "بستن نقطهٔ ممنوع یا باز گذاشتن نقطه‌ای که رادیکال صفر است.",
       "optionFeedback": [
-        "−2 مخرج را صفر می‌کند، پس نباید داخل دامنه باشد.",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span> مخرج را صفر می‌کند، پس نباید داخل دامنه باشد.",
         "",
-        "کسر بین −2 و ۱ منفی است، نه نامنفی.",
+        "کسر بین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> منفی است، نه نامنفی.",
         "این بازه بخش منفی کسر را نیز وارد می‌کند."
       ],
       "estimatedSeconds": 85,
@@ -2508,7 +2508,7 @@
       "conceptHint": "<p dir=\"rtl\">نوع تابع را از توان متغیر تشخیص بده؛ سپس محدودیت ضلع را روی مساحت اعمال کن.</p>",
       "hints": [
         "<p dir=\"rtl\">نوع تابع را از توان متغیر تشخیص بده؛ سپس محدودیت ضلع را روی مساحت اعمال کن.</p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">s²</span> تابع درجهٔ دوم است و چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">s</span> از ۰ تا ۴، مساحت از ۰ تا ۱۶ تغییر می‌کند.</p>"
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">s²</span> تابع درجهٔ دوم است و چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">s</span> از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,4]</span>، مساحت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,16]</span> تغییر می‌کند.</p>"
       ],
       "conceptExplanation": "انواع تابع در فصل 5؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
       "commonMistake": "برد را با دامنه یکی دانستن یا محدودیت طول ضلع را روی مقدار مساحت اعمال نکردن.",
@@ -2556,7 +2556,7 @@
       "conceptHint": "<p dir=\"rtl\">برابری دامنه و برد فقط دربارهٔ دو مجموعه است؛ به این معنا نیست که هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> به خودش می‌رود.</p>",
       "hints": [
         "<p dir=\"rtl\">برابری دامنه و برد فقط دربارهٔ دو مجموعه است؛ به این معنا نیست که هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> به خودش می‌رود.</p>",
-        "<p dir=\"rtl\">با جدول دو ورودی و خروجی را بنویس؛ خروجی‌ها همان D هستند، اما هیچ ورودی به خودش نسبت داده نشده است.</p>"
+        "<p dir=\"rtl\">با جدول دو ورودی و خروجی را بنویس؛ خروجی‌ها همان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D</span> هستند، اما هیچ ورودی به خودش نسبت داده نشده است.</p>"
       ],
       "conceptExplanation": "انواع تابع در فصل 5؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
       "commonMistake": "برابری مجموعهٔ دامنه و برد را با برابر بودن هر ورودی و خروجی اشتباه گرفتن.",
@@ -2616,7 +2616,9 @@
     "examSourceCoverage": true,
     "independentResolve": true,
     "distractorsChecked": true,
-    "nearDuplicateAudit": true
+    "nearDuplicateAudit": true,
+    "formulaIsolationAudit": true,
+    "allMathLTR": true
   },
   "lastReviewedAt": "2026-12-01"
 }
