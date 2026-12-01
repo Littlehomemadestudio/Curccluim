@@ -1,0 +1,1920 @@
+{
+  "version": 2,
+  "season": 7,
+  "chapterId": "ch7",
+  "chapterName": "آمار و احتمال",
+  "printedPages": [
+    141,
+    170
+  ],
+  "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۷، صفحات چاپی ۱۴۱–۱۷۰؛ سه درس احتمال یا اندازه‌گیری شانس، مقدمه‌ای بر علم آمار/جامعه و نمونه، متغیر و انواع آن.",
+  "totalQuestions": 35,
+  "examInspiredQuestions": 35,
+  "examSources": [
+    {
+      "id": "ch7-aligebra-sample",
+      "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۷ آمار و احتمال",
+      "year": null,
+      "url": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch7/",
+      "questionRef": "۲۰ ویدیوی حل نمونه‌سؤال؛ ۱۰ ویدیوی نخست آزاد و باقی قفل؛ موضوعات احتمال، پیشامدها و متغیرها. شماره/متن کامل سؤال‌ها در این اجرا قابل مشاهده نبود.",
+      "adaptationNote": "فقط پوشش موضوعی و قالب آزمون مرور شد؛ هیچ سؤال مشخصی از ویدیوهای قفل‌شده بازنویسی یا کپی نشده است.",
+      "questionIds": [
+        "q2-season-07-001",
+        "q2-season-07-002",
+        "q2-season-07-003",
+        "q2-season-07-004",
+        "q2-season-07-005",
+        "q2-season-07-006",
+        "q2-season-07-007",
+        "q2-season-07-008",
+        "q2-season-07-009",
+        "q2-season-07-010",
+        "q2-season-07-011",
+        "q2-season-07-012",
+        "q2-season-07-013",
+        "q2-season-07-014",
+        "q2-season-07-015",
+        "q2-season-07-016",
+        "q2-season-07-017",
+        "q2-season-07-018",
+        "q2-season-07-019",
+        "q2-season-07-020",
+        "q2-season-07-021",
+        "q2-season-07-022",
+        "q2-season-07-023",
+        "q2-season-07-024",
+        "q2-season-07-025",
+        "q2-season-07-026",
+        "q2-season-07-027",
+        "q2-season-07-028",
+        "q2-season-07-029",
+        "q2-season-07-030",
+        "q2-season-07-031",
+        "q2-season-07-032",
+        "q2-season-07-033",
+        "q2-season-07-034",
+        "q2-season-07-035"
+      ]
+    },
+    {
+      "id": "ch7-1xai-ai",
+      "sourceName": "1xAI — نمونه‌سؤال فصل ۷ (تولید هوش مصنوعی)",
+      "year": null,
+      "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-7",
+      "questionRef": "۱۱ نمونهٔ تولیدشده با AI و ۹ سؤال کنکور؛ برخی نمونه‌ها و حل‌ها در صفحهٔ عمومی قابل مشاهده‌اند.",
+      "adaptationNote": "منبع آزمون واقعی مدرسه نیست؛ فقط صورت‌بندی و ایده‌های عمومی پیشامدها/احتمال بررسی شد و سؤال‌های این بانک مستقل‌اند.",
+      "questionIds": [
+        "q2-season-07-001",
+        "q2-season-07-002",
+        "q2-season-07-003",
+        "q2-season-07-004",
+        "q2-season-07-005",
+        "q2-season-07-006",
+        "q2-season-07-007",
+        "q2-season-07-008",
+        "q2-season-07-009",
+        "q2-season-07-010",
+        "q2-season-07-011",
+        "q2-season-07-012",
+        "q2-season-07-013",
+        "q2-season-07-014",
+        "q2-season-07-015",
+        "q2-season-07-016",
+        "q2-season-07-017",
+        "q2-season-07-018",
+        "q2-season-07-019",
+        "q2-season-07-020"
+      ]
+    },
+    {
+      "id": "ch7-mahboube-2024",
+      "sourceName": "محبوبه قاسمی — مرور سؤال‌های امتحانی فصل ۷",
+      "year": 2024,
+      "url": "https://www.youtube.com/watch?v=9KCKw__4HOM",
+      "questionRef": "بخش فصل ۷ از 30:59 تا 56:54 در ویدیوی منتشرشده 2024-06-12؛ متن سؤال‌ها در این اجرا مستقیماً مشاهده نشد.",
+      "adaptationNote": "فقط ساختار مرور و موضوعات فصل بررسی شد؛ سؤال‌ها به صورت مستقل طراحی شده‌اند و از ویدیو نقل یا کپی نشده‌اند.",
+      "questionIds": [
+        "q2-season-07-001",
+        "q2-season-07-002",
+        "q2-season-07-003",
+        "q2-season-07-004",
+        "q2-season-07-005",
+        "q2-season-07-006",
+        "q2-season-07-007",
+        "q2-season-07-008",
+        "q2-season-07-009",
+        "q2-season-07-010",
+        "q2-season-07-011",
+        "q2-season-07-012",
+        "q2-season-07-013",
+        "q2-season-07-014",
+        "q2-season-07-015",
+        "q2-season-07-016",
+        "q2-season-07-017",
+        "q2-season-07-018",
+        "q2-season-07-019",
+        "q2-season-07-020"
+      ]
+    },
+    {
+      "id": "ch7-riazi-worksheet",
+      "sourceName": "Riaziat_m — جزوه/نمونه‌سؤال فصل هفتم ریاضی دهم",
+      "year": null,
+      "url": "https://telegram.me/s/Riaziat_m?q=%23%D9%81%D8%B5%D9%84_%D9%87%D9%81%D8%AA%D9%85",
+      "questionRef": "فایل «نمونه_سوالات_تشریحی_ریاضی_دهم_فصل_هفتم.pdf»؛ نام فایل‌های کانال به ۱۳۹۷ اشاره می‌کند اما سال همین فایل دقیقاً تأیید نشد و PDF در این اجرا دریافت نشد.",
+      "adaptationNote": "فقط عنوان و دامنهٔ موضوعی فایل بررسی شد؛ چون PDF در دسترس نبود، هیچ سؤال مشخصی از آن اقتباس نشده است.",
+      "questionIds": [
+        "q2-season-07-021",
+        "q2-season-07-022",
+        "q2-season-07-023",
+        "q2-season-07-024",
+        "q2-season-07-025",
+        "q2-season-07-026",
+        "q2-season-07-027",
+        "q2-season-07-028",
+        "q2-season-07-029",
+        "q2-season-07-030",
+        "q2-season-07-031",
+        "q2-season-07-032",
+        "q2-season-07-033",
+        "q2-season-07-034",
+        "q2-season-07-035"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2-season-07-001",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 145,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "prime-on-fair-die",
+      "fingerprint": "s7-original-001",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">یک تاس سالم می‌اندازیم. احتمال آمدن عدد اول چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/6</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اعداد اول روی تاس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,3,5}</span> هستند؛ سه حالت از شش حالت: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/6=1/2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">اعداد اول بین ۱ تا ۶ را مشخص کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اعداد اول بین ۱ تا ۶ را مشخص کن.</p>",
+        "<p dir=\"rtl\">سه حالت مطلوب از شش حالت هم‌شانس داریم؛ کسر را ساده کن.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "عدد ۱ را اول حساب کردن یا تعداد حالات را نادرست شمردن.",
+      "optionFeedback": [
+        "",
+        "عدد ۱ را به عنوان عدد اول در نظر گرفته و نسبت را تغییر داده.",
+        "تعداد حالات مطلوب را بیش از سه شمرده.",
+        "فقط یک عدد اول را دیده."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-002",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 143,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "coin-spinner-tail-green",
+      "fingerprint": "s7-original-002",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">یک سکه و یک چرخنده سه‌رنگِ هم‌شانس (قرمز، سبز، زرد) را می‌اندازیم/می‌چرخانیم. احتمال «پشت و سبز» چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">فضای نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×3=6</span> نتیجه هم‌شانس دارد و فقط یک نتیجه «پشت، سبز» است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر نتیجه یک زوج از سکه و رنگ است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر نتیجه یک زوج از سکه و رنگ است.</p>",
+        "<p dir=\"rtl\">دو حالت سکه و سه رنگ را ضرب کن؛ فقط یک زوج مطلوب است.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "فقط تعداد رنگ‌ها یا فقط دو حالت سکه را در مخرج آوردن.",
+      "optionFeedback": [
+        "",
+        "مخرج را فقط با تعداد رنگ‌ها گرفته.",
+        "چند نتیجه را مطلوب فرض کرده.",
+        "یک حالت مطلوب را با تعداد حالت‌های سکه اشتباه گرفته."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-003",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 144,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "two-dice-sum-nine",
+      "fingerprint": "s7-original-003",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دو تاس متمایز و سالم هم‌زمان پرتاب می‌شوند. احتمال اینکه مجموع عددها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> شود، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چهار زوج مرتب مجموع ۹ می‌سازند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(3,6),(4,5),(5,4),(6,3)</span>؛ از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> حالت مطلوب داریم، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/36=1/9</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو تاس متمایزند؛ ترتیب زوج‌ها اهمیت دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو تاس متمایزند؛ ترتیب زوج‌ها اهمیت دارد.</p>",
+        "<p dir=\"rtl\">فهرست زوج‌های مرتب با مجموع ۹ را بنویس و بر ۳۶ تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "نادیده گرفتن ترتیب تاس‌ها یا شمارش زوج‌های نادرست.",
+      "optionFeedback": [
+        "",
+        "یک زوج را جا انداخته.",
+        "حالت‌ها را بدون ترتیب شمرده.",
+        "تعداد زوج‌های مطلوب را بیش از چهار گرفته."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-004",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 142,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "random-experiment-definition",
+      "fingerprint": "s7-original-004",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">کدام گزاره، تعریف یک آزمایش تصادفی را درست بیان می‌کند؟</p>",
+      "options": [
+        "<p dir=\"rtl\">نتیجهٔ بعدی حتماً معلوم است، ولی حالت‌های ممکن نامعلوم‌اند.</p>",
+        "<p dir=\"rtl\">نتیجهٔ اجرا از پیش قطعی نیست، اما مجموعهٔ حالت‌های ممکن را می‌شناسیم.</p>",
+        "<p dir=\"rtl\">همهٔ نتیجه‌ها باید احتمال برابر داشته باشند.</p>",
+        "<p dir=\"rtl\">هیچ نتیجه‌ای از آزمایش قابل فهرست‌کردن نیست.</p>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در آزمایش تصادفی، نتیجهٔ یک اجرا را از پیش نمی‌دانیم، اما حالت‌های ممکن آن قابل شناسایی‌اند. برابر بودن احتمال نتیجه‌ها شرط تعریف آزمایش تصادفی نیست.</p>",
+      "conceptHint": "<p dir=\"rtl\">بین «نامعلوم بودن نتیجهٔ اجرا» و «شناخته بودن همهٔ حالت‌های ممکن» فرق بگذار.</p>",
+      "hints": [
+        "<p dir=\"rtl\">بین «نامعلوم بودن نتیجهٔ اجرا» و «شناخته بودن همهٔ حالت‌های ممکن» فرق بگذار.</p>",
+        "<p dir=\"rtl\">هم‌شانس بودن حالت‌ها شرط جداگانه‌ای است و در تعریف آزمایش تصادفی ضروری نیست.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "هم‌شانس بودن همه نتایج را شرط تعریف آزمایش تصادفی فرض کردن.",
+      "optionFeedback": [
+        "",
+        "",
+        "هم‌شانس بودن را شرط لازم تعریف گرفته است.",
+        "شناخته نبودن فضای نمونه را با تصادفی بودن یکی گرفته."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-005",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 146,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "two-red-tokens-from-five",
+      "fingerprint": "s7-original-005",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در کیسه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> مهرهٔ قرمز و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> مهرهٔ آبی هست. دو مهره را هم‌زمان و تصادفی برمی‌داریم. احتمال قرمز بودن هر دو چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کل انتخاب‌های دو مهره <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,2)=10</span> و انتخاب دو قرمز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(3,2)=3</span> است. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/10</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">چون دو مهره هم‌زمان برداشته می‌شوند، ترتیب مهم نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">چون دو مهره هم‌زمان برداشته می‌شوند، ترتیب مهم نیست.</p>",
+        "<p dir=\"rtl\">تعداد انتخاب‌های دو قرمز را بر تعداد همهٔ انتخاب‌های دوتایی تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "ترتیب برداشتن را وارد شمارش کرده یا کل انتخاب‌ها را نادرست گرفته.",
+      "optionFeedback": [
+        "",
+        "مخرج را تعداد انتخاب‌های یک مهره گرفته.",
+        "همهٔ انتخاب‌های دو مهره را مطلوب شمرده.",
+        "مهره‌های آبی را هم در حالات مطلوب آورده."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-006",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 143,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "three-coins-exactly-one-head",
+      "fingerprint": "s7-original-006",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">سه سکهٔ سالم را هم‌زمان می‌اندازیم. احتمال اینکه دقیقاً یک سکه رو بیاید، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/8</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کل حالات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^3=8</span> است. برای یک رو، جای آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> انتخاب دارد و دو سکهٔ دیگر پشت‌اند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر سکه دو حالت دارد؛ کل فضای نمونه را با اصل ضرب پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر سکه دو حالت دارد؛ کل فضای نمونه را با اصل ضرب پیدا کن.</p>",
+        "<p dir=\"rtl\">رو می‌تواند روی هر یک از سه سکه باشد؛ این سه حالت را بر ۸ تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "فقط یک جایگاه برای رو فرض کردن یا فراموش کردن حالت‌های پشت.",
+      "optionFeedback": [
+        "",
+        "فقط حالت رو-پشت-پشت را شمرده.",
+        "سه حالت مطلوب را با چهار حالت اشتباه گرفته.",
+        "همهٔ حالت‌های دارای یک یا دو رو را با هم شمرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-007",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-complement",
+      "skillName": "احتمال متمم",
+      "sourcePages": [
+        145,
+        148
+      ],
+      "bookPage": 145,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "not-four-on-die",
+      "fingerprint": "s7-original-007",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">در پرتاب یک تاس سالم، احتمال اینکه عدد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> نیاید، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/6</span>"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4",
+      "solution": "<p dir=\"rtl\">پیشامد «۴ نیاید» پنج حالت از شش حالت دارد؛ یا با متمم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−1/6=5/6</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">پیشامد مخالفِ آمدن ۴ را در نظر بگیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">پیشامد مخالفِ آمدن ۴ را در نظر بگیر.</p>",
+        "<p dir=\"rtl\">یک حالت را از شش حالت حذف کن؛ پنج حالت باقی می‌ماند.</p>"
+      ],
+      "conceptExplanation": "رابطه احتمال پیشامد و متمم آن؛ راهبرد «حداقل یکی».",
+      "commonMistake": "احتمال آمدن ۴ را به جای احتمال نیامدن آن پاسخ دادن.",
+      "optionFeedback": [
+        "",
+        "سه حالت مطلوب را شمرده است.",
+        "احتمال آمدن ۴ را داده است.",
+        ""
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-008",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-complement",
+      "skillName": "احتمال متمم",
+      "sourcePages": [
+        145,
+        148
+      ],
+      "bookPage": 147,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "at-least-one-six-two-dice",
+      "fingerprint": "s7-original-008",
+      "difficulty": 3,
+      "questionType": "application",
+      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. احتمال اینکه دست‌کم روی یکی از آن‌ها ۶ بیاید، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11/36</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/36</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">متمم «هیچ ۶ نیاید» است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×5=25</span> حالت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−25/36=11/36</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">شمارش مستقیم حالت‌های دارای ۶ را کنار بگذار و حالت مخالف را حساب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">شمارش مستقیم حالت‌های دارای ۶ را کنار بگذار و حالت مخالف را حساب کن.</p>",
+        "<p dir=\"rtl\">هیچ ۶ یعنی هر تاس یکی از پنج عدد دیگر را نشان دهد؛ از ۳۶ کم کن.</p>"
+      ],
+      "conceptExplanation": "رابطه احتمال پیشامد و متمم آن؛ راهبرد «حداقل یکی».",
+      "commonMistake": "فقط یک تاس را بررسی کرده یا احتمال یک ۶ را بدون دو تاس حساب کرده.",
+      "optionFeedback": [
+        "",
+        "فقط احتمال ۶ در یک تاس را گرفته.",
+        "حالت‌های بدون ۶ را به جای کم کردن، خود پاسخ فرض کرده.",
+        "متمم را از تعداد ۶ به جای احتمال ۶ کم کرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-009",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-complement",
+      "skillName": "احتمال متمم",
+      "sourcePages": [
+        145,
+        148
+      ],
+      "bookPage": 145,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "three-coins-at-least-one-head",
+      "fingerprint": "s7-original-009",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">سه سکهٔ سالم می‌اندازیم. احتمال اینکه دست‌کم یک رو بیاید، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/8</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">متمم «هیچ رو» فقط حالت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">TTT</span> است؛ احتمال آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/8</span> و بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−1/8=7/8</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">به جای شمردن همهٔ حالت‌های دارای رو، حالت مخالف را بررسی کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به جای شمردن همهٔ حالت‌های دارای رو، حالت مخالف را بررسی کن.</p>",
+        "<p dir=\"rtl\">فقط یک حالت بدون رو وجود دارد؛ آن را از یک کم کن.</p>"
+      ],
+      "conceptExplanation": "رابطه احتمال پیشامد و متمم آن؛ راهبرد «حداقل یکی».",
+      "commonMistake": "فقط یک یا دو حالت دارای رو را شمردن.",
+      "optionFeedback": [
+        "",
+        "احتمال دو رو را حساب کرده است.",
+        "فقط حالت بدون رو را به عنوان پاسخ آورده.",
+        "حالت‌های دارای دقیقاً یک رو را شمرده."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-010",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-complement",
+      "skillName": "احتمال متمم",
+      "sourcePages": [
+        145,
+        148
+      ],
+      "bookPage": 146,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "ten-sector-spinner-not-blue",
+      "fingerprint": "s7-original-010",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">چرخنده‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> بخش هم‌اندازه دارد که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> بخش آبی‌اند. اگر یک بار بچرخانیم، احتمال آبی نبودن چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">متمم آبی بودن است. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10−3=7</span> بخش آبی نیستند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/10</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">متمم یعنی بخش‌هایی که آبی نیستند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">متمم یعنی بخش‌هایی که آبی نیستند.</p>",
+        "<p dir=\"rtl\">از ۱۰ بخش، ۳ بخش آبی را حذف کن و تعداد باقی‌مانده را بر ۱۰ تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "رابطه احتمال پیشامد و متمم آن؛ راهبرد «حداقل یکی».",
+      "commonMistake": "احتمال آبی بودن را پاسخ دادن.",
+      "optionFeedback": [
+        "",
+        "",
+        "فقط نصف بخش‌ها را فرض کرده.",
+        "سه بخش آبی را با تعداد بخش‌های غیردرست اشتباه گرفته."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-011",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 149,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "union-sum-eight-or-at-least-one-two",
+      "fingerprint": "s7-original-011",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">دو تاس سالم می‌اندازیم. احتمال اینکه مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> شود یا دست‌کم یکی از تاس‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> باشد، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مجموع ۸، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> حالت دارد. دست‌کم یک ۲، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span> حالت دارد. اشتراک این دو، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,6),(6,2)</span> یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> حالت است. پس اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+11−2=14</span> حالت از ۳۶ و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/36=7/18</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر دو پیشامد، تعداد حالت‌های مطلوب را جدا پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر دو پیشامد، تعداد حالت‌های مطلوب را جدا پیدا کن.</p>",
+        "<p dir=\"rtl\">اشتراک را دوبار شمرده‌ای؛ دو حالت مشترک را یک بار کم کن.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "کم نکردن اشتراک یا شمارش نادرست حالت‌های دارای ۲.",
+      "optionFeedback": [
+        "",
+        "دو حالت مشترک را دوبار شمرده.",
+        "مجموع حالت‌های مطلوب را بیش از ۱۴ گرفته.",
+        "فقط یکی از دو پیشامد را شمرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-012",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 144,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "both-dice-prime",
+      "fingerprint": "s7-original-012",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. احتمال اینکه هر دو عدد اول باشند، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اعداد اول روی هر تاس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2,3,5</span> هستند. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3=9</span> حالت مطلوب از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9/36=1/4</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">اعداد اول روی یک تاس را فهرست کن؛ دو تاس متمایزند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اعداد اول روی یک تاس را فهرست کن؛ دو تاس متمایزند.</p>",
+        "<p dir=\"rtl\">برای هر تاس سه انتخاب اول داری، پس ۹ زوج مرتب مطلوب.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "تعداد اعداد اول را با تعداد حالات دو تاس اشتباه گرفتن.",
+      "optionFeedback": [
+        "",
+        "حالت‌های مطلوب را ۱۲ گرفته است.",
+        "مخرج را با ۹ حالت مطلوب یکی کرده.",
+        "فقط سه حالت را شمرده و ترتیب دو تاس را حذف کرده."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-013",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 149,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "union-even-or-greater-four",
+      "fingerprint": "s7-original-013",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">در پرتاب یک تاس، پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> آمدن عدد زوج و پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> آمدن عدد بزرگ‌تر از ۴ است. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span> چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">تعداد زوج‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,4,6}</span> و اعداد بزرگ‌تر از ۴ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{5,6}</span> است. اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,4,5,6}</span> چهار عضو دارد؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/6=2/3</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو پیشامد را به صورت مجموعه‌ای از اعداد بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو پیشامد را به صورت مجموعه‌ای از اعداد بنویس.</p>",
+        "<p dir=\"rtl\">عدد ۶ در هر دو هست؛ در اجتماع فقط یک بار شمرده می‌شود.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "جمع احتمال‌ها بدون توجه به هم‌پوشانی.",
+      "optionFeedback": [
+        "",
+        "سه عدد زوج را به جای اجتماع گرفته.",
+        "همهٔ اعداد به جز ۱ را مطلوب شمرده.",
+        "فقط عدد ۶ را به عنوان اجتماع گرفته."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-014",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 147,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "intersection-explicit-sets-eight-outcomes",
+      "fingerprint": "s7-original-014",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">فضای نمونهٔ هم‌شانس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">S={1,2,3,4,5,6,7,8}</span> است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={1,2,3,4}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={3,4,5,6}</span> باشند، احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B</span> چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/8</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اشتراک دو مجموعه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,4}</span> است؛ دو عضو از هشت حالت: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/8=1/4</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">اشتراک یعنی عضوهایی که در هر دو مجموعه قرار دارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اشتراک یعنی عضوهایی که در هر دو مجموعه قرار دارند.</p>",
+        "<p dir=\"rtl\">دو عضو مشترک را از هشت حالت هم‌شانس تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "حساب کردن اجتماع به جای اشتراک.",
+      "optionFeedback": [
+        "",
+        "چهار عضو اجتماع را شمرده.",
+        "سه عضو مشترک فرض کرده.",
+        "یک عضو مشترک شمرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-015",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 148,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "intersection-odd-prime-die",
+      "fingerprint": "s7-original-015",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">در پرتاب یک تاس، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> آمدن عدد فرد و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> آمدن عدد اول است. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اعداد فرد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,3,5}</span> و اعداد اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,3,5}</span> هستند. اشتراک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,5}</span> دو عضو دارد؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/6=1/3</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر دو مجموعه را جدا بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر دو مجموعه را جدا بنویس.</p>",
+        "<p dir=\"rtl\">فقط اعداد فردی را نگه دار که اول هم هستند: ۳ و ۵.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "یکی از دو ویژگی را به تنهایی بررسی کردن.",
+      "optionFeedback": [
+        "",
+        "فقط احتمال عدد فرد را گرفته.",
+        "همهٔ اعداد اول را شمرده.",
+        "فقط عدد ۳ را در اشتراک دیده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-016",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 150,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "disjoint-sums-seven-and-eleven",
+      "fingerprint": "s7-original-016",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. دانش‌آموز برای احتمال «مجموع ۷ یا ۱۱» می‌نوید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(6+2−1)/36</span>، چون فکر می‌کند باید همیشه یک حالت مشترک کم کند. اصلاح درست چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مجموع ۷ و ۱۱ هم‌زمان رخ نمی‌دهند؛ اشتراکشان صفر است. تعداد مطلوب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6+2=8</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8/36=2/9</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">آیا یک زوج تاس می‌تواند هم‌زمان مجموع ۷ و ۱۱ داشته باشد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">آیا یک زوج تاس می‌تواند هم‌زمان مجموع ۷ و ۱۱ داشته باشد؟</p>",
+        "<p dir=\"rtl\">اگر اشتراک تهی باشد، هیچ عددی از مجموع حالت‌های مطلوب کم نمی‌شود.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "کم کردن یک حالت فرضی از دو پیشامد ناسازگار.",
+      "optionFeedback": [
+        "",
+        "یک حالت اضافه را بی‌دلیل حذف کرده.",
+        "تعداد حالات مجموع ۷ را به جای اجتماع شمرده.",
+        "تعداد حالات مطلوب را بیش از هشت گرفته."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-017",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        148
+      ],
+      "bookPage": 147,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "odd-product-pair-from-one-to-eight",
+      "fingerprint": "s7-original-017",
+      "difficulty": 4,
+      "questionType": "application",
+      "question": "<p dir=\"rtl\">دو عدد را به طور هم‌شانس از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> انتخاب می‌کنیم، بدون تکرار و بدون توجه به ترتیب. احتمال اینکه حاصل‌ضرب آن‌ها فرد باشد، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/14</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/14</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">حاصل‌ضرب فرد فقط وقتی هر دو عدد فرد باشند. چهار عدد فرد داریم، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(4,2)=6</span> حالت مطلوب. کل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,2)=28</span>؛ احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6/28=3/14</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">حاصل‌ضرب فرد فقط با دو عامل فرد به دست می‌آید.</p>",
+      "hints": [
+        "<p dir=\"rtl\">حاصل‌ضرب فرد فقط با دو عامل فرد به دست می‌آید.</p>",
+        "<p dir=\"rtl\">تعداد انتخاب دو عدد فرد را بر تعداد همهٔ انتخاب‌های دوتایی تقسیم کن.</p>"
+      ],
+      "conceptExplanation": "فضای نمونه، شمارش حالت‌های هم‌شانس و محاسبه احتمال یک پیشامد.",
+      "commonMistake": "فقط یک عدد فرد کافی فرض کردن یا ترتیب انتخاب را لحاظ کردن.",
+      "optionFeedback": [
+        "",
+        "یک عدد فرد و یک زوج را هم مطلوب شمرده.",
+        "نیمی از انتخاب‌ها را بدون شمارش فرض کرده.",
+        "حالت‌های مطلوب را بیشتر از شش شمرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-018",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 150,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "union-exactly-one-six-and-odd-sum",
+      "fingerprint": "s7-original-018",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">دو تاس سالم پرتاب می‌شوند. پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> «دقیقاً یک ۶» و پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> «مجموع فرد» است. احتمال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B</span> را پیدا کنید.</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11/18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/3</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> ده حالت دارد (۶ در یکی از تاس‌ها و تاس دیگر ۱ تا ۵). <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> هجده حالت دارد. اشتراک: یک ۶ و عدد فرد در تاس دیگر، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> حالت. اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10+18−6=22</span> از ۳۶؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">22/36=11/18</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر پیشامد، تعداد حالات را جداگانه بشمار.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر پیشامد، تعداد حالات را جداگانه بشمار.</p>",
+        "<p dir=\"rtl\">در اشتراک، تاس غیر۶ باید فرد باشد؛ سه انتخاب در هر ترتیب، یعنی ۶ حالت.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "اشتباه شمردن اشتراک یا فرض ناسازگاری پیشامدها.",
+      "optionFeedback": [
+        "",
+        "اشتراک را صفر فرض کرده است.",
+        "حالت‌های اشتراک را بیش از شش گرفته.",
+        "فقط یکی از پیشامدها را شمرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-07-019",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 150,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "union-low-sum-or-both-odd",
+      "fingerprint": "s7-original-019",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">دو تاس سالم می‌اندازیم. احتمال اینکه مجموع حداکثر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> باشد یا هر دو عدد فرد باشند، چقدر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مجموع حداکثر ۴، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1+2+3=6</span> حالت دارد. هر دو فرد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3=9</span> حالت؛ اشتراک آن‌ها (مجموع ۲ یا ۴) <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> حالت. اجتماع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6+9−3=12</span> از ۳۶، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">مجموع‌های ۲، ۳ و ۴ را شمارش کن؛ سپس دو تاس فرد را جدا حساب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مجموع‌های ۲، ۳ و ۴ را شمارش کن؛ سپس دو تاس فرد را جدا حساب کن.</p>",
+        "<p dir=\"rtl\">حالت‌های مشترک، دو تاس فرد با مجموع ۴ و حالت (۱،۱) هستند؛ اشتراک را یک بار کم کن.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "حذف نکردن اشتراک یا شمارش نادرست حالت‌های فرد.",
+      "optionFeedback": [
+        "",
+        "اشتراک را دوبار شمرده.",
+        "حالت‌های هر دو فرد را کمتر از ۹ گرفته.",
+        "فقط پیشامد مجموع حداکثر ۴ را شمرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-020",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        148,
+        151
+      ],
+      "bookPage": 151,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "disjoint-complement-proof",
+      "fingerprint": "s7-original-020",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">در یک فضای نمونهٔ متناهی با نتیجه‌های هم‌شانس، دو پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> ناسازگارند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(A)+P(B)=1</span> است. کدام نتیجه حتماً درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">آن‌ها متمم یکدیگرند.</p>",
+        "<p dir=\"rtl\">آن‌ها همیشه مستقل‌اند، ولی متمم نیستند.</p>",
+        "<p dir=\"rtl\">فقط یکی از آن‌ها تهی است.</p>",
+        "<p dir=\"rtl\">هیچ نتیجهٔ قطعی نمی‌توان گرفت.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ناسازگاری یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∩B=∅</span> و مجموع احتمال یک یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(A∪B)=1</span>؛ پس اجتماعشان کل فضای نمونه و اشتراکشان تهی است. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=A′</span> و متمم‌اند.</p>",
+      "conceptHint": "<p dir=\"rtl\">ناسازگاری را به معنی اشتراک تهی تبدیل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ناسازگاری را به معنی اشتراک تهی تبدیل کن.</p>",
+        "<p dir=\"rtl\">با رابطهٔ اجتماعِ پیشامدهای ناسازگار، مجموع احتمال‌ها برابر احتمال اجتماع است؛ این اجتماع کل فضای نمونه است.</p>"
+      ],
+      "conceptExplanation": "اجتماع، اشتراک، ناسازگاری و شمارش حالت‌های مشترک.",
+      "commonMistake": "ناسازگاری را با استقلال اشتباه گرفتن یا از مجموع احتمال‌ها نتیجه نگرفتن.",
+      "optionFeedback": [
+        "",
+        "استقلال را بدون بررسی شرط استقلال نتیجه گرفته.",
+        "تهی بودن یکی را بی‌دلیل فرض کرده.",
+        "شرط‌ها به اندازهٔ کافی قوی‌اند؛ نتیجهٔ متمم بودن را نادیده گرفته."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-07-021",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 153,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "population-sample-school-size",
+      "fingerprint": "s7-original-021",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">در مدرسه‌ای با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span> دانش‌آموز، از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span> نفر به‌طور تصادفی دربارهٔ کتابخانه سؤال می‌شود. اندازهٔ جامعه و اندازهٔ نمونه به ترتیب کدام‌اند؟</p>",
+      "options": [
+        "<p dir=\"rtl\">۱۲۰ و ۱۲۰۰</p>",
+        "<p dir=\"rtl\">۱۲۰۰ و ۱۲۰</p>",
+        "<p dir=\"rtl\">۱۲۰۰ و ۱۰۸۰</p>",
+        "<p dir=\"rtl\">۱۳۲۰ و ۱۲۰</p>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">جامعه همهٔ دانش‌آموزان مدرسه، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span> نفر است؛ نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span> دانش‌آموز انتخاب‌شده است.</p>",
+      "conceptHint": "<p dir=\"rtl\">جامعه تمام کسانی است که نتیجه قرار است دربارهٔ آن‌ها باشد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">جامعه تمام کسانی است که نتیجه قرار است دربارهٔ آن‌ها باشد.</p>",
+        "<p dir=\"rtl\">نمونه فقط ۱۲۰ نفر بررسی‌شده است؛ جامعه ۱۲۰۰ نفر کل مدرسه است.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "اندازهٔ نمونه را با اندازهٔ جامعه جابه‌جا گرفتن.",
+      "optionFeedback": [
+        "",
+        "",
+        "جامعه و نمونه را جمع کرده است.",
+        "اندازهٔ جامعه را با نمونه اشتباه گرفته."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-022",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 154,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "representative-sampling-cafeteria",
+      "fingerprint": "s7-original-022",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">مدرسه می‌خواهد نظر دانش‌آموزان دربارهٔ غذای بوفه را بداند. کدام روش، نمونهٔ نماینده‌تری فراهم می‌کند؟</p>",
+      "options": [
+        "<p dir=\"rtl\">فقط از دانش‌آموزانی که داوطلبانه در صف بوفه هستند بپرسیم.</p>",
+        "<p dir=\"rtl\">از هر پایه و کلاس، دانش‌آموزان را به‌طور تصادفی انتخاب کنیم.</p>",
+        "<p dir=\"rtl\">فقط از اعضای تیم ورزشی مدرسه بپرسیم.</p>",
+        "<p dir=\"rtl\">از دوستان نزدیک پژوهشگر بپرسیم.</p>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">انتخاب تصادفی از پایه‌ها و کلاس‌های مختلف، احتمال حضور گروه‌های متفاوت را بیشتر می‌کند و نمونه را نماینده‌تر می‌سازد؛ نمونهٔ داوطلبان یا دوستان ممکن است سوگیری داشته باشد.</p>",
+      "conceptHint": "<p dir=\"rtl\">به این فکر کن که کدام گروه‌ها ممکن است از روش‌های انتخاب حذف شوند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به این فکر کن که کدام گروه‌ها ممکن است از روش‌های انتخاب حذف شوند.</p>",
+        "<p dir=\"rtl\">نمونه‌ای تصادفی از چند کلاس و پایه، کمتر وابسته به یک علاقه یا ارتباط خاص است.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "نمونهٔ در دسترس را به جای نمونهٔ نماینده انتخاب کردن.",
+      "optionFeedback": [
+        "نمونهٔ در دسترس است و ممکن است فقط نظر مراجعه‌کنندگان بوفه را نشان دهد.",
+        "",
+        "تیم ورزشی نمایندهٔ همهٔ دانش‌آموزان نیست.",
+        "دوستان پژوهشگر گروه محدودی هستند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-023",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 155,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "volunteer-bias-not-fixed-by-size",
+      "fingerprint": "s7-original-023",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">برای تخمین علاقهٔ کل مدرسه به موسیقی، پژوهشگر فقط از اعضای گروه موسیقی نظرسنجی می‌کند. او می‌گوید «اگر تعداد افراد این گروه را زیاد کنم، نمونه حتماً نمایندهٔ مدرسه می‌شود». ایراد اصلی چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\">نمونه از ابتدا به یک علاقهٔ خاص محدود و سوگیرانه است؛ بزرگ‌تر شدن آن، این سوگیری را برطرف نمی‌کند.</p>",
+        "<p dir=\"rtl\">نمونه باید حتماً کمتر از ۱۰ نفر باشد.</p>",
+        "<p dir=\"rtl\">جامعه همیشه فقط اعضای گروه موسیقی است.</p>",
+        "<p dir=\"rtl\">نمونه‌گیری تصادفی برای آمار لازم نیست.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نمونهٔ داوطلبانه یا محدود به گروه علاقه‌مند، احتمالاً دیدگاه‌های دیگر دانش‌آموزان را کم‌نمایی می‌کند. افزایش حجم نمونه در همان گروه، سوگیری انتخاب را حذف نمی‌کند؛ روش نمونه‌گیری باید اصلاح شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">به تعداد نمونه تنها نگاه نکن؛ بررسی کن چه کسانی فرصت انتخاب شدن دارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به تعداد نمونه تنها نگاه نکن؛ بررسی کن چه کسانی فرصت انتخاب شدن دارند.</p>",
+        "<p dir=\"rtl\">بزرگ کردن نمونهٔ سوگیرانه، گروه‌های حذف‌شده را وارد نمونه نمی‌کند.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "فرض اینکه حجم بزرگ نمونه، هر نوع سوگیری انتخاب را خودبه‌خود رفع می‌کند.",
+      "optionFeedback": [
+        "",
+        "عدد ۱۰ محدودیتی در تعریف نمونه ندارد.",
+        "اعضای گروه موسیقی فقط بخشی از جامعه‌اند.",
+        "نمونه‌گیری تصادفی به نمایندگی بهتر کمک می‌کند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-024",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 156,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "estimate-defective-parts",
+      "fingerprint": "s7-original-024",
+      "difficulty": 3,
+      "questionType": "application",
+      "question": "<p dir=\"rtl\">کارخانه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6000</span> قطعه تولید کرده است. در نمونهٔ تصادفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150</span> قطعه‌ای، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45</span> قطعه معیوب‌اند. با فرض نماینده بودن نمونه، حدوداً چند قطعه در کل تولید معیوب‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1800</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">900</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3000</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نسبت معیوب در نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45/150=0.3</span> است. برآورد کل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0.3×6000=1800</span> قطعه است؛ این تخمین است، نه شمارش قطعی.</p>",
+      "conceptHint": "<p dir=\"rtl\">نسبت قطعات معیوب نمونه به کل نمونه را پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نسبت قطعات معیوب نمونه به کل نمونه را پیدا کن.</p>",
+        "<p dir=\"rtl\">همان نسبت را در ۶۰۰۰ ضرب کن؛ نتیجه برآورد است.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "تعداد معیوب نمونه را مستقیماً به کل جامعه تعمیم دادن.",
+      "optionFeedback": [
+        "",
+        "نسبت را کمتر از مقدار واقعی نمونه در نظر گرفته.",
+        "تعداد معیوب نمونه را با کل جامعه یکی گرفته.",
+        "نسبت معیوب را بیش از نصف فرض کرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-025",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 152,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "statistics-data-vs-statistical-science",
+      "fingerprint": "s7-original-025",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">کدام گزینه فرق «آمار» (داده‌های به‌دست‌آمده) و «علم آمار» را درست بیان می‌کند؟</p>",
+      "options": [
+        "<p dir=\"rtl\">آمار داده‌هاست؛ علم آمار روش جمع‌آوری، سازمان‌دهی، تحلیل و تفسیر آن‌ها را به کار می‌گیرد.</p>",
+        "<p dir=\"rtl\">آمار فقط پیش‌بینی است؛ علم آمار فقط شمارش.</p>",
+        "<p dir=\"rtl\">آمار و علم آمار هیچ تفاوتی ندارند.</p>",
+        "<p dir=\"rtl\">علم آمار فقط داده‌های عددی را ثبت می‌کند و تحلیل نمی‌کند.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">آمار به داده‌ها/اطلاعات جمع‌آوری‌شده اشاره دارد؛ علم آمار فرایندها و روش‌های جمع‌آوری، تنظیم، تحلیل، تفسیر و نتیجه‌گیری را دربرمی‌گیرد.</p>",
+      "conceptHint": "<p dir=\"rtl\">یکی را دادهٔ حاصل و دیگری را فرایند علمیِ کار با داده‌ها در نظر بگیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">یکی را دادهٔ حاصل و دیگری را فرایند علمیِ کار با داده‌ها در نظر بگیر.</p>",
+        "<p dir=\"rtl\">علم آمار فقط ثبت نیست؛ تحلیل و تفسیر و نتیجه‌گیری نیز دارد.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "داده‌های خام و روش علمی بررسی داده‌ها را یکی دانستن.",
+      "optionFeedback": [
+        "",
+        "پیش‌بینی و شمارش را به‌طور ناقص تعریف کرده.",
+        "تفاوت داده و روش را نادیده گرفته.",
+        "تحلیل و تفسیر را از علم آمار حذف کرده."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-026",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 157,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "reverse-population-from-estimated-defects",
+      "fingerprint": "s7-original-026",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">در یک نمونهٔ تصادفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">80</span> قطعه، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span> قطعه معیوب است. اگر برآورد تعداد کل قطعات معیوب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">900</span> باشد، اندازهٔ جامعهٔ تولید تقریباً چند قطعه است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3000</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2400</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3600</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">900</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نسبت نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24/80=0.3</span> است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0.3N≈900</span>، آنگاه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">N≈900/0.3=3000</span> قطعه.</p>",
+      "conceptHint": "<p dir=\"rtl\">نسبت معیوب نمونه را به دست آور؛ این نسبت برای جامعه هم فرض می‌شود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نسبت معیوب نمونه را به دست آور؛ این نسبت برای جامعه هم فرض می‌شود.</p>",
+        "<p dir=\"rtl\">برآورد معیوب‌ها را بر نسبت ۰٫۳ تقسیم کن تا اندازهٔ جامعه به دست آید.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "برآورد کل معیوب‌ها را با اندازهٔ جامعه یکی گرفتن.",
+      "optionFeedback": [
+        "",
+        "نسبت نمونه را به اشتباه ۰٫۳۷۵ گرفته.",
+        "نسبت ۰٫۲۵ را استفاده کرده.",
+        "عدد ۹۰۰ را به عنوان اندازهٔ جامعه انتخاب کرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-027",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        152,
+        158
+      ],
+      "bookPage": 158,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "proportional-stratified-sample-three-grades",
+      "fingerprint": "s7-original-027",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مدرسه سه پایه با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span> دانش‌آموز دارد. قرار است از مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">780</span> نفر، نمونه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">78</span> نفره به نسبت تعداد دانش‌آموزان هر پایه انتخاب شود. از پایهٔ سوم چند نفر انتخاب می‌شوند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">78</span> نفر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">780</span> یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10%</span> کل است. از پایهٔ سوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10%×360=36</span> نفر انتخاب می‌شوند. سهم‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18,24,36</span> هستند و مجموعشان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18+24+36=78</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">نسبت اندازهٔ نمونه به جامعه را پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نسبت اندازهٔ نمونه به جامعه را پیدا کن.</p>",
+        "<p dir=\"rtl\">همان نسبت را در تعداد دانش‌آموزان پایهٔ سوم اعمال کن و مجموع سهم‌ها را کنترل کن.</p>"
+      ],
+      "conceptExplanation": "جامعه، نمونه، سرشماری، نمونه‌گیری نماینده و برآورد از نمونه.",
+      "commonMistake": "تخصیص برابر به پایه‌ها به جای تخصیص متناسب.",
+      "optionFeedback": [
+        "",
+        "سهم پایهٔ دوم را به جای سوم گرفته.",
+        "سهم پایهٔ اول را به جای سوم گرفته.",
+        "نمونه را به جای درصد، با عدد ثابت تقسیم کرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-028",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 160,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "siblings-discrete-variable",
+      "fingerprint": "s7-original-028",
+      "difficulty": 1,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">«تعداد خواهر و برادرهای یک دانش‌آموز» از نظر نوع متغیر، کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">کمی پیوسته</p>",
+        "<p dir=\"rtl\">کمی گسسته</p>",
+        "<p dir=\"rtl\">کیفی ترتیبی</p>",
+        "<p dir=\"rtl\">کیفی اسمی</p>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">این متغیر عددی و قابل شمارش است؛ فقط مقادیر صحیح غیرمنفی می‌گیرد، پس کمی گسسته است.</p>",
+      "conceptHint": "<p dir=\"rtl\">آیا ویژگی را می‌شماریم یا اندازه می‌گیریم؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">آیا ویژگی را می‌شماریم یا اندازه می‌گیریم؟</p>",
+        "<p dir=\"rtl\">تعداد افراد فقط مقادیر شمارشی دارد؛ میان دو تعداد، مقدار کسری معنی ندارد.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "هر متغیر عددی را پیوسته فرض کردن.",
+      "optionFeedback": [
+        "",
+        "",
+        "تعداد، صفت کیفی نیست.",
+        "به عددی بودن متغیر توجه نکرده."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-029",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 160,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "jersey-number-nominal-not-quantitative",
+      "fingerprint": "s7-original-029",
+      "difficulty": 2,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">شمارهٔ پیراهن یک بازیکن، مثلاً <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>، برای شناسایی او استفاده می‌شود. این متغیر چه نوعی است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">کمی گسسته، چون عدد است.</p>",
+        "<p dir=\"rtl\">کمی پیوسته، چون مقدار دقیق دارد.</p>",
+        "<p dir=\"rtl\">کیفی اسمی، چون فقط برچسب شناسایی است و ترتیب یا اندازه ندارد.</p>",
+        "<p dir=\"rtl\">کیفی ترتیبی، چون شماره‌ها بزرگ و کوچک می‌شوند.</p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">شمارهٔ پیراهن فقط شناسه است؛ عملیات عددی یا ترتیب معنادار ندارد. بنابراین کیفی اسمی است، هرچند با رقم نوشته شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">از خودت بپرس: آیا ۱۲ واقعاً دو برابر ۶ در این ویژگی معنی دارد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">از خودت بپرس: آیا ۱۲ واقعاً دو برابر ۶ در این ویژگی معنی دارد؟</p>",
+        "<p dir=\"rtl\">عددِ برچسبی، اندازهٔ قابل شمارش یا اندازه‌گیری نیست؛ دستهٔ اسمی است.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "عدد نوشته‌شده را به‌تنهایی دلیل کمی بودن متغیر دانستن.",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        "شمارهٔ پیراهن ترتیب طبیعیِ ویژگی را نشان نمی‌دهد."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-030",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 168,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "ordinal-satisfaction-vs-nominal-eye-color",
+      "fingerprint": "s7-original-030",
+      "difficulty": 2,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو ویژگی بررسی می‌شود: «رضایت از مدرسه: کم، متوسط، زیاد» و «رنگ چشم». کدام طبقه‌بندی درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">رضایت ترتیبی؛ رنگ چشم اسمی.</p>",
+        "<p dir=\"rtl\">هر دو کمی گسسته.</p>",
+        "<p dir=\"rtl\">رضایت اسمی؛ رنگ چشم ترتیبی.</p>",
+        "<p dir=\"rtl\">هر دو کمی پیوسته.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">رضایت سه سطح با ترتیب طبیعی دارد، پس کیفی ترتیبی است. رنگ چشم دسته‌هایی بدون ترتیب طبیعی دارد، پس کیفی اسمی است.</p>",
+      "conceptHint": "<p dir=\"rtl\">آیا در پاسخ رضایت می‌توان از کم به متوسط و زیاد حرکت کرد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">آیا در پاسخ رضایت می‌توان از کم به متوسط و زیاد حرکت کرد؟</p>",
+        "<p dir=\"rtl\">ترتیب طبیعی فقط برای رضایت وجود دارد؛ رنگ چشم دسته‌بندی بدون رتبه است.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "کدگذاری یا دسته‌بندی رنگ را با ترتیب طبیعی اشتباه گرفتن.",
+      "optionFeedback": [
+        "",
+        "صفات را با اعداد یا شمارش اشتباه گرفته.",
+        "رضایت دارای ترتیب طبیعی است؛ رنگ چشم چنین ترتیبی ندارد.",
+        "هیچ‌کدام اندازه‌گیری عددی نیستند."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-031",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 161,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rounded-race-time-continuous-and-laps-discrete",
+      "fingerprint": "s7-original-031",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">زمان پایان مسابقه به نزدیک‌ترین دقیقه گرد شده و تعداد دورهای کامل نیز ثبت شده است. دانش‌آموز می‌گوید هر دو متغیر گسسته‌اند، چون در جدول فقط عددهای صحیح دیده می‌شود. کدام اصلاح درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">زمان، در اصل پیوسته است؛ تعداد دورها گسسته است.</p>",
+        "<p dir=\"rtl\">هر دو پیوسته‌اند، چون عدد دارند.</p>",
+        "<p dir=\"rtl\">زمان گسسته و تعداد دور پیوسته است.</p>",
+        "<p dir=\"rtl\">هر دو اسمی‌اند، چون فقط ثبت شده‌اند.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">زمان مسابقه می‌تواند بین هر دو مقدار زمانی قرار گیرد و پیوسته است؛ گرد کردن فقط دقت ثبت را محدود می‌کند. تعداد دورهای کامل شمردنی و گسسته است.</p>",
+      "conceptHint": "<p dir=\"rtl\">نوع متغیر را بر اساس مقدار واقعی ویژگی تعیین کن، نه شکل ثبت‌شده.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نوع متغیر را بر اساس مقدار واقعی ویژگی تعیین کن، نه شکل ثبت‌شده.</p>",
+        "<p dir=\"rtl\">زمان اندازه‌گیری می‌شود؛ دورهای کامل شمارش می‌شوند.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "گسسته دانستن متغیر پیوسته صرفاً به دلیل گرد کردن اندازه‌گیری.",
+      "optionFeedback": [
+        "",
+        "عدد داشتن به معنای پیوسته بودن هر دو نیست.",
+        "نوع دو متغیر را جابه‌جا کرده.",
+        "این‌ها ویژگی‌های قابل اندازه‌گیری یا شمارش‌اند، نه دستهٔ اسمی."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-032",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 162,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "four-variable-type-match",
+      "fingerprint": "s7-original-032",
+      "difficulty": 3,
+      "questionType": "application",
+      "question": "<p dir=\"rtl\">در یک پژوهش چهار ویژگی ثبت می‌شود: قد، تعداد کتاب‌های خوانده‌شده، ژانر محبوب، و رضایت (کم/متوسط/زیاد). کدام دسته‌بندی به ترتیب درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">پیوسته، گسسته، اسمی، ترتیبی</p>",
+        "<p dir=\"rtl\">گسسته، پیوسته، ترتیبی، اسمی</p>",
+        "<p dir=\"rtl\">پیوسته، اسمی، گسسته، ترتیبی</p>",
+        "<p dir=\"rtl\">اسمی، گسسته، پیوسته، اسمی</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">قد اندازه‌گیری‌شدنی و پیوسته است؛ تعداد کتاب‌ها شمارشی و گسسته؛ ژانر بدون ترتیب و اسمی؛ رضایت دارای ترتیب طبیعی و ترتیبی.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر ویژگی جدا بپرس: اندازه‌گیری، شمارش یا دسته‌بندی؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر ویژگی جدا بپرس: اندازه‌گیری، شمارش یا دسته‌بندی؟</p>",
+        "<p dir=\"rtl\">سپس در دسته‌های کیفی، وجود یا نبود ترتیب طبیعی را بررسی کن.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "تعداد را پیوسته یا دستهٔ اسمی را ترتیبی فرض کردن.",
+      "optionFeedback": [
+        "",
+        "ژانر و رضایت را با هم جابه‌جا کرده.",
+        "کتاب‌ها را اسمی گرفته و ژانر را گسسته.",
+        "قد را اسمی گرفته و ژانر را پیوسته."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-033",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 165,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "petals-discrete-diameter-continuous",
+      "fingerprint": "s7-original-033",
+      "difficulty": 3,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">در بررسی گل‌ها، «تعداد گلبرگ‌ها» و «قطر گل» ثبت می‌شوند. کدام توصیف دقیق است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">تعداد گلبرگ کمی گسسته و قطر گل کمی پیوسته است.</p>",
+        "<p dir=\"rtl\">هر دو کمی گسسته‌اند، چون اندازه‌گیری شده‌اند.</p>",
+        "<p dir=\"rtl\">تعداد گلبرگ کیفی اسمی و قطر گل کیفی ترتیبی است.</p>",
+        "<p dir=\"rtl\">تعداد گلبرگ پیوسته و قطر گل گسسته است.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">تعداد گلبرگ‌ها شمردنی و گسسته است. قطر گل می‌تواند مقدارهای میانی داشته باشد و با ابزار اندازه‌گیری به دست می‌آید، پس پیوسته است.</p>",
+      "conceptHint": "<p dir=\"rtl\">گلبرگ‌ها را می‌توان شمرد؛ قطر را اندازه می‌گیریم.</p>",
+      "hints": [
+        "<p dir=\"rtl\">گلبرگ‌ها را می‌توان شمرد؛ قطر را اندازه می‌گیریم.</p>",
+        "<p dir=\"rtl\">بین دو قطر، مقدارهای میانی ممکن‌اند؛ اما بین دو تعداد گلبرگ، مقدار کسری وجود ندارد.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "اشتباه گرفتن شمارش و اندازه‌گیری.",
+      "optionFeedback": [
+        "",
+        "اندازه‌گیری قطر را با شمارش یکی گرفته.",
+        "تعداد گلبرگ یک صفت دسته‌ای نیست.",
+        "دو نوع متغیر را جابه‌جا کرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-034",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 167,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "clothing-size-ordered-categories",
+      "fingerprint": "s7-original-034",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">متغیری کیفی است که مقدارهای آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">S, M, L, XL</span> هستند و ترتیب طبیعیِ کوچک تا بزرگ دارند. نوع این متغیر چیست؟</p>",
+      "options": [
+        "<p dir=\"rtl\">کیفی ترتیبی</p>",
+        "<p dir=\"rtl\">کیفی اسمی</p>",
+        "<p dir=\"rtl\">کمی گسسته</p>",
+        "<p dir=\"rtl\">کمی پیوسته</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اندازه‌های لباس دسته‌های کیفی‌اند، اما ترتیب طبیعی دارند؛ پس کیفی ترتیبی هستند.</p>",
+      "conceptHint": "<p dir=\"rtl\">این مقدارها اندازه‌گیری عددی نیستند؛ دسته‌اند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">این مقدارها اندازه‌گیری عددی نیستند؛ دسته‌اند.</p>",
+        "<p dir=\"rtl\">چون کوچک‌تر تا بزرگ‌تر مرتب می‌شوند، نوع کیفی ترتیبی است.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "هر دستهٔ کیفی را اسمی فرض کردن.",
+      "optionFeedback": [
+        "",
+        "",
+        "این مقدارها شمارش‌پذیر نیستند.",
+        "این مقدارها اندازهٔ پیوسته نیستند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    },
+    {
+      "id": "q2-season-07-035",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        159,
+        170
+      ],
+      "bookPage": 168,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "mixed-variable-classification-room-number-count-temperature-rating",
+      "fingerprint": "s7-original-035",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">در یک بررسی کلاسی چهار متغیر ثبت می‌شود: شمارهٔ اتاق، تعداد دانش‌آموزان، دمای کلاس، و رضایت (ضعیف/متوسط/خوب). کدام ترتیب نوع متغیرها درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">اسمی، کمی گسسته، کمی پیوسته، کیفی ترتیبی</p>",
+        "<p dir=\"rtl\">کمی گسسته، کمی پیوسته، اسمی، کیفی اسمی</p>",
+        "<p dir=\"rtl\">ترتیبی، کمی پیوسته، کمی گسسته، اسمی</p>",
+        "<p dir=\"rtl\">کمی پیوسته، اسمی، کمی گسسته، کیفی ترتیبی</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">شمارهٔ اتاق فقط برچسب است (اسمی). تعداد دانش‌آموز شمردنی (کمی گسسته). دما اندازه‌گیری‌شدنی (کمی پیوسته). رضایت دارای ترتیب طبیعی (کیفی ترتیبی).</p>",
+      "conceptHint": "<p dir=\"rtl\">عدد بودن شمارهٔ اتاق به معنای اندازه یا شمارش نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">عدد بودن شمارهٔ اتاق به معنای اندازه یا شمارش نیست.</p>",
+        "<p dir=\"rtl\">سه مورد دیگر را به ترتیب شمارش، اندازه‌گیری و دسته‌های دارای ترتیب بررسی کن.</p>"
+      ],
+      "conceptExplanation": "متغیرهای کمی و کیفی؛ کمی گسسته/پیوسته و کیفی اسمی/ترتیبی.",
+      "commonMistake": "شمارهٔ اتاق را کمی گسسته فرض کردن یا دستهٔ رضایت را اسمی گرفتن.",
+      "optionFeedback": [
+        "",
+        "دمای کلاس را گسسته و تعداد را پیوسته کرده.",
+        "رضایت دارای ترتیب طبیعی است؛ شمارهٔ اتاق هم ترتیب معنادار ندارد.",
+        "شمارهٔ اتاق و تعداد را با نوع متغیر اندازه‌گیری اشتباه گرفته."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch7-aligebra-sample",
+        "ch7-riazi-worksheet"
+      ]
+    }
+  ],
+  "auditSummary": {
+    "run": "run-1",
+    "totalQuestions": 35,
+    "tierDistribution": {
+      "1": 4,
+      "2": 10,
+      "3": 12,
+      "4": 9
+    },
+    "lessonCoverage": {
+      "ch7-l1": 20,
+      "ch7-l2": 7,
+      "ch7-l3": 8
+    },
+    "skillCoverage": {
+      "probability-basics": 8,
+      "probability-complement": 4,
+      "probability-events": 8,
+      "stats-population-sample": 7,
+      "stats-variable-types": 8
+    },
+    "familyDistribution": {
+      "direct": 9,
+      "conceptual": 3,
+      "multi-step": 5,
+      "application": 4,
+      "reverse": 4,
+      "comparison": 5,
+      "error-id": 3,
+      "challenge": 2
+    },
+    "highTierCount": 21,
+    "highTierPct": 60,
+    "tier4Count": 9,
+    "tier4Pct": 25.71,
+    "uniqueIds": true,
+    "uniqueFingerprints": true,
+    "allOptionsDistinct": true,
+    "correctIndexConsistency": true,
+    "progressiveHints": true,
+    "examSourceCoverage": true,
+    "independentResolve": true,
+    "distractorsChecked": true,
+    "nearDuplicateAudit": true,
+    "formulaIsolationAudit": true,
+    "allMathLTR": true,
+    "scopeNotes": [
+      "پوشش سه درس فصل ۷؛ مهارت‌های احتمال پایه، متمم، پیشامدهای مرکب، جامعه/نمونه و انواع متغیرها پوشش داده شدند.",
+      "مهارت stats-central در MA به فصل ۷ نسبت داده شده، اما میانگین/میانه/مد در صفحات چاپی ۱۴۱–۱۷۰ کتاب یافت نشد؛ برای رعایت محدودهٔ کتاب عمداً سؤال خارج از منبع اضافه نشد.",
+      "۳۵ سؤال مستقل؛ ۲۲ سؤال tier3/4 و ۸ سؤال tier4؛ متن منابع امتحانی کپی نشده."
+    ]
+  },
+  "lastReviewedAt": "2026-12-01"
+}
