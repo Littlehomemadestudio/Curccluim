@@ -8,8 +8,8 @@
     93
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۷۰–۹۳.",
-  "totalQuestions": 43,
-  "examInspiredQuestions": 43,
+  "totalQuestions": 51,
+  "examInspiredQuestions": 51,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۴",
@@ -82,7 +82,10 @@
         "q2-season-04-011",
         "q2-season-04-012",
         "q2-season-04-033",
-        "q2-season-04-034"
+        "q2-season-04-034",
+        "q2-season-04-044",
+        "q2-season-04-045",
+        "q2-season-04-046"
       ]
     },
     {
@@ -109,7 +112,10 @@
         "q2-season-04-038",
         "q2-season-04-040",
         "q2-season-04-041",
-        "q2-season-04-042"
+        "q2-season-04-042",
+        "q2-season-04-047",
+        "q2-season-04-049",
+        "q2-season-04-050"
       ]
     },
     {
@@ -121,7 +127,9 @@
       "id": "ch4-dyavari-gathered",
       "questionIds": [
         "q2-season-04-039",
-        "q2-season-04-043"
+        "q2-season-04-043",
+        "q2-season-04-048",
+        "q2-season-04-051"
       ]
     }
   ],
@@ -2189,49 +2197,436 @@
       "examSourceIds": [
         "ch4-dyavari-gathered"
       ]
+    },
+    {
+      "id": "q2-season-04-044",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "مربع کامل و فرمول کلی",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-formula-irrational-roots",
+      "fingerprint": "s4-run2-quadratic-formula-irrational",
+      "difficulty": 3,
+      "questionType": "equation",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²+3x−1=0</span> را با فرمول کلی حل کنید. کدام مجموعهٔ ریشه‌ها درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(−3±√13)/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(3±√17)/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(−3±√17)/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(−3±√17)/2</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">در این معادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2,b=3,c=−1</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=3²−4(2)(−1)=17</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(−3±√17)/(2·2)=(−3±√17)/4</span> می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا ممیز را حساب کن: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=b²−4ac</span>.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا ممیز را حساب کن: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=b²−4ac</span>.</p>",
+        "<p dir=\"rtl\">پس از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=17</span>، صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−b±√Δ</span> و مخرج <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2a=4</span> است.</p>"
+      ],
+      "conceptExplanation": "مربع کامل و فرمول کلی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "خطای علامت، ممیز یا مخرج فرمول کلی.",
+      "optionFeedback": [
+        "ممیز را دوباره حساب کن.",
+        "علامت b در صورت فرمول کلی برعکس می‌شود.",
+        "",
+        "مخرج فرمول کلی دوبرابر ضریب جملهٔ درجه دوم است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-045",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "مربع کامل و فرمول کلی",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-formula-denominator-error-diagnosis",
+      "fingerprint": "s4-run2-formula-denominator-error",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3x²−5x−2=0</span> را حل کرده و نوشته <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(5±7)/2</span>؛ اما مخرج فرمول کلی را اشتباه گذاشته است. جواب درست کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,−1/3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{6,−1/3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{−2,1/3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{−1,3}</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ممیز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=25+24=49</span> است. فرمول درست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(5±7)/(2·3)=(5±7)/6</span>؛ پس ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1/3</span> هستند. با جایگذاری، هر دو معادله را صفر می‌کنند.</p>",
+      "conceptHint": "<p dir=\"rtl\">ممیز را جداگانه حساب کن؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=49</span> و ریشهٔ دوم آن ۷ است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ممیز را جداگانه حساب کن؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=49</span> و ریشهٔ دوم آن ۷ است.</p>",
+        "<p dir=\"rtl\">مخرج <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2a=6</span> است؛ سپس هر دو ریشه را حساب و آزمایش کن.</p>"
+      ],
+      "conceptExplanation": "مربع کامل و فرمول کلی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "تقسیم صورت فرمول بر ضریب، به جای دوبرابر ضریب جملهٔ درجه دوم.",
+      "optionFeedback": [
+        "",
+        "مخرج فرمول را با ضریب جملهٔ درجه دوم تطبیق بده.",
+        "علامت‌های ریشه‌ها را بررسی کن.",
+        "هر دو عدد را در معادله جایگذاری کن."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-046",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و علامت ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "compare-quadratic-root-counts-by-discriminant",
+      "fingerprint": "s4-run2-discriminant-root-count-comparison",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A:x²+4x+5=0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B:x²−4x+3=0</span> داریم. کدام گزاره دربارهٔ تعداد ریشه‌های حقیقی آن‌ها درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">هر دو دو ریشهٔ حقیقیِ متمایز دارند.</p>",
+        "<p dir=\"rtl\">A ریشهٔ حقیقی ندارد و B دو ریشهٔ حقیقیِ متمایز دارد.</p>",
+        "<p dir=\"rtl\">A یک ریشهٔ مضاعف دارد و B ریشهٔ حقیقی ندارد.</p>",
+        "<p dir=\"rtl\">A ریشهٔ حقیقی ندارد و B ریشهٔ مضاعف دارد.</p>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای A، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=4²−4·1·5=−4<0</span> پس ریشهٔ حقیقی ندارد. برای B، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=(−4)²−4·1·3=4>0</span> پس دو ریشهٔ حقیقی متمایز دارد (۱ و ۳).</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر معادله فقط علامت ممیز را لازم داری؛ نیازی به محاسبهٔ ریشه‌ها نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر معادله فقط علامت ممیز را لازم داری؛ نیازی به محاسبهٔ ریشه‌ها نیست.</p>",
+        "<p dir=\"rtl\">A ممیز منفی دارد، اما B ممیز مثبت دارد؛ ممیز مثبت یعنی دو ریشهٔ متمایز.</p>"
+      ],
+      "conceptExplanation": "ممیز و علامت ریشه‌ها در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "فراموش کردن ممیز و نتیجه‌گیری فقط از ضرایب.",
+      "optionFeedback": [
+        "علامت ممیز هر دو را جدا بررسی کن.",
+        "",
+        "ممیز منفی یعنی ریشهٔ حقیقی ندارد.",
+        "ممیز مثبت یعنی دو ریشهٔ متمایز."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-047",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و علامت ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parameter-from-quadratic-root-separation",
+      "fingerprint": "s4-run2-root-separation-parameter",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">در معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x²−5x+k=0</span> فاصلهٔ دو ریشهٔ حقیقی برابر ۳ است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=11/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=−11/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=−7/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=−31/8</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">فاصلهٔ ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ/|a|</span> است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ/2=3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=36</span>؛ از طرفی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=25−8k</span>، بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25−8k=36 ⇒ k=−11/8</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">فاصلهٔ ریشه‌ها از ممیز به دست می‌آید؛ این فاصله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ/|a|</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فاصلهٔ ریشه‌ها از ممیز به دست می‌آید؛ این فاصله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ/|a|</span> است.</p>",
+        "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2</span>، فاصلهٔ ۳ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ=6</span>؛ حال ممیز را برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25−8k</span> قرار بده.</p>"
+      ],
+      "conceptExplanation": "ممیز و علامت ریشه‌ها در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "فراموش‌کردن تقسیم ریشهٔ ممیز بر قدرمطلق ضریب جملهٔ درجه دوم هنگام محاسبهٔ فاصله.",
+      "optionFeedback": [
+        "شرط فاصله را به ممیز تبدیل کن و علامت پارامتر را بررسی کن.",
+        "",
+        "برای این مقدار ممیز، فاصلهٔ ریشه‌ها برابر ۳ نمی‌شود.",
+        "مقدار ممیز این گزینه با فاصلهٔ داده‌شده سازگار نیست."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-048",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "rectangle-perimeter-area-factor-pair",
+      "fingerprint": "s4-run2-rectangle-perimeter-area-factor-pair",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">مستطیلی مساحت ۸۴ و محیط ۳۸ واحد دارد. طول و عرض آن کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6 و 14</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7 و 12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8 و 11</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4 و 15</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">اگر ضلع‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y</span> باشند، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=19</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">xy=84</span>؛ بنابراین ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²−19t+84=0</span> هستند. تجزیه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(t−7)(t−12)=0</span> می‌دهد؛ ضلع‌ها ۷ و ۱۲ هستند. بررسی: محیط ۳۸ و مساحت ۸۴.</p>",
+      "conceptHint": "<p dir=\"rtl\">از محیط، مجموع دو ضلع را پیدا کن؛ از مساحت، حاصل‌ضرب آن‌ها را.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از محیط، مجموع دو ضلع را پیدا کن؛ از مساحت، حاصل‌ضرب آن‌ها را.</p>",
+        "<p dir=\"rtl\">دو عددی که مجموع ۱۹ و حاصل‌ضرب ۸۴ دارند، ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²−19t+84=0</span> هستند؛ تجزیه کن.</p>"
+      ],
+      "conceptExplanation": "حل و روابط ریشه‌ها در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "استفاده از شرط مساحت و فراموش کردن بررسی محیط.",
+      "optionFeedback": [
+        "جمع این دو ضلع ۲۰ است، نه ۱۹.",
+        "",
+        "حاصل‌ضرب این دو با مساحت داده‌شده سازگار نیست.",
+        "این ابعاد مساحت و محیط را برآورده نمی‌کنند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-04-049",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vertex-form-height-threshold-interval",
+      "fingerprint": "s4-run2-parabola-threshold-interval",
+      "difficulty": 3,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−2(x−1)²+7</span> مسیر یک جسم را نشان می‌دهد. برای چه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span>هایی ارتفاع آن حداقل ۵ است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,0]∪[2,∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,2]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,2]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,1]</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">می‌خواهیم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2(x−1)²+7≥5</span> باشد. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2(x−1)²≥−2</span> و با تقسیم بر عدد منفی، جهت نامعادله عوض می‌شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−1)²≤1</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0≤x≤2</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">ارتفاع حداقل ۵ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)≥5</span>؛ نامعادله را حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ارتفاع حداقل ۵ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)≥5</span>؛ نامعادله را حل کن.</p>",
+        "<p dir=\"rtl\">پس از انتقال ۷ و تقسیم بر −۲، به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−1)²≤1</span> می‌رسی؛ بازه حول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span> است.</p>"
+      ],
+      "conceptExplanation": "ویژگی‌های سهمی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "در تقسیم بر عدد منفی، جهت نامعادله را عوض نکردن.",
+      "optionFeedback": [
+        "این بازه بیرون از رأس قرار می‌گیرد.",
+        "",
+        "این بازه فقط بخشی از جواب را می‌دهد.",
+        "بازه به مرکز درست منتقل نشده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-050",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-linear-inequality-system-intersection",
+      "fingerprint": "s4-run2-system-quadratic-linear-intersection",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مجموعهٔ جوابِ دستگاه نامعادله‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−4x+3≤0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x−1>0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1/2,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3)</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">نامعادلهٔ اول با تجزیه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−1)(x−3)≤0</span> به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span> می‌رسد. نامعادلهٔ دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>1/2</span> است. اشتراک این دو مجموعه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر نامعادله را جدا حل کن؛ اولی با تجزیه و دومی با جابه‌جایی جمله‌ها.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر نامعادله را جدا حل کن؛ اولی با تجزیه و دومی با جابه‌جایی جمله‌ها.</p>",
+        "<p dir=\"rtl\">جواب اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span> و جواب دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1/2,∞)</span> است؛ سپس اشتراک را بگیر.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ خطی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "گرفتن اجتماع به‌جای اشتراک یا باز کردن بی‌دلیل کران.",
+      "optionFeedback": [
+        "عدد ۱ باید در جواب باشد؛ نامعادلهٔ درجه دوم آن را شامل می‌کند.",
+        "",
+        "این گزینه نقاطی را می‌گیرد که شرط درجه دوم را نقض می‌کنند.",
+        "عدد ۳ در جواب است؛ کران راست نباید باز باشد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-051",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-parameter-lower-bound-on-closed-interval",
+      "fingerprint": "s4-run2-quadratic-minimum-parameter-interval",
+      "difficulty": 4,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">برای چه مقدارهای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span>، نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−4x+3≥k</span> برای همهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x∈[1,5]</span> برقرار است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k≤−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k≥−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k≤3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k<−1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">عبارت را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−2)²−1</span> می‌نویسیم. رأس در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> و داخل بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,5]</span> است؛ پس کمترین مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1</span> است. برای اینکه مقدار تابع در همهٔ نقاط بازه دست‌کم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> باشد، باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k≤−1</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">برای برقرار بودن در همهٔ بازه، باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> از کمترین مقدار عبارت بزرگ‌تر نباشد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای برقرار بودن در همهٔ بازه، باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> از کمترین مقدار عبارت بزرگ‌تر نباشد.</p>",
+        "<p dir=\"rtl\">مربع کامل بساز؛ رأس در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> و مقدار کمینه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1</span> است، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> از این کمینه بیشتر نمی‌شود.</p>"
+      ],
+      "conceptExplanation": "نامعادلهٔ خطی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
+      "commonMistake": "جایگزین کردن بیشینه یا مقدار انتهای بازه به جای کمینهٔ داخل بازه.",
+      "optionFeedback": [
+        "",
+        "پارامتر باید از کمینهٔ تابع بزرگ‌تر نباشد.",
+        "این مقدار کمینهٔ عبارت در بازه نیست.",
+        "برابری با کمینه مجاز است."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-gathered"
+      ]
     }
   ],
   "auditSummary": {
-    "run": "initial",
-    "totalQuestions": 35,
+    "run": "run-2",
+    "totalQuestions": 51,
     "tierDistribution": {
       "1": 3,
       "2": 10,
-      "3": 14,
-      "4": 8
+      "3": 24,
+      "4": 14
     },
     "lessonCoverage": {
-      "ch4-l1": 12,
-      "ch4-l2": 12,
-      "ch4-l3": 11
+      "ch4-l1": 21,
+      "ch4-l2": 14,
+      "ch4-l3": 16
     },
     "skillCoverage": {
-      "quad-factoring": 6,
-      "quad-formula": 3,
-      "quad-discriminant": 3,
-      "parabola-vertex": 12,
-      "inequality-sign": 11
+      "quad-factoring": 10,
+      "quad-formula": 5,
+      "quad-discriminant": 6,
+      "parabola-vertex": 14,
+      "inequality-sign": 16
     },
     "familyDistribution": {
-      "direct": 6,
-      "reverse": 6,
-      "comparison": 4,
-      "error-id": 3,
-      "multi-step": 7,
-      "application": 3,
-      "challenge": 3,
-      "conceptual": 3
+      "direct": 9,
+      "reverse": 8,
+      "comparison": 6,
+      "error-id": 4,
+      "multi-step": 10,
+      "application": 5,
+      "challenge": 5,
+      "conceptual": 4
     },
-    "highTierCount": 22,
-    "highTierPct": 62.9,
-    "tier4Count": 8,
-    "tier4Pct": 22.9,
+    "highTierCount": 38,
+    "highTierPct": 74.5,
+    "tier4Count": 14,
+    "tier4Pct": 27.5,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
     "correctIndexConsistency": true,
     "progressiveHints": true,
-    "examSourceCoverage": true
+    "examSourceCoverage": true,
+    "independentResolve": true,
+    "distractorsChecked": true,
+    "nearDuplicateAudit": true
   },
   "lastReviewedAt": "2026-12-01"
 }
