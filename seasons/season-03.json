@@ -2548,18 +2548,18 @@
     "nearDuplicateReviewNotes": [
       {
         "questionId": "q2-season-03-045",
-        "matchId": "q2-season-03-013",
-        "note": "Interval absolute-value sum, not a radical-equation branch; the interval removes sign ambiguity and proves a constant."
+        "matchId": "q2-season-05-008",
+        "note": "Highest token similarity 0.583 is lexical overlap in 'sum'; this item solves a radical equation and rejects an extraneous root, while the match evaluates a function at two inputs. Different skill and reasoning path."
       },
       {
         "questionId": "q2-season-03-047",
-        "matchId": "q2-season-03-013",
-        "note": "Nested-root equality with an unknown on the opposite side, requiring two inverse stages; distinct from the fourth-root branch equation."
+        "matchId": "q2-season-03-041",
+        "note": "Similarity 0.462 is below the threshold; this item solves the symmetric roots of a fourth-root equation and sums them, while the match uses difference of squares to recover x+y."
       },
       {
         "questionId": "q2-season-03-049",
         "matchId": "q2-season-03-004",
-        "note": "Sum of two different root functions with candidate verification and monotonicity, not a single-base exponent equation."
+        "note": "Similarity 0.545 is just below threshold; this item solves an equality of square/cube roots by balancing exponents, unlike the match's same-base exponent equation."
       }
     ],
     "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation."
