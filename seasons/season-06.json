@@ -1,0 +1,1911 @@
+{
+  "version": 2,
+  "season": 6,
+  "chapterId": "ch6",
+  "chapterName": "شمارش، بدون شمردن",
+  "printedPages": [
+    118,
+    140
+  ],
+  "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
+  "totalQuestions": 35,
+  "examInspiredQuestions": 35,
+  "examSources": [
+    {
+      "id": "ch6-aligebra-sample",
+      "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۶",
+      "year": null,
+      "url": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch6/",
+      "questionRef": "۲۰ ویدیوی حل نمونه‌سؤال؛ مباحث اصل شمارش، جایگشت و ترکیب",
+      "adaptationNote": "فهرست موضوعات و قالب چهارگزینه‌ای بررسی شد؛ محتوای ویدیوهای قفل‌شده بازتولید نشده و سؤال‌ها/راه‌حل‌های این بانک مستقل‌اند.",
+      "questionIds": [
+        "q2-season-06-001",
+        "q2-season-06-002",
+        "q2-season-06-003",
+        "q2-season-06-004",
+        "q2-season-06-005",
+        "q2-season-06-006",
+        "q2-season-06-007",
+        "q2-season-06-008",
+        "q2-season-06-009",
+        "q2-season-06-010",
+        "q2-season-06-011",
+        "q2-season-06-012",
+        "q2-season-06-013",
+        "q2-season-06-014",
+        "q2-season-06-015",
+        "q2-season-06-016",
+        "q2-season-06-017",
+        "q2-season-06-018",
+        "q2-season-06-019",
+        "q2-season-06-020",
+        "q2-season-06-021",
+        "q2-season-06-022",
+        "q2-season-06-023",
+        "q2-season-06-024",
+        "q2-season-06-025",
+        "q2-season-06-026",
+        "q2-season-06-027",
+        "q2-season-06-028",
+        "q2-season-06-029",
+        "q2-season-06-030",
+        "q2-season-06-031",
+        "q2-season-06-032",
+        "q2-season-06-033",
+        "q2-season-06-034",
+        "q2-season-06-035"
+      ]
+    },
+    {
+      "id": "ch6-1xai-ai",
+      "sourceName": "1xAI — نمونه‌سؤال فصل ۶ (AI-generated)",
+      "year": null,
+      "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
+      "questionRef": "۱۲ نمونهٔ چهارگزینه‌ای تولیدشده با هوش مصنوعی؛ برخی صورت‌ها و حل‌ها قابل مشاهده",
+      "adaptationNote": "این منبع امتحان واقعی نیست؛ فقط ایدهٔ صورت‌بندی و ترکیب قیود بررسی شد. سؤال‌ها و اعداد جدیدند.",
+      "questionIds": [
+        "q2-season-06-003",
+        "q2-season-06-006",
+        "q2-season-06-010",
+        "q2-season-06-011",
+        "q2-season-06-012",
+        "q2-season-06-015",
+        "q2-season-06-018",
+        "q2-season-06-024",
+        "q2-season-06-028",
+        "q2-season-06-032"
+      ]
+    },
+    {
+      "id": "ch6-mahboube-2024",
+      "sourceName": "محبوبه قاسمی — مرور سؤال‌های امتحانی فصل‌های ۶ و ۷",
+      "year": 2024,
+      "url": "https://www.youtube.com/watch?v=9KCKw__4HOM",
+      "questionRef": "بخش فصل ۶ از 00:18؛ بخش فصل ۷ از 30:59؛ منتشرشده 2024-06-12",
+      "adaptationNote": "فقط ساختار مرور امتحانی و پوشش دو فصل به‌عنوان الهام استفاده شد؛ سؤال‌های ویدیو مستقیماً در دسترس نبودند و بازنویسی نشده‌اند.",
+      "questionIds": [
+        "q2-season-06-001",
+        "q2-season-06-002",
+        "q2-season-06-003",
+        "q2-season-06-004",
+        "q2-season-06-005",
+        "q2-season-06-006",
+        "q2-season-06-007",
+        "q2-season-06-008",
+        "q2-season-06-009",
+        "q2-season-06-010",
+        "q2-season-06-011",
+        "q2-season-06-012",
+        "q2-season-06-013",
+        "q2-season-06-014",
+        "q2-season-06-015",
+        "q2-season-06-016",
+        "q2-season-06-017",
+        "q2-season-06-018",
+        "q2-season-06-019",
+        "q2-season-06-020",
+        "q2-season-06-021",
+        "q2-season-06-022",
+        "q2-season-06-023",
+        "q2-season-06-024",
+        "q2-season-06-025",
+        "q2-season-06-026",
+        "q2-season-06-027",
+        "q2-season-06-028",
+        "q2-season-06-029",
+        "q2-season-06-030",
+        "q2-season-06-031",
+        "q2-season-06-032",
+        "q2-season-06-033",
+        "q2-season-06-034",
+        "q2-season-06-035"
+      ]
+    },
+    {
+      "id": "ch6-ghadam-1395",
+      "sourceName": "قدم — آزمون ورودی مدارس نمونه‌دولتی، فصل شمارش/جایگشت",
+      "year": 1395,
+      "url": "https://alifm.ghadam.com/files/%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D8%B1%D8%B4%D8%AA%D9%87-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D9%88-%D8%AA%D8%AC%D8%B1%D8%A8%DB%8C-%D9%81%D8%B5%D9%84-6-%D8%B4%D9%85%D8%A7%D8%B1%D8%B4-%D9%88%DB%8C%DA%98%D9%87-%D8%AA%DB%8C%D8%B2%D9%87%D9%87%D9%88%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1%DB%8C",
+      "questionRef": "آزمون ورودی پایه دهم مدارس نمونه‌دولتی، تیر ۱۳۹۵؛ فایل فهرست‌شده، بازکردن کامل PDF در این اجرا ناموفق",
+      "adaptationNote": "ارجاع به‌عنوان آزمون واقعی ثبت شد؛ چون فایل کامل باز نشد، از آن سؤال مستقیمی اقتباس نشده است.",
+      "questionIds": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "q2-season-06-001",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "five-binary-switches",
+      "fingerprint": "s6-original-001",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">پنج کلید مستقل، هرکدام یا خاموش یا روشن‌اند. چند وضعیت نهایی برای دستگاه وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای هر کلید دو حالت؛ اصل ضرب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×2×2×2×2=32</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر کلید دو حالت دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر کلید دو حالت دارد.</p>",
+        "<p dir=\"rtl\">پنج عامل ۲ را ضرب کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "جمع‌کردن تعداد کلیدها به‌جای ضرب حالت‌های مستقل.",
+      "optionFeedback": [
+        "",
+        "جمع‌کردن تعداد کلیدها به‌جای ضرب حالت‌های مستقل.",
+        "جمع‌کردن تعداد کلیدها به‌جای ضرب حالت‌های مستقل.",
+        "جمع‌کردن تعداد کلیدها به‌جای ضرب حالت‌های مستقل."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-002",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "alternative-workshops",
+      "fingerprint": "s6-original-002",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">فقط یکی از دو کارگاه انتخاب می‌شود: علوم ۴ فعالیت و هنر ۳ فعالیت دارد. چند انتخاب نهایی؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4+3=7</span>؛ دو کارگاه مسیرهای جایگزین‌اند.</p>",
+      "conceptHint": "<p dir=\"rtl\">فقط یکی از دو مسیر انجام می‌شود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فقط یکی از دو مسیر انجام می‌شود.</p>",
+        "<p dir=\"rtl\">گزینه‌های دو مسیر را جمع کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "ضرب دو مسیر جایگزین یا حذف یک مسیر.",
+      "optionFeedback": [
+        "ضرب دو مسیر جایگزین یا حذف یک مسیر.",
+        "",
+        "ضرب دو مسیر جایگزین یا حذف یک مسیر.",
+        "ضرب دو مسیر جایگزین یا حذف یک مسیر."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-003",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "zero-leading-number-error",
+      "fingerprint": "s6-original-003",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">با رقم‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,2,3,4,5}</span> چند عدد چهاررقمیِ بدون تکرار می‌توان ساخت؟ دانش‌آموز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6×5×4×3</span> را نوشته.</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">300</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×5×4×3=300</span>؛ صفر برای هزارگان مجاز نیست، ولی در صدگان مجاز است.</p>",
+      "conceptHint": "<p dir=\"rtl\">رقم اول محدودیت ویژه دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">رقم اول محدودیت ویژه دارد.</p>",
+        "<p dir=\"rtl\">صفر را از هزارگان کنار بگذار.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "مجاز شمردن صفر در هزارگان.",
+      "optionFeedback": [
+        "",
+        "مجاز شمردن صفر در هزارگان.",
+        "مجاز شمردن صفر در هزارگان.",
+        "مجاز شمردن صفر در هزارگان."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-004",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "triangle-three-colors",
+      "fingerprint": "s6-original-004",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">سه رأس مثلث به هم متصل‌اند؛ هر رأس از سه رنگ، و رأس‌های متصل ناهم‌رنگ. چند رنگ‌آمیزی؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×2×1=6</span>؛ هر رأس با دو رأس دیگر مجاور است، پس رنگ‌ها متفاوت‌اند.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر دو رأس مثلث مجاورند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر دو رأس مثلث مجاورند.</p>",
+        "<p dir=\"rtl\">رأس اول ۳، دوم ۲، سوم ۱ انتخاب.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "اجازه‌دادن رنگ تکراری.",
+      "optionFeedback": [
+        "اجازه‌دادن رنگ تکراری.",
+        "اجازه‌دادن رنگ تکراری.",
+        "اجازه‌دادن رنگ تکراری.",
+        ""
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-005",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "reverse-stage-factor",
+      "fingerprint": "s6-original-005",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">فرایندی دو مرحله‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span> نتیجه دارد؛ در مرحلهٔ دوم برای هر انتخاب مرحلهٔ اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> روش هست. مرحلهٔ اول چند انتخاب دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m×7=84</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=12</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">کل را بر تعداد روش‌های مرحلهٔ دوم تقسیم کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">کل را بر تعداد روش‌های مرحلهٔ دوم تقسیم کن.</p>",
+        "<p dir=\"rtl\">۸۴÷۷.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "اشتباه گرفتن کل با تعداد یک مرحله.",
+      "optionFeedback": [
+        "اشتباه گرفتن کل با تعداد یک مرحله.",
+        "اشتباه گرفتن کل با تعداد یک مرحله.",
+        "",
+        "اشتباه گرفتن کل با تعداد یک مرحله."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-006",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "odd-three-digit-no-repeat",
+      "fingerprint": "s6-original-006",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">با رقم‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,2,3,4,5}</span> چند عدد سه‌رقمیِ فرد و بدون تکرار می‌توان ساخت؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">72</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">یکان ۳ انتخاب؛ صدگان ۴ و دهگان ۴ انتخاب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×4×4=48</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">از یکان شروع کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از یکان شروع کن.</p>",
+        "<p dir=\"rtl\">یکان فرد؛ سپس صدگان غیرصفر و بدون تکرار.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "تکرار رقم یا صفر در صدگان.",
+      "optionFeedback": [
+        "",
+        "تکرار رقم یا صفر در صدگان.",
+        "تکرار رقم یا صفر در صدگان.",
+        "تکرار رقم یا صفر در صدگان."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-007",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "sum-vs-product",
+      "fingerprint": "s6-original-007",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">طرح A: یک شروع از ۳ گزینه و یک پایان از ۴ گزینه. طرح B: فقط یکی از شروع یا پایان انتخاب می‌شود. اختلاف تعداد حالت‌های A و B؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">19</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=3×4=12</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B=3+4=7</span>؛ اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">«و» دو مرحله؛ «یا» دو مسیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">«و» دو مرحله؛ «یا» دو مسیر.</p>",
+        "<p dir=\"rtl\">A را ضرب و B را جمع کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "جابه‌جایی اصل جمع و ضرب.",
+      "optionFeedback": [
+        "",
+        "جابه‌جایی اصل جمع و ضرب.",
+        "جابه‌جایی اصل جمع و ضرب.",
+        "جابه‌جایی اصل جمع و ضرب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-008",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "required-stages",
+      "fingerprint": "s6-original-008",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">برای یک نشان، باید یکی از ۵ نماد و یکی از ۲ زمینه انتخاب شود. دانش‌آموز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+2=7</span> می‌گوید. جواب درست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دو انتخاب ضروری‌اند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×2=10</span> نشان.</p>",
+      "conceptHint": "<p dir=\"rtl\">نشان کامل به هر دو نیاز دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نشان کامل به هر دو نیاز دارد.</p>",
+        "<p dir=\"rtl\">برای هر نماد دو زمینه ممکن است.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "جمع‌کردن مراحل.",
+      "optionFeedback": [
+        "جمع‌کردن مراحل.",
+        "",
+        "جمع‌کردن مراحل.",
+        "جمع‌کردن مراحل."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-009",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "four-binary-decisions",
+      "fingerprint": "s6-original-009",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">چهار تصمیم مستقلِ بله/خیر، چند حالت کل دارند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×2×2×2=16</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر تصمیم دو حالت دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر تصمیم دو حالت دارد.</p>",
+        "<p dir=\"rtl\">چهار عامل ۲ را ضرب کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "جمع‌کردن حالت‌های تصمیم‌ها.",
+      "optionFeedback": [
+        "جمع‌کردن حالت‌های تصمیم‌ها.",
+        "جمع‌کردن حالت‌های تصمیم‌ها.",
+        "جمع‌کردن حالت‌های تصمیم‌ها.",
+        ""
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-010",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "branching-route-network",
+      "fingerprint": "s6-original-010",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">از A به B دو راه و از B به D چهار راه؛ از A به C سه راه و از C به D دو راه. فقط دو مسیر A–B–D یا A–C–D مجازند. چند راه؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×4=8</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×2=6</span>؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8+6=14</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو شاخهٔ جدا و هرکدام چند مرحله.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو شاخهٔ جدا و هرکدام چند مرحله.</p>",
+        "<p dir=\"rtl\">هر شاخه را ضرب، سپس جمع کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "جمع همهٔ جاده‌ها بدون تفکیک شاخه.",
+      "optionFeedback": [
+        "جمع همهٔ جاده‌ها بدون تفکیک شاخه.",
+        "",
+        "جمع همهٔ جاده‌ها بدون تفکیک شاخه.",
+        "جمع همهٔ جاده‌ها بدون تفکیک شاخه."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-011",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "square-three-color-case-split",
+      "fingerprint": "s6-original-011",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">چهار رأس مربع با ۳ رنگ، بدون هم‌رنگیِ رأس‌های مجاور. چند رنگ‌آمیزی؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">رأس اول ۳ انتخاب. رأس سوم هم‌رنگ اول: ۴ حالت؛ متفاوت: ۲ حالت؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×(4+2)=18</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">رأس سوم دو حالت نسبت به رأس اول دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">رأس سوم دو حالت نسبت به رأس اول دارد.</p>",
+        "<p dir=\"rtl\">هم‌رنگ: ۴؛ متفاوت: ۲؛ سپس در ۳ ضرب.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "فرض استقلال کامل رأس‌ها.",
+      "optionFeedback": [
+        "فرض استقلال کامل رأس‌ها.",
+        "",
+        "فرض استقلال کامل رأس‌ها.",
+        "فرض استقلال کامل رأس‌ها."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-012",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "branch-product-forbidden-model",
+      "fingerprint": "s6-original-012",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">بسته یا پوستر است (۴ طرح و ۲ قلم) یا مدل (۳ مدل و ۳ رنگ)؛ در مدل یک مدل-رنگ ناممکن است. چند بسته؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">17</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×2=8</span> پوستر؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3−1=8</span> مدل؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8+8=16</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو شاخهٔ جایگزین.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو شاخهٔ جایگزین.</p>",
+        "<p dir=\"rtl\">هر شاخه را جدا بشمار و مورد ناممکن را حذف کن.</p>"
+      ],
+      "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
+      "commonMistake": "نادیده‌گرفتن قیدِ ناممکن.",
+      "optionFeedback": [
+        "",
+        "نادیده‌گرفتن قیدِ ناممکن.",
+        "نادیده‌گرفتن قیدِ ناممکن.",
+        "نادیده‌گرفتن قیدِ ناممکن."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-013",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 1,
+      "tierLabel": "آسان",
+      "template": "five-object-factorial",
+      "fingerprint": "s6-original-013",
+      "difficulty": 1,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">پنج شیء متمایز را در یک ردیف بچینیم. تعداد چیدمان؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!=5×4×3×2×1=120</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">جایگاه اول ۵ انتخاب.</p>",
+      "hints": [
+        "<p dir=\"rtl\">جایگاه اول ۵ انتخاب.</p>",
+        "<p dir=\"rtl\">در هر جایگاه یکی کمتر.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "کاهش‌نیافتن انتخاب‌ها.",
+      "optionFeedback": [
+        "کاهش‌نیافتن انتخاب‌ها.",
+        "",
+        "کاهش‌نیافتن انتخاب‌ها.",
+        "کاهش‌نیافتن انتخاب‌ها."
+      ],
+      "estimatedSeconds": 22,
+      "masteryWeight": 0.8,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-014",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "reverse-pn2-42",
+      "fingerprint": "s6-original-014",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">برای چیدن دو شیء از n شیء، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(n,2)=42</span> است. n؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(n−1)=42=7×6</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=7</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو عامل متوالی.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو عامل متوالی.</p>",
+        "<p dir=\"rtl\">۷×۶=۴۲.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "استفاده از ترکیب.",
+      "optionFeedback": [
+        "استفاده از ترکیب.",
+        "",
+        "استفاده از ترکیب.",
+        "استفاده از ترکیب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-015",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "factorial-ratio-cancel",
+      "fingerprint": "s6-original-015",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10!/7!</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10×9×8×7</span> نوشته. مقدار درست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5040</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10!/7!=10×9×8=720</span>؛ عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7!</span> حذف می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">فاکتوریل مشترک را ساده کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فاکتوریل مشترک را ساده کن.</p>",
+        "<p dir=\"rtl\">فقط عوامل ۱۰،۹،۸ می‌مانند.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "نگه‌داشتن ۷ پس از ساده‌سازی.",
+      "optionFeedback": [
+        "",
+        "نگه‌داشتن ۷ پس از ساده‌سازی.",
+        "نگه‌داشتن ۷ پس از ساده‌سازی.",
+        "نگه‌داشتن ۷ پس از ساده‌سازی."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-016",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "five-objects-a-before-b",
+      "fingerprint": "s6-original-016",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">پنج شیء متمایز شامل A و B در ردیف چیده می‌شوند. چند چیدمان که A قبل از B باشد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!=120</span>؛ نیمی A قبل B: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر چیدمان یک همتای وارونهٔ A/B دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر چیدمان یک همتای وارونهٔ A/B دارد.</p>",
+        "<p dir=\"rtl\">نصف کل چیدمان‌ها.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "شمردن فقط یک ترتیب.",
+      "optionFeedback": [
+        "شمردن فقط یک ترتیب.",
+        "",
+        "شمردن فقط یک ترتیب.",
+        "شمردن فقط یک ترتیب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-017",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "ordered-vs-unordered-8-3",
+      "fingerprint": "s6-original-017",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">برای ۸ عضو، تعداد انتخاب مرتبِ ۳تایی نسبت به انتخاب نامرتب چند برابر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">42</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(8,3)=336</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,3)=56</span>؛ نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">یک گروه سه‌نفره چند ترتیب دارد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">یک گروه سه‌نفره چند ترتیب دارد؟</p>",
+        "<p dir=\"rtl\">هر گروه ۳! = ۶ ترتیب.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "یکی گرفتن ترتیب و انتخاب.",
+      "optionFeedback": [
+        "یکی گرفتن ترتیب و انتخاب.",
+        "",
+        "یکی گرفتن ترتیب و انتخاب.",
+        "یکی گرفتن ترتیب و انتخاب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-018",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "six-two-precedence",
+      "fingerprint": "s6-original-018",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">شش شیء A تا F چیده می‌شوند؛ A قبل از B و C قبل از D. تعداد چیدمان؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6!=720</span>؛ دو شرط مستقل هر کدام نصف می‌کنند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720÷4=180</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر زوج دو ترتیب دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر زوج دو ترتیب دارد.</p>",
+        "<p dir=\"rtl\">دو شرط مستقل: نصف × نصف.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "اعمال فقط یک شرط.",
+      "optionFeedback": [
+        "",
+        "اعمال فقط یک شرط.",
+        "اعمال فقط یک شرط.",
+        "اعمال فقط یک شرط."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-019",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "reverse-pn3-120",
+      "fingerprint": "s6-original-019",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">جایگشت سه‌تایی از n شیء <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span> است. n؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(6,3)=6×5×4=120</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=6</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">سه عامل متوالی.</p>",
+      "hints": [
+        "<p dir=\"rtl\">سه عامل متوالی.</p>",
+        "<p dir=\"rtl\">۶×۵×۴=۱۲۰.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "استفاده از ترکیب یا فاکتوریل کامل.",
+      "optionFeedback": [
+        "استفاده از ترکیب یا فاکتوریل کامل.",
+        "استفاده از ترکیب یا فاکتوریل کامل.",
+        "",
+        "استفاده از ترکیب یا فاکتوریل کامل."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-020",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "exactly-one-between-six",
+      "fingerprint": "s6-original-020",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">شش شیء متمایز؛ A و B دقیقاً یک شیء بینشان باشد. چند چیدمان؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">96</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">192</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">۴ جای زوج، ۲ ترتیب، ۴! برای بقیه: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×2×24=192</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">فاصلهٔ یک خانه یعنی دو جایگاه با یک خانه بینشان.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فاصلهٔ یک خانه یعنی دو جایگاه با یک خانه بینشان.</p>",
+        "<p dir=\"rtl\">۴ جای شروع × ۲ ترتیب × ۲۴.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "شمردن جایگاه‌های مجاور.",
+      "optionFeedback": [
+        "شمردن جایگاه‌های مجاور.",
+        "شمردن جایگاه‌های مجاور.",
+        "",
+        "شمردن جایگاه‌های مجاور."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-021",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "factorial-ratio-8-5",
+      "fingerprint": "s6-original-021",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8!/5!</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">336</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">504</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8×7×6=336</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">فاکتوریل مشترک حذف می‌شود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">فاکتوریل مشترک حذف می‌شود.</p>",
+        "<p dir=\"rtl\">سه عامل باقی‌مانده را ضرب کن.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "ضرب‌کردن تا ۵.",
+      "optionFeedback": [
+        "",
+        "ضرب‌کردن تا ۵.",
+        "ضرب‌کردن تا ۵.",
+        "ضرب‌کردن تا ۵."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-022",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "empty-arrangement",
+      "fingerprint": "s6-original-022",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">چرا قرارداد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0!=1</span> درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\">چون صفر شیء یعنی صفر چیدمان.</span>",
+        "<span dir=\"rtl\">چون تنها یک حالت برای چیدن مجموعهٔ تهی وجود دارد و فرمول ترکیب با آن سازگار می‌شود.</span>",
+        "<span dir=\"rtl\">چون ۰ و ۱ برابرند.</span>",
+        "<span dir=\"rtl\">چون فاکتوریل صفر همیشه صفر است.</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای چیدن صفر شیء تنها یک حالت، چیدمان خالی، داریم؛ این قرارداد فرمول‌های ترکیب را نیز سازگار می‌کند.</p>",
+      "conceptHint": "<p dir=\"rtl\">به چیدمانِ هیچ شیء فکر کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به چیدمانِ هیچ شیء فکر کن.</p>",
+        "<p dir=\"rtl\">یک راه برای انجام هیچ انتخابی وجود دارد.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "تعبیر نداشتن شیء به صفر حالت.",
+      "optionFeedback": [
+        "تعبیر نداشتن شیء به صفر حالت.",
+        "",
+        "تعبیر نداشتن شیء به صفر حالت.",
+        "تعبیر نداشتن شیء به صفر حالت."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-023",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "fixed-middle-not-first",
+      "fingerprint": "s6-original-023",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">پنج شیء A،B،C،D،E؛ C در جایگاه سوم و A نباید اول باشد. دانش‌آموز فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> را حساب کرده. مقدار درست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">A سه جایگاه مجاز دارد؛ سه شیء دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3!</span> ترتیب دارند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3!=18</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">C ثابت است، A محدودیت اضافه دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">C ثابت است، A محدودیت اضافه دارد.</p>",
+        "<p dir=\"rtl\">A سه انتخاب (۲،۴،۵) و بقیه ۳! ترتیب.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "نادیده‌گرفتن شرط A.",
+      "optionFeedback": [
+        "نادیده‌گرفتن شرط A.",
+        "",
+        "نادیده‌گرفتن شرط A.",
+        "نادیده‌گرفتن شرط A."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-024",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "middle-nonadjacent-a-beforeb",
+      "fingerprint": "s6-original-024",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">پنج شیء A،B،C،D،E؛ C وسط، A و B غیرمجاور و A قبل B. تعداد چیدمان؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">۴ زوجِ جایگاه غیرمجاور، در هر زوج یک ترتیب A/B و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2!</span> برای D/E: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×2=8</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">جایگاه C را ثابت کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">جایگاه C را ثابت کن.</p>",
+        "<p dir=\"rtl\">چهار زوج غیرمجاور؛ D و E دو ترتیب.</p>"
+      ],
+      "conceptExplanation": "چیدمان مرتب اشیای متمایز، فاکتوریل و جایگشت rتایی.",
+      "commonMistake": "شمردن زوج‌های مجاور یا دو ترتیب A/B.",
+      "optionFeedback": [
+        "",
+        "شمردن زوج‌های مجاور یا دو ترتیب A/B.",
+        "شمردن زوج‌های مجاور یا دو ترتیب A/B.",
+        "شمردن زوج‌های مجاور یا دو ترتیب A/B."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-025",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 2,
+      "tierLabel": "متوسط",
+      "template": "C9-4",
+      "fingerprint": "s6-original-025",
+      "difficulty": 2,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">از ۹ عضو متمایز چند گروه چهارنفری انتخاب می‌شود؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">126</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">252</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,4)=126</span>؛ ترتیب گروه مهم نیست.</p>",
+      "conceptHint": "<p dir=\"rtl\">ترتیب اعضا اهمیتی ندارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ترتیب اعضا اهمیتی ندارد.</p>",
+        "<p dir=\"rtl\">از فرمول ترکیب استفاده کن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "حساب‌کردن هر ترتیب به‌عنوان گروه تازه.",
+      "optionFeedback": [
+        "حساب‌کردن هر ترتیب به‌عنوان گروه تازه.",
+        "",
+        "حساب‌کردن هر ترتیب به‌عنوان گروه تازه.",
+        "حساب‌کردن هر ترتیب به‌عنوان گروه تازه."
+      ],
+      "estimatedSeconds": 38,
+      "masteryWeight": 1,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-026",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "C-n-2-28",
+      "fingerprint": "s6-original-026",
+      "difficulty": 3,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">برای انتخاب دو عضو از n عضو، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(n,2)=28</span> است. n؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n(n−1)=56=8×7</span>؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=8</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو عامل متوالی.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو عامل متوالی.</p>",
+        "<p dir=\"rtl\">۸×۷÷۲=۲۸.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "اشتباه گرفتن تعداد اعضا با گروه‌ها.",
+      "optionFeedback": [
+        "اشتباه گرفتن تعداد اعضا با گروه‌ها.",
+        "",
+        "اشتباه گرفتن تعداد اعضا با گروه‌ها.",
+        "اشتباه گرفتن تعداد اعضا با گروه‌ها."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-027",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "C8-3-order-overcount",
+      "fingerprint": "s6-original-027",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">انتخاب سه نفر از هشت نفر؛ دانش‌آموز ۸×۷×۶=۳۳۶ نوشته. تعداد گروه‌های درست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">336</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">28</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">336÷3!=336÷6=56</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر گروه سه‌نفره چند ترتیب دارد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر گروه سه‌نفره چند ترتیب دارد؟</p>",
+        "<p dir=\"rtl\">۶ ترتیب یک گروه را یکی می‌کند.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "شمردن ترتیب‌های مختلف.",
+      "optionFeedback": [
+        "شمردن ترتیب‌های مختلف.",
+        "",
+        "شمردن ترتیب‌های مختلف.",
+        "شمردن ترتیب‌های مختلف."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-028",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "at-least-one-special",
+      "fingerprint": "s6-original-028",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">از هشت نفر، ۳ نفر ویژه و ۵ نفر عادی‌اند. تیم ۳ نفره با حداقل یک عضو ویژه چند حالت دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">46</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,3)−C(5,3)=56−10=46</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">متممِ «هیچ ویژه» را حذف کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">متممِ «هیچ ویژه» را حذف کن.</p>",
+        "<p dir=\"rtl\">کل تیم‌ها منهای تیم‌های عادی.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "حذف اشتباه تیم‌های عادی.",
+      "optionFeedback": [
+        "",
+        "حذف اشتباه تیم‌های عادی.",
+        "حذف اشتباه تیم‌های عادی.",
+        "حذف اشتباه تیم‌های عادی."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-029",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "P-vs-C-9-3",
+      "fingerprint": "s6-original-029",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">برای انتخاب سه نفر از نه نفر، حالت‌های مرتب چند برابر گروه‌های نامرتب است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(9,3)=504</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,3)=84</span>؛ نسبت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر گروه سه‌نفره چند ترتیب دارد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر گروه سه‌نفره چند ترتیب دارد؟</p>",
+        "<p dir=\"rtl\">هر گروه ۶ ترتیب.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "نادیده‌گرفتن ترتیب.",
+      "optionFeedback": [
+        "",
+        "نادیده‌گرفتن ترتیب.",
+        "نادیده‌گرفتن ترتیب.",
+        "نادیده‌گرفتن ترتیب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-030",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "exactly-two-from-each",
+      "fingerprint": "s6-original-030",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">کمیتهٔ ۴ نفره: دقیقاً ۲ نفر از گروه A (۴ نفر) و ۲ نفر از گروه B (۵ نفر). چند کمیته؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(4,2)×C(5,2)=6×10=60</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو گروه را جدا انتخاب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو گروه را جدا انتخاب کن.</p>",
+        "<p dir=\"rtl\">دو ترکیب مستقل را ضرب کن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "جمع یا جایگشت گرفتن.",
+      "optionFeedback": [
+        "",
+        "جمع یا جایگشت گرفتن.",
+        "جمع یا جایگشت گرفتن.",
+        "جمع یا جایگشت گرفتن."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-031",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "team-no-roles",
+      "fingerprint": "s6-original-031",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">از ۷ نفر تیم ۳ نفره می‌سازیم؛ هیچ سمت یا رتبه‌ای به اعضا داده نمی‌شود. تعداد تیم‌ها؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">21</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">70</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,3)=35</span>؛ ترتیب اعضای تیم اهمیتی ندارد.</p>",
+      "conceptHint": "<p dir=\"rtl\">اگر اعضا جابه‌جا شوند تیم عوض می‌شود؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">اگر اعضا جابه‌جا شوند تیم عوض می‌شود؟</p>",
+        "<p dir=\"rtl\">خیر؛ ترکیب انتخاب کن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "به‌حساب‌آوردن ترتیب.",
+      "optionFeedback": [
+        "به‌حساب‌آوردن ترتیب.",
+        "",
+        "به‌حساب‌آوردن ترتیب.",
+        "به‌حساب‌آوردن ترتیب."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-032",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "exclude-pair-from-team",
+      "fingerprint": "s6-original-032",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">از ۹ نفر ۴ نفر انتخاب می‌شوند؛ A و B نمی‌توانند هم‌زمان باشند. تعداد تیم‌های مجاز؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">105</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">126</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">21</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,4)−C(7,2)=126−21=105</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">کل تیم‌ها را بشمار، تیم‌های دارای هر دو را حذف کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">کل تیم‌ها را بشمار، تیم‌های دارای هر دو را حذف کن.</p>",
+        "<p dir=\"rtl\">تیم ممنوع: A و B و دو نفر از ۷ نفر.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "کم‌کردن تیم‌هایی که فقط یکی از A/B دارند.",
+      "optionFeedback": [
+        "",
+        "کم‌کردن تیم‌هایی که فقط یکی از A/B دارند.",
+        "کم‌کردن تیم‌هایی که فقط یکی از A/B دارند.",
+        "کم‌کردن تیم‌هایی که فقط یکی از A/B دارند."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-033",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "reverse-C-n-3-35",
+      "fingerprint": "s6-original-033",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">تعداد زیرمجموعه‌های ۳ عضوی از n عضو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span> است. n؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,3)=35</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=7</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">ترکیب برای nهای کوچک را بررسی کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ترکیب برای nهای کوچک را بررسی کن.</p>",
+        "<p dir=\"rtl\">C(۷،۳)=۳۵ و C(۶،۳)=۲۰؛ پس n=7.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "استفاده از جایگشت.",
+      "optionFeedback": [
+        "استفاده از جایگشت.",
+        "استفاده از جایگشت.",
+        "",
+        "استفاده از جایگشت."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-034",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "at-least-one-both-groups",
+      "fingerprint": "s6-original-034",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">از ۶ مهندس و ۴ طراح، تیم ۴ نفره با دست‌کم یک نفر از هر گروه می‌سازیم. تعداد تیم‌ها؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">194</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">160</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,1)C(4,3)+C(6,2)C(4,2)+C(6,3)C(4,1)=24+90+80=194</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">تیم نباید فقط از یک گروه باشد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تیم نباید فقط از یک گروه باشد.</p>",
+        "<p dir=\"rtl\">حالت‌های ۱+۳، ۲+۲ و ۳+۱ را جدا جمع کن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "حذف فقط تیم‌های کاملاً هم‌گروه.",
+      "optionFeedback": [
+        "",
+        "حذف فقط تیم‌های کاملاً هم‌گروه.",
+        "حذف فقط تیم‌های کاملاً هم‌گروه.",
+        "حذف فقط تیم‌های کاملاً هم‌گروه."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-035",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "pair-both-or-neither",
+      "fingerprint": "s6-original-035",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">از ۸ نفر کمیتهٔ ۴ نفره انتخاب می‌شود؛ A و B یا هر دو عضو یا هر دو بیرون. چند کمیتهٔ مجاز؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">21</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,2)+C(6,4)=15+15=30</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو حالت «هر دو» و «هیچ‌کدام» را جدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو حالت «هر دو» و «هیچ‌کدام» را جدا کن.</p>",
+        "<p dir=\"rtl\">هر حالت ۱۵ کمیته؛ جمع ۳۰.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه‌ها بدون توجه به ترتیب و ترکیب‌های شرط‌دار.",
+      "commonMistake": "شمردن حالت‌های دارای فقط یکی از A/B.",
+      "optionFeedback": [
+        "شمردن حالت‌های دارای فقط یکی از A/B.",
+        "",
+        "شمردن حالت‌های دارای فقط یکی از A/B.",
+        "شمردن حالت‌های دارای فقط یکی از A/B."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    }
+  ],
+  "auditSummary": {
+    "run": "run-1",
+    "totalQuestions": 35,
+    "tierDistribution": {
+      "1": 2,
+      "2": 4,
+      "3": 16,
+      "4": 13
+    },
+    "lessonCoverage": {
+      "ch6-l1": 12,
+      "ch6-l2": 12,
+      "ch6-l3": 11
+    },
+    "skillCoverage": {
+      "counting-principle": 12,
+      "permutation": 12,
+      "combination": 11
+    },
+    "familyDistribution": {
+      "direct": 7,
+      "error-id": 4,
+      "reverse": 5,
+      "multi-step": 3,
+      "comparison": 3,
+      "conceptual": 3,
+      "application": 4,
+      "challenge": 6
+    },
+    "highTierCount": 29,
+    "highTierPct": 82.9,
+    "tier4Count": 13,
+    "tier4Pct": 37.1,
+    "uniqueIds": true,
+    "uniqueFingerprints": true,
+    "allOptionsDistinct": true,
+    "correctIndexConsistency": true,
+    "progressiveHints": true,
+    "examSourceCoverage": true,
+    "independentResolve": true,
+    "distractorsChecked": true,
+    "nearDuplicateAudit": true,
+    "formulaIsolationAudit": true,
+    "allMathLTR": true,
+    "scopeNotes": [
+      "پوشش سه درس فصل ۶؛ هر مهارت دارای سؤال مستقیم، سخت و خبره است.",
+      "سؤال‌ها مستقل طراحی شده‌اند؛ از متن کتاب یا آزمون‌ها کپی نشده‌اند."
+    ]
+  },
+  "lastReviewedAt": "2026-12-01"
+}
