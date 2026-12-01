@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "totalQuestions": 43,
+  "totalQuestions": 51,
   "questions": [
     {
       "id": "q2-season-02-001",
@@ -1936,9 +1936,369 @@
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-044",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 34,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "acute-tangent-sine-order-proof",
+      "fingerprint": "s2-r-acute-tangent-sine-order-proof",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">برای هر زاویهٔ حادهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> کدام مقایسه همواره درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ < sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ = sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ > sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ > cosθ</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">چون زاویه حاده است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<sinθ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<cosθ<1</span>. از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=sinθ/cosθ</span> و تقسیم عدد مثبت بر عددی کوچک‌تر از ۱ نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ>sinθ</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">تعریف تانژانت را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ</span> بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تعریف تانژانت را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ</span> بنویس.</p>",
+        "<p dir=\"rtl\">برای زاویهٔ حاده، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<cosθ<1</span> است؛ تقسیم سینوس بر آن چه تغییری می‌دهد؟</p>"
+      ],
+      "conceptExplanation": "مقایسهٔ نسبت‌های مثلثاتی با استفاده از تعریف و محدودیت‌های زاویهٔ حاده",
+      "commonMistake": "توجه نکردن به اینکه کسینوس زاویهٔ حاده کمتر از ۱ است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این مقایسه برعکس است؛ تقسیم بر کسینوس کمتر از ۱ مقدار سینوس را افزایش می‌دهد.</p>",
+        "<p dir=\"rtl\">سینوس و تانژانت فقط در زاویهٔ صفر برابرند؛ برای زاویهٔ حادهٔ مثبت، تانژانت بزرگ‌تر است.</p>",
+        "<p dir=\"rtl\">درست؛ چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<cosθ<1</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ>sinθ</span>.</p>",
+        "<p dir=\"rtl\">این مقایسه در همهٔ زاویه‌های حاده برقرار نیست؛ مثلاً نزدیک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30°</span> سینوس از کسینوس کوچک‌تر است.</p>"
+      ],
+      "estimatedSeconds": 50,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-045",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l1",
+      "skill": "trig-ratios",
+      "skillName": "نسبت‌های مثلثاتی",
+      "sourcePages": [
+        29,
+        35
+      ],
+      "bookPage": 35,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "right-triangle-perimeter-area-reconstruction",
+      "fingerprint": "s2-r-right-triangle-perimeter-area-reconstruction",
+      "difficulty": 4,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">در یک مثلث قائم‌الزاویه، وتر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13</span> و مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span> است. زاویهٔ حادهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> روبه‌روی ضلع کوتاه‌تر قرار دارد. زوج نسبت‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/13 , tanA=5/12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=12/13 , tanA=12/5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/12 , tanA=5/13</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=12/13 , tanA=5/12</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر دو ضلع قائمه را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b</span> بگیریم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ab/2=30</span> پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ab=60</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a²+b²=169</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a+b)²=169+120=289</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b=17</span>. پس دو ضلع قائمه ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²−17t+60=0</span> یعنی ۵ و ۱۲ هستند. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> مقابل ضلع کوتاه‌تر است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinA=5/13</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanA=5/12</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">از مساحت، حاصل‌ضرب دو ضلع قائمه را پیدا کن؛ فیثاغورس مجموع مربع‌ها را می‌دهد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از مساحت، حاصل‌ضرب دو ضلع قائمه را پیدا کن؛ فیثاغورس مجموع مربع‌ها را می‌دهد.</p>",
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a+b)²=a²+b²+2ab</span>، مجموع ضلع‌ها را به دست آور و دو عدد را با مجموع و حاصل‌ضرب بازسازی کن.</p>"
+      ],
+      "conceptExplanation": "بازسازی اضلاع مثلث از مساحت و وتر، سپس تعیین نسبت‌های زاویهٔ مقابل ضلع کوچک‌تر",
+      "commonMistake": "مساحت را با نصف حاصل‌ضرب اشتباه گرفته یا زاویهٔ A را مقابل ضلع بلندتر فرض کرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ دو ضلع قائمه ۵ و ۱۲، و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> مقابل ضلع ۵ است.</p>",
+        "<p dir=\"rtl\">ضلع ۱۲ را مقابل فرض کرده‌ای و نسبت تانژانت را هم از ضلع‌های جابه‌جا گرفته‌ای.</p>",
+        "<p dir=\"rtl\">صورت و مخرج نسبت‌های سینوس و تانژانت جابه‌جا شده‌اند.</p>",
+        "<p dir=\"rtl\">سینوس زاویهٔ A باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/13</span> باشد؛ گزینهٔ آخر فقط تانژانت درست را دارد.</p>"
+      ],
+      "estimatedSeconds": 75,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-046",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 39,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "unit-circle-chord-distance-cos-inference",
+      "fingerprint": "s2-unit-chord-distance-cos-inference",
+      "difficulty": 3,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> روی دایرهٔ واحد در نیم‌صفحهٔ بالایی است. فاصلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=(1,0)</span> برابر ۱ است. زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60° , sinθ=√3/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=30° , sinθ=1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=120° , sinθ=√3/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=300° , sinθ=−√3/2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(cosθ,sinθ</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP²=(cosθ−1)²+sin²θ=2−2cosθ</span>. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP=1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=1/2</span>. نیم‌صفحهٔ بالایی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ>0</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=√3/2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را روی دایرهٔ واحد بنویس و فرمول فاصله تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,0)</span> را به کار ببر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را روی دایرهٔ واحد بنویس و فرمول فاصله تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,0)</span> را به کار ببر.</p>",
+        "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span>، عبارت فاصله را به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2−2cosθ</span> ساده کن؛ سپس علامت سینوس ربع را تعیین کن.</p>"
+      ],
+      "conceptExplanation": "رابطهٔ فاصلهٔ دو نقطه روی دایرهٔ واحد با کسینوس زاویه و تعیین زاویه از علامت سینوس",
+      "commonMistake": "فاصله را با مختصات y اشتباه گرفته یا شرط نیم‌صفحهٔ بالا را نادیده گرفته است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=1/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ</span> مثبت، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span>.</p>",
+        "<p dir=\"rtl\">زاویهٔ ۳۰ درجه فاصلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(2−√3)</span> از نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,0)</span> دارد، نه ۱.</p>",
+        "<p dir=\"rtl\">در ۱۲۰ درجه کسینوس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1/2</span> است؛ فاصله تا A برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3</span> می‌شود.</p>",
+        "<p dir=\"rtl\">زاویهٔ ۳۰۰ درجه در نیم‌صفحهٔ پایین قرار دارد و سینوس منفی است.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-047",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 40,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unit-circle-coordinate-difference-reconstruction",
+      "fingerprint": "s2-unit-coordinate-difference-reconstruction",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(x,y)</span> روی دایرهٔ واحد است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y=√2</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y<0</span>. زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=315° , tanθ=−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=45° , tanθ=1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=135° , tanθ=−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=225° , tanθ=1</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−y)²=2</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−2xy=2</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">xy=−1/2</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+y)²=1+2xy=0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+y=0</span>. با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y<0</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=√2/2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=−√2/2</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=315°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=−1</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">از مربع اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y</span> استفاده کن و با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span> حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">xy</span> را پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از مربع اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y</span> استفاده کن و با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+y²=1</span> حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">xy</span> را پیدا کن.</p>",
+        "<p dir=\"rtl\">حاصل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x+y)²</span> را به دست آور؛ شرط علامت‌ها مختصات را یکتا می‌کند.</p>"
+      ],
+      "conceptExplanation": "بازسازی مختصات دایرهٔ واحد از ترکیب اختلاف مؤلفه‌ها و شرط ربع",
+      "commonMistake": "علامت‌های x و y را بدون توجه به شرط ربع انتخاب کرده یا x−y را با x+y اشتباه گرفته است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(√2/2,−√2/2</span> و زاویهٔ ۳۱۵° است.</p>",
+        "<p dir=\"rtl\">این زاویه در ربع اول است؛ y مثبت می‌شود.</p>",
+        "<p dir=\"rtl\">زاویهٔ ۱۳۵° شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−y=√2</span> را برآورده نمی‌کند.</p>",
+        "<p dir=\"rtl\">در ۲۲۵° هر دو مؤلفه منفی‌اند و شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>0</span> نقض می‌شود.</p>"
+      ],
+      "estimatedSeconds": 75,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-048",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l2",
+      "skill": "trig-unit-circle",
+      "skillName": "دایرهٔ مثلثاتی",
+      "sourcePages": [
+        36,
+        41
+      ],
+      "bookPage": 41,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "unit-circle-reflection-across-diagonal",
+      "fingerprint": "s2-unit-reflection-diagonal",
+      "difficulty": 3,
+      "questionType": "geometry",
+      "question": "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> انتهای زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span> روی دایرهٔ واحد است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را نسبت به خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> قرینه کنیم، زاویهٔ نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q</span> و مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θQ=300° , Q=(1/2,−√3/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θQ=240° , Q=(−1/2,−√3/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θQ=330° , Q=(√3/2,−1/2)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θQ=210° , Q=(−√3/2,−1/2)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> در ۱۵۰° مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-√3/2,1/2</span> دارد. قرینه نسبت به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> مؤلفه‌ها را جابه‌جا می‌کند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q=(1/2,−√3/2</span>، که روی دایرهٔ واحد در ۳۰۰° قرار دارد.</p>",
+      "conceptHint": "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را از زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span> بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را از زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span> بنویس.</p>",
+        "<p dir=\"rtl\">قرینه نسبت به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> مختصات را جابه‌جا می‌کند؛ بعد ربع و زاویهٔ Q را تعیین کن.</p>"
+      ],
+      "conceptExplanation": "قرینه‌سازی مختصات روی دایرهٔ واحد و تبدیل زاویه با جابه‌جایی مؤلفه‌ها",
+      "commonMistake": "قرینه را به جای خط y=x نسبت به محور x یا محور y انجام داده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q=(1/2,−√3/2</span> و زاویهٔ ۳۰۰° است.</p>",
+        "<p dir=\"rtl\">قرینهٔ P نسبت به y=x مؤلفهٔ x مثبت و y منفی می‌دهد؛ گزینهٔ دوم x منفی دارد.</p>",
+        "<p dir=\"rtl\">در گزینهٔ سوم مختصات جابه‌جاییِ زاویهٔ مرجع اشتباه شده است.</p>",
+        "<p dir=\"rtl\">گزینهٔ چهارم در ربع سوم قرار دارد؛ قرینهٔ P باید ربع چهارم باشد.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-049",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 43,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "fourth-power-trig-from-product",
+      "fingerprint": "s2-identities-fourth-power-from-product",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ·cosθ=1/3</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin⁴θ+cos⁴θ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8/9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sin²θ+cos²θ)²=1</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin⁴θ+cos⁴θ=1−2sin²θcos²θ=1−2/9=7/9</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">مربع رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> را باز کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مربع رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ+cos²θ=1</span> را باز کن.</p>",
+        "<p dir=\"rtl\">عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin⁴+cos⁴</span> را از مربع مجموع با حذف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2sin²cos²</span> به دست بیاور.</p>"
+      ],
+      "conceptExplanation": "استفاده از رابطهٔ بنیادی برای بازنویسی توان‌های چهارم در قالب حاصل‌ضرب سینوس و کسینوس",
+      "commonMistake": "جملهٔ ضربی را حذف کرده یا sin²cos² را با sincos اشتباه گرفته است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1−2(1/3)²=7/9</span>.</p>",
+        "<p dir=\"rtl\">۵/۹ از کم‌کردن ۲/۹ به‌جای ۱/۹ یا ساده‌سازی ناقص می‌آید.</p>",
+        "<p dir=\"rtl\">۱/۹ فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θcos²θ</span> است و جمله‌های دیگر را نادیده می‌گیرد.</p>",
+        "<p dir=\"rtl\">۸/۹ به‌جای کم‌کردن ۲/۹، ۱/۹ کم کرده‌ای.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
+    },
+    {
+      "id": "q2-season-02-050",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 45,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "tan-from-square-difference-and-sign",
+      "fingerprint": "s2-identities-tan-from-square-difference",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²θ−cos²θ=1/3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ·cosθ>0</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²−cos²=1/3</span>، با جمع و تفریق داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²=2/3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²=1/3</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²=2</span>. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ</span> مثبت است، tan مثبت و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=√2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²−cos²=1/3</span> را با هم جمع و تفریق کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²−cos²=1/3</span> را با هم جمع و تفریق کن.</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²=sin²/cos²</span> را حساب کن؛ علامت tan از حاصل‌ضرب sin و cos تعیین می‌شود.</p>"
+      ],
+      "conceptExplanation": "استنتاج نسبت مثلثاتی از تفاضل مربع‌ها و شرط علامت حاصل‌ضرب",
+      "commonMistake": "از تفاضل مربع‌ها تنها یکی از مربع‌ها را پیدا کرده یا علامت تانژانت را نادیده گرفته است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²=2</span> و tan مثبت است.</p>",
+        "<p dir=\"rtl\">حاصل‌ضرب sin و cos مثبت است، پس تانژانت نمی‌تواند منفی باشد.</p>",
+        "<p dir=\"rtl\">عدد ۲ خود tan نیست؛ از نسبت مربع‌ها باید ریشهٔ مثبت بگیری.</p>",
+        "<p dir=\"rtl\">−2 هم مقدار مربع را اشتباه گرفته و علامت را نادیده گرفته است.</p>"
+      ],
+      "estimatedSeconds": 75,
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-02-051",
+      "chapterId": "ch2",
+      "sectionId": "ch2-l3",
+      "skill": "trig-identities",
+      "skillName": "روابط بین نسبت‌ها",
+      "sourcePages": [
+        42,
+        46
+      ],
+      "bookPage": 46,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "sin-cos-over-tan-simplification",
+      "fingerprint": "s2-identities-sin-cos-over-tan-simplify",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">با فرض <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ·cosθ≠0</span>، عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ/tanθ</span> با کدام برابر است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cosθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ=sinθ/cosθ</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ/tanθ=cos²θ/sinθ</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cos²θ/sinθ=(sin²θ+cos²θ)/sinθ=1/sinθ</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">tanθ را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ</span> بنویس و کسر دوم را ساده کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">tanθ را به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ/cosθ</span> بنویس و کسر دوم را ساده کن.</p>",
+        "<p dir=\"rtl\">دو جمله را مخرج مشترک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ</span> بده؛ صورت به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²</span> تبدیل می‌شود.</p>"
+      ],
+      "conceptExplanation": "ساده‌سازی یک عبارت گویا از نسبت‌های مثلثاتی با اتحاد بنیادی",
+      "commonMistake": "تانژانت را به صورت cos/sin نوشته یا اتحاد sin²+cos²=1 را به کار نبرده است.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">درست؛ صورت مشترک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin²+cos²=1</span> می‌شود.</p>",
+        "<p dir=\"rtl\">این برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/cos</span> نیست؛ کسر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos/tan</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cos²/sin</span> است.</p>",
+        "<p dir=\"rtl\">sinθ به تنهایی برابر کل عبارت نیست، چون جملهٔ دوم هم باید اضافه شود.</p>",
+        "<p dir=\"rtl\">tanθ با ساده‌سازی کسر دوم به دست نمی‌آید.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3
     }
   ],
-  "examInspiredQuestions": 10,
+  "examInspiredQuestions": 18,
   "examSources": [
     {
       "sourceName": "دبیرستان دخترانه جمهوری اسلامی منطقهٔ ۱۹ — بانک طبقه‌بندی‌شدهٔ ریاضی دهم",
@@ -1996,7 +2356,76 @@
       "reference": "صفحهٔ بایگانی عنوان آزمون فصل ۲ و تاریخ آبان ۱۴۰۱ را نشان می‌دهد؛ لینک PDF مستقیم فعلی به فایل حذف‌شده/۴۰۴ می‌رسد.",
       "adaptation": "منبع برای تأیید سبک امتحان مدرسه ثبت شد، اما چون PDF قابل بازیابی نبود، هیچ سؤال مشخصی به آن نسبت داده نشد.",
       "adaptedQuestionIds": []
+    },
+    {
+      "sourceName": "یادستان — آزمون نوبت اول ریاضی دهم (۲۷ سؤال)",
+      "sourceType": "exam-provider-mock",
+      "sourceYear": "نامشخص (سال آزمون در صفحه مشخص نشده)",
+      "sourceUrl": "https://yaadestan.com/school/math-10/nobat-1",
+      "reference": "سؤال‌های ۱۰ تا ۱۸، فصل ۲: نسبت‌های مثلثاتی، کاربرد مساحت، ربع‌ها، مختصات دایرهٔ واحد و اتحادها.",
+      "adaptation": "از سبک استدلال و مهارت‌های سؤال‌های فصل ۲ الهام گرفته شد؛ همهٔ صورت‌ها، داده‌ها و گزینه‌ها تازه‌اند و هیچ متن یا گزینه‌ای کپی نشده است.",
+      "adaptedQuestionIds": [
+        "q2-season-02-044",
+        "q2-season-02-045",
+        "q2-season-02-046",
+        "q2-season-02-047",
+        "q2-season-02-048",
+        "q2-season-02-049",
+        "q2-season-02-050",
+        "q2-season-02-051"
+      ],
+      "questionAdaptations": [
+        {
+          "questionId": "q2-season-02-044",
+          "reference": "Q17 (مقایسهٔ نسبت‌ها و استدلال)",
+          "adaptationNote": "صورت جدید؛ اثبات مقایسهٔ tan و sin برای زاویهٔ حاده، بدون استفاده از دادهٔ آزمون."
+        },
+        {
+          "questionId": "q2-season-02-045",
+          "reference": "Q10 و Q13 (نسبت در مثلث و مساحت)",
+          "adaptationNote": "مسیر وارونه: بازسازی اضلاع از مساحت و وتر، نه محاسبهٔ نسبت از ضلع‌های معلوم."
+        },
+        {
+          "questionId": "q2-season-02-046",
+          "reference": "Q14 (زاویه روی دایرهٔ واحد)",
+          "adaptationNote": "شرط فاصلهٔ وتر روی دایرهٔ واحد افزوده شده تا cos و زاویه استنتاج شوند."
+        },
+        {
+          "questionId": "q2-season-02-047",
+          "reference": "Q14–16 (زاویه، مختصات و ربع)",
+          "adaptationNote": "اختلاف مؤلفه‌ها و شرط علامت برای بازسازی زاویه و تانژانت؛ داده‌ها جدیدند."
+        },
+        {
+          "questionId": "q2-season-02-048",
+          "reference": "Q14 (تعیین موقعیت زاویه)",
+          "adaptationNote": "قرینه‌سازی نسبت به y=x به‌عنوان تبدیل مختصات، نه پرسش مستقیم تعیین ربع."
+        },
+        {
+          "questionId": "q2-season-02-049",
+          "reference": "Q17–18 (روابط و ساده‌سازی نسبت‌ها)",
+          "adaptationNote": "از حاصل‌ضرب sin و cos برای استنتاج مجموع توان‌های چهارم استفاده شده است."
+        },
+        {
+          "questionId": "q2-season-02-050",
+          "reference": "Q17–18 (روابط و ساده‌سازی نسبت‌ها)",
+          "adaptationNote": "استنتاج وارونه از تفاضل مربع‌ها و شرط علامت به تانژانت؛ اعداد جدید."
+        },
+        {
+          "questionId": "q2-season-02-051",
+          "reference": "Q17–18 (روابط و ساده‌سازی نسبت‌ها)",
+          "adaptationNote": "عبارت تازه با ساده‌سازی از اتحاد بنیادی؛ متن و گزینه‌ها مستقل."
+        }
+      ]
+    },
+    {
+      "sourceName": "بخون — فهرست ۵ مجموعهٔ آزمون فصل ۲ مثلثات",
+      "sourceType": "exam-provider-listing",
+      "sourceYear": "۱۴۰۳ (مقالهٔ ۱۶ تیر)",
+      "sourceUrl": "https://bekhun.com/exam-season2-math10/",
+      "reference": "صفحهٔ معرفی، ۵ مجموعهٔ معلم‌تهیه‌شده (بشیر، شرفی، لهراب، اسکندری، قادری) و لینک‌های دانلود. دانلود PDF در این run با 502 شکست خورد؛ هیچ سؤال مشخصی به این منبع نسبت داده نشد.",
+      "adaptation": "فقط وجود و تنوع منابع امتحانی فصل را تأیید کرد؛ سؤال‌ها به‌طور مستقیم از PDFهای غیرقابل‌دسترسی اقتباس نشده‌اند.",
+      "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-11-30"
+  "lastReviewedAt": "2026-12-01"
 }
