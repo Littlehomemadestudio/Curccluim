@@ -2233,7 +2233,7 @@
         "<p dir=\"rtl\">پس از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=17</span>، صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−b±√Δ</span> و مخرج <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2a=4</span> است.</p>"
       ],
       "conceptExplanation": "مربع کامل و فرمول کلی در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
-      "commonMistake": "خطای علامت، ممیز یا مخرج فرمول کلی.",
+      "commonMistake": "خطای علامت جملهٔ خطی، محاسبهٔ ممیز یا مخرج فرمول کلی.",
       "optionFeedback": [
         "ممیز را دوباره حساب کن.",
         "علامت b در صورت فرمول کلی برعکس می‌شود.",
@@ -2377,7 +2377,7 @@
         "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2</span>، فاصلهٔ ۳ یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√Δ=6</span>؛ حال ممیز را برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25−8k</span> قرار بده.</p>"
       ],
       "conceptExplanation": "ممیز و علامت ریشه‌ها در فصل 4؛ تمرین مهارت کتاب در صورت‌بندی امتحانی.",
-      "commonMistake": "فراموش‌کردن تقسیم ریشهٔ ممیز بر قدرمطلق ضریب جملهٔ درجه دوم هنگام محاسبهٔ فاصله.",
+      "commonMistake": "فراموش کردن ضریب مخرج هنگام محاسبهٔ فاصلهٔ ریشه‌ها.",
       "optionFeedback": [
         "شرط فاصله را به ممیز تبدیل کن و علامت پارامتر را بررسی کن.",
         "",
@@ -2626,7 +2626,9 @@
     "examSourceCoverage": true,
     "independentResolve": true,
     "distractorsChecked": true,
-    "nearDuplicateAudit": true
+    "nearDuplicateAudit": true,
+    "formulaIsolationAudit": true,
+    "allMathLTR": true
   },
   "lastReviewedAt": "2026-12-01"
 }
