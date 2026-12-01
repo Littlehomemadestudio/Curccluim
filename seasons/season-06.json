@@ -8,8 +8,8 @@
     140
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
-  "totalQuestions": 35,
-  "examInspiredQuestions": 35,
+  "totalQuestions": 43,
+  "examInspiredQuestions": 43,
   "examSources": [
     {
       "id": "ch6-aligebra-sample",
@@ -17,7 +17,7 @@
       "year": null,
       "url": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch6/",
       "questionRef": "۲۰ ویدیوی حل نمونه‌سؤال؛ مباحث اصل شمارش، جایگشت و ترکیب",
-      "adaptationNote": "فهرست موضوعات و قالب چهارگزینه‌ای بررسی شد؛ محتوای ویدیوهای قفل‌شده بازتولید نشده و سؤال‌ها/راه‌حل‌های این بانک مستقل‌اند.",
+      "adaptationNote": "فهرست موضوعات و قالب چهارگزینه‌ای بررسی شد؛ محتوای ویدیوهای قفل‌شده بازتولید نشده و سؤال‌ها/راه‌حل‌های این بانک مستقل‌اند. q036–q043 are independently authored; the locked video questions were not inspected item-by-item.",
       "questionIds": [
         "q2-season-06-001",
         "q2-season-06-002",
@@ -53,7 +53,15 @@
         "q2-season-06-032",
         "q2-season-06-033",
         "q2-season-06-034",
-        "q2-season-06-035"
+        "q2-season-06-035",
+        "q2-season-06-036",
+        "q2-season-06-037",
+        "q2-season-06-038",
+        "q2-season-06-039",
+        "q2-season-06-040",
+        "q2-season-06-041",
+        "q2-season-06-042",
+        "q2-season-06-043"
       ]
     },
     {
@@ -62,7 +70,7 @@
       "year": null,
       "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
       "questionRef": "۱۲ نمونهٔ چهارگزینه‌ای تولیدشده با هوش مصنوعی؛ برخی صورت‌ها و حل‌ها قابل مشاهده",
-      "adaptationNote": "این منبع امتحان واقعی نیست؛ فقط ایدهٔ صورت‌بندی و ترکیب قیود بررسی شد. سؤال‌ها و اعداد جدیدند.",
+      "adaptationNote": "این منبع امتحان واقعی نیست؛ فقط ایدهٔ صورت‌بندی و ترکیب قیود بررسی شد. سؤال‌ها و اعداد جدیدند. q038 and q042 are original items; this reference is AI-generated, not a formal exam.",
       "questionIds": [
         "q2-season-06-003",
         "q2-season-06-006",
@@ -73,7 +81,9 @@
         "q2-season-06-018",
         "q2-season-06-024",
         "q2-season-06-028",
-        "q2-season-06-032"
+        "q2-season-06-032",
+        "q2-season-06-038",
+        "q2-season-06-042"
       ]
     },
     {
@@ -82,7 +92,7 @@
       "year": 2024,
       "url": "https://www.youtube.com/watch?v=9KCKw__4HOM",
       "questionRef": "بخش فصل ۶ از 00:18؛ بخش فصل ۷ از 30:59؛ منتشرشده 2024-06-12",
-      "adaptationNote": "فقط ساختار مرور امتحانی و پوشش دو فصل به‌عنوان الهام استفاده شد؛ سؤال‌های ویدیو مستقیماً در دسترس نبودند و بازنویسی نشده‌اند.",
+      "adaptationNote": "فقط ساختار مرور امتحانی و پوشش دو فصل به‌عنوان الهام استفاده شد؛ سؤال‌های ویدیو مستقیماً در دسترس نبودند و بازنویسی نشده‌اند. q036–q043 are original items aligned to chapter topics; the video items themselves were not transcribed.",
       "questionIds": [
         "q2-season-06-001",
         "q2-season-06-002",
@@ -118,7 +128,15 @@
         "q2-season-06-032",
         "q2-season-06-033",
         "q2-season-06-034",
-        "q2-season-06-035"
+        "q2-season-06-035",
+        "q2-season-06-036",
+        "q2-season-06-037",
+        "q2-season-06-038",
+        "q2-season-06-039",
+        "q2-season-06-040",
+        "q2-season-06-041",
+        "q2-season-06-042",
+        "q2-season-06-043"
       ]
     },
     {
@@ -1856,41 +1874,431 @@
         "ch6-aligebra-sample",
         "ch6-mahboube-2024"
       ]
+    },
+    {
+      "id": "q2-season-06-036",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "four-digit-divisible-five-above-three-thousand",
+      "fingerprint": "s6-original-036",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">با رقم‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,2,3,4,5,6}</span>، بدون تکرار، چند عدد چهاررقمی می‌توان ساخت که هم بر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> بخش‌پذیر و هم بزرگ‌تر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3000</span> باشد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">100</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">80</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">160</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">عدد باید به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ختم شود.</p><p dir=\"rtl\">اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> باشد: هزارگان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,5,6</span>، سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انتخاب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×5×4=60</span>. اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> باشد: هزارگان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,6</span>، سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> انتخاب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×5×4=40</span>. جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60+40=100</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای بخش‌پذیری بر ۵، فقط یکان را بررسی کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای بخش‌پذیری بر ۵، فقط یکان را بررسی کن.</p>",
+        "<p dir=\"rtl\">دو حالت یکان ۰ و ۵ را جدا بشمار؛ در هر حالت هزارگان باید شرط بزرگ‌تر از ۳۰۰۰ را داشته باشد.</p>"
+      ],
+      "conceptExplanation": "اصل ضرب و اصل جمع برای شمارش حالت‌های مستقل، جایگزین و وابسته.",
+      "commonMistake": "نادیده گرفتن شرط هزارگان یا شمارش صفر در جایگاه نخست.",
+      "optionFeedback": [
+        "",
+        "شرط هزارگان را بیش از حد محدود کرده است.",
+        "حالت یکان ۵ یا بخشی از انتخاب‌های باقی‌مانده را جا انداخته.",
+        "به جای جمع دو حالت، ضرب کرده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-037",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 124,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "reverse-code-digit-set-size",
+      "fingerprint": "s6-original-037",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">یک رمز شامل دو حرف متفاوت از مجموعه‌ای پنج‌حرفی و سپس دو رقم متفاوت از مجموعه‌ای با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> رقم مجاز است. کل رمزها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span> حالت دارد. چند رقم مجاز در مجموعهٔ رقم‌ها وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">تعداد رمزها برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4×m×(m−1)=240</span> است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m(m−1)=12</span> و چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×3=12</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=4</span> می‌شود. عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> مربوط به دو حرف مرتب و عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m×(m−1)</span> مربوط به دو رقم مرتب و بدون تکرار است.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو جایگاه حرف، ترتیب‌دار و بدون تکرارند؛ دو جایگاه رقم نیز همین ویژگی را دارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو جایگاه حرف، ترتیب‌دار و بدون تکرارند؛ دو جایگاه رقم نیز همین ویژگی را دارند.</p>",
+        "<p dir=\"rtl\">عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> را از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span> جدا کن و زوج عوامل متوالیِ باقی‌مانده را پیدا کن.</p>"
+      ],
+      "conceptExplanation": "اصل ضرب و اصل جمع برای شمارش حالت‌های مستقل، جایگزین و وابسته.",
+      "commonMistake": "حل مستقیم تعداد رمزها به جای بازسازی تعداد گزینه‌های رقم.",
+      "optionFeedback": [
+        "زوج عوامل ۳ و ۲ را به‌اشتباه ۱۲ فرض کرده است.",
+        "",
+        "تعداد رقم‌ها را با تعداد انتخاب‌های مرتبِ دو رقم اشتباه گرفته.",
+        "معادله را به جای تعداد اعضای مجموعه، تعداد رمزها تعبیر کرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-06-038",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 123,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "menu-pairs-forbidden",
+      "fingerprint": "s6-original-038",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">یک منوی کامل از انتخاب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> پیش‌غذا از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> نوع و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> غذای اصلی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> نوع ساخته می‌شود. دو جفت پیش‌غذا–غذای اصلی ناممکن‌اند. چند منوی مجاز باقی می‌ماند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">15</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">بدون محدودیت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4=20</span> منو داریم. هر جفت ممنوع یک منو را حذف می‌کند و دو جفت متفاوت‌اند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20−2=18</span> منو.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا تعداد منوهای کامل بدون محدودیت را پیدا کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا تعداد منوهای کامل بدون محدودیت را پیدا کن.</p>",
+        "<p dir=\"rtl\">فقط دو ترکیب مشخص را از کل منوها حذف کن؛ دو مورد با هم تداخل ندارند.</p>"
+      ],
+      "conceptExplanation": "اصل ضرب و اصل جمع برای شمارش حالت‌های مستقل، جایگزین و وابسته.",
+      "commonMistake": "حذف یک جفت ممنوع یا ضرب تعداد گزینه‌ها با تعداد ممنوع‌ها.",
+      "optionFeedback": [
+        "",
+        "فراموش کرده دو جفت ناممکن را حذف کند.",
+        "به جای حذف موارد ناممکن، تعداد آن‌ها را اضافه کرده.",
+        "از یکی از گروه‌های انتخابی کم کرده است."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-039",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 130,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "adjacent-pair-books-block",
+      "fingerprint": "s6-original-039",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">شش کتاب متفاوت را در یک قفسه می‌چینیم. دو کتاب مشخص باید کنار هم باشند. چند چیدمان ممکن است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دو کتاب مشخص را یک بلوک بگیر؛ با چهار کتاب دیگر، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> واحد برای چیدن داریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!=120</span> حالت. ترتیب داخل بلوک دو حالت دارد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×120=240</span> چیدمان.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو کتابِ کنارهم را موقتاً یک واحد حساب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو کتابِ کنارهم را موقتاً یک واحد حساب کن.</p>",
+        "<p dir=\"rtl\">پنج واحد را مرتب کن و سپس دو ترتیب داخلیِ آن بلوک را لحاظ کن.</p>"
+      ],
+      "conceptExplanation": "چیدمان اشیای متمایز وقتی ترتیب مهم است.",
+      "commonMistake": "حساب‌کردن بلوک به عنوان یک واحد اما فراموش کردن ترتیب داخلی دو کتاب.",
+      "optionFeedback": [
+        "تعداد واحدها را با ۴ کتاب به جای ۵ واحد گرفته.",
+        "",
+        "دو کتاب را در بلوک قرار داده، اما ترتیب داخل بلوک را حساب نکرده.",
+        "همه کتاب‌ها را آزاد چیده و شرط کنارهم را اعمال نکرده."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-040",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 131,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "seven-items-nonadjacent-subtract-block",
+      "fingerprint": "s6-original-040",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">هفت نفر متفاوت در یک ردیف می‌ایستند. دو نفر مشخص نباید کنار هم باشند. چند صف مجاز وجود دارد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3600</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2520</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5040</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کل صف‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7!=5040</span> است. حالت کنارهم: دو نفر را یک بلوک بگیریم؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6!</span> ترتیب بلوک و پنج نفر دیگر دارد و داخل بلوک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> ترتیب. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×6!=1440</span> حالت بد. مجازها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5040−1440=3600</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">به جای شمردن مستقیم صف‌های مجاز، از کل صف‌ها کم کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به جای شمردن مستقیم صف‌های مجاز، از کل صف‌ها کم کن.</p>",
+        "<p dir=\"rtl\">دو نفر کنارهم را بلوک کن؛ تعداد صف‌های نامجاز برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×6!</span> است.</p>"
+      ],
+      "conceptExplanation": "چیدمان اشیای متمایز وقتی ترتیب مهم است.",
+      "commonMistake": "شمارش حالت کنارهم بدون دو ترتیب داخلی، یا کم نکردن از کل.",
+      "optionFeedback": [
+        "",
+        "فقط یکی از دو ترتیب داخل بلوک را حساب کرده است.",
+        "همه صف‌ها را بدون محدودیت شمرده.",
+        "فاکتوریل شش را به جای فاکتوریل هفت برای کل صف گرفته."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample"
+      ]
+    },
+    {
+      "id": "q2-season-06-041",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 131,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "end-fixed-and-nonadjacent-pair",
+      "fingerprint": "s6-original-041",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">شش شیء متفاوت چیده می‌شوند. شیء <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> باید در یکی از دو انتهای ردیف باشد و دو شیء <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> نباید کنار هم قرار گیرند. چند چیدمان مجاز است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">144</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">240</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">192</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> دو انتخاب انتهایی داریم. با ثابت‌کردن آن، پنج شیء باقی‌مانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!</span> چیدمان دارند. حالت مجاور بودن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×4!</span> است؛ پس حالت غیرمجاور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120−48=72</span> و کل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×72=144</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا جای C را انتخاب و ثابت کن؛ سپس پنج شیء را مرتب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا جای C را انتخاب و ثابت کن؛ سپس پنج شیء را مرتب کن.</p>",
+        "<p dir=\"rtl\">در پنج جای باقی‌مانده، تعداد کل را از حالت بلوک A و B کم کن و در دو انتخاب C ضرب کن.</p>"
+      ],
+      "conceptExplanation": "چیدمان اشیای متمایز وقتی ترتیب مهم است.",
+      "commonMistake": "شرط جای C یا شرط غیرمجاور بودن A و B را نادیده گرفتن.",
+      "optionFeedback": [
+        "",
+        "شرط غیرمجاور بودن را اعمال نکرده.",
+        "فقط یک انتهای ردیف را برای C شمرده.",
+        "حالت مجاور را به جای کم کردن، با کل جمع کرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-042",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 137,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "committee-at-least-two-special",
+      "fingerprint": "s6-original-042",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> نفر که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> نفرشان عضو گروه ویژه‌اند، کمیته‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> نفره می‌سازیم. کمیته باید دست‌کم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> عضو ویژه داشته باشد. چند کمیته ممکن است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">35</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">45</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو حالت داریم: دقیقاً دو عضو ویژه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(3,2)×C(5,2)=30</span> و هر سه عضو ویژه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(3,3)×C(5,1)=5</span>؛ جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30+5=35</span> کمیته.</p>",
+      "conceptHint": "<p dir=\"rtl\">دسته‌بندی بر اساس تعداد اعضای ویژه: دو یا سه نفر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دسته‌بندی بر اساس تعداد اعضای ویژه: دو یا سه نفر.</p>",
+        "<p dir=\"rtl\">برای هر حالت، تعداد ویژه‌ها و غیر ویژه‌ها را جدا با ترکیب انتخاب کن و سپس جمع بزن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه بدون توجه به ترتیب.",
+      "commonMistake": "فقط حالت دو عضو ویژه را شمردن یا انتخاب‌های گروهی را مرتب فرض کردن.",
+      "optionFeedback": [
+        "",
+        "فقط حالت دو عضو ویژه را حساب کرده.",
+        "تعداد افراد غیر ویژه را نادرست گرفته.",
+        "چهار عضو را به صورت مرتب چیده و تعداد گروه‌ها را بیش از حد شمرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-043",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 136,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "choose-team-then-captain",
+      "fingerprint": "s6-original-043",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> دانش‌آموز، ابتدا یک تیم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> نفره انتخاب می‌شود و سپس از اعضای همان تیم یک کاپیتان تعیین می‌کنند. چند نتیجهٔ «تیم به همراه کاپیتان» ممکن است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">840</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1200</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">420</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ابتدا تیم انتخاب می‌شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(10,4)=210</span> تیم. برای هر تیم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انتخاب کاپیتان داریم؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">210×4=840</span> نتیجه.</p>",
+      "conceptHint": "<p dir=\"rtl\">انتخاب تیم، ترتیب اعضا را مهم نمی‌کند؛ اما تعیین کاپیتان یک نقش جداست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">انتخاب تیم، ترتیب اعضا را مهم نمی‌کند؛ اما تعیین کاپیتان یک نقش جداست.</p>",
+        "<p dir=\"rtl\">تعداد تیم‌های چهارنفری را با تعداد اعضای ممکن برای کاپیتان ضرب کن.</p>"
+      ],
+      "conceptExplanation": "انتخاب زیرمجموعه بدون توجه به ترتیب.",
+      "commonMistake": "چون تیم بدون ترتیب است، نقش کاپیتان را هم نادیده گرفتن؛ یا انتخاب مرتب چهار نفر.",
+      "optionFeedback": [
+        "",
+        "فقط تعداد تیم‌ها را شمرده و نقش کاپیتان را نادیده گرفته.",
+        "برای کاپیتان‌ها بیش از چهار گزینه در هر تیم فرض کرده.",
+        "تعداد تیم‌ها را با ترتیب اعضا حساب کرده."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
     }
   ],
   "auditSummary": {
-    "run": "run-1",
-    "totalQuestions": 35,
+    "run": "run-2",
+    "totalQuestions": 43,
     "tierDistribution": {
       "1": 2,
       "2": 4,
-      "3": 16,
-      "4": 13
+      "3": 19,
+      "4": 18
     },
     "lessonCoverage": {
-      "ch6-l1": 12,
-      "ch6-l2": 12,
-      "ch6-l3": 11
+      "ch6-l1": 15,
+      "ch6-l2": 15,
+      "ch6-l3": 13
     },
     "skillCoverage": {
-      "counting-principle": 12,
-      "permutation": 12,
-      "combination": 11
+      "counting-principle": 15,
+      "permutation": 15,
+      "combination": 13
     },
     "familyDistribution": {
       "direct": 7,
       "error-id": 4,
-      "reverse": 5,
-      "multi-step": 3,
+      "reverse": 6,
+      "multi-step": 6,
       "comparison": 3,
       "conceptual": 3,
-      "application": 4,
-      "challenge": 6
+      "application": 6,
+      "challenge": 8
     },
-    "highTierCount": 29,
-    "highTierPct": 82.9,
-    "tier4Count": 13,
-    "tier4Pct": 37.1,
+    "highTierCount": 37,
+    "highTierPct": 86.05,
+    "tier4Count": 18,
+    "tier4Pct": 41.86,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -1904,7 +2312,8 @@
     "allMathLTR": true,
     "scopeNotes": [
       "پوشش سه درس فصل ۶؛ هر مهارت دارای سؤال مستقیم، سخت و خبره است.",
-      "سؤال‌ها مستقل طراحی شده‌اند؛ از متن کتاب یا آزمون‌ها کپی نشده‌اند."
+      "run-2: هشت سؤال تازه افزوده شد؛ ۳ سؤال tier3 و ۵ سؤال tier4.",
+      "سؤال‌های جدید مستقل‌اند؛ منابع امتحانی فقط الهام ساختاری است و متن آزمون‌ها کپی نشده."
     ]
   },
   "lastReviewedAt": "2026-12-01"
