@@ -2001,7 +2001,7 @@
       "fingerprint": "s3-run2-radical-square-distance-sum",
       "difficulty": 4,
       "questionType": "challenge",
-      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1≤x≤4</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x−4)²)+√((x+1)²</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1≤x≤4</span>، مقدار عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x−4)²)+√((x+1)²)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+5</span>",
@@ -2010,18 +2010,18 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(a²)=|a|</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x−4)²)=|x−4|=4−x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x+1)²)=|x+1|=x+1</span> چون x در بازهٔ داده‌شده است. جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4−x+x+1=5</span>؛ مقدار ثابت ۵.</p>",
-      "conceptHint": "<p dir=\"rtl\">ریشهٔ مربع یک مربع، قدرمطلق است؛ بازهٔ x علامت هر دو عبارت داخل قدرمطلق را تعیین می‌کند.</p>",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(a²)=|a|</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x−4)²)=|x−4|=4−x</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x+1)²)=|x+1|=x+1</span> چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> در بازهٔ داده‌شده است. جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4−x+x+1=5</span>؛ مقدار ثابت ۵.</p>",
+      "conceptHint": "<p dir=\"rtl\">ریشهٔ مربعِ مربع، قدرمطلق است؛ بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> علامت دو عبارت را تعیین می‌کند.</p>",
       "hints": [
-        "<p dir=\"rtl\">ریشهٔ مربع یک مربع، قدرمطلق است؛ بازهٔ x علامت هر دو عبارت داخل قدرمطلق را تعیین می‌کند.</p>",
+        "<p dir=\"rtl\">ریشهٔ مربعِ مربع یک مقدار، قدرمطلق آن است؛ بازه علامت هر عبارت را مشخص می‌کند.</p>",
         "<p dir=\"rtl\">در این بازه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−4≤0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+1≥0</span>؛ قدرمطلق‌ها را باز کن و جمع کن.</p>"
       ],
       "conceptExplanation": "استدلال بازه‌ای با قدرمطلقِ حاصل از ریشهٔ مربع و اثبات ثابت بودن جمع",
       "commonMistake": "ریشهٔ مربع را بدون توجه به علامت عبارت، برابر خود عبارت گرفته است.",
       "optionFeedback": [
         "",
-        "<p dir=\"rtl\">جمع دو قدرمطلق در بازهٔ داده‌شده مستقل از x و برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> است.</p>",
-        "<p dir=\"rtl\">پس از بازکردن قدرمطلق‌ها، جمله‌های x حذف می‌شوند؛ این گزینه وابسته به x می‌ماند.</p>",
+        "<p dir=\"rtl\">جمع دو قدرمطلق در بازهٔ داده‌شده مستقل از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> و برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> است.</p>",
+        "<p dir=\"rtl\">پس از بازکردن قدرمطلق‌ها، جمله‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> حذف می‌شوند؛ این گزینه وابسته به x می‌ماند.</p>",
         "<p dir=\"rtl\">در بازهٔ داده‌شده، حاصل ثابت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> است، نه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> .</p>"
       ],
       "estimatedSeconds": 85,
@@ -2514,12 +2514,6 @@
       ],
       "highestSimilarityScores": [
         {
-          "questionId": "q2-season-03-045",
-          "score": 0.583,
-          "matchId": "q2-season-05-008",
-          "template": "polynomial-two-input-sum"
-        },
-        {
           "questionId": "q2-season-03-046",
           "score": 0.467,
           "matchId": "q2-season-03-015",
@@ -2538,6 +2532,12 @@
           "template": "difference-cubes-identity"
         },
         {
+          "questionId": "q2-season-03-045",
+          "score": 0.417,
+          "matchId": "q2-season-05-019",
+          "template": "denominator-exclusion"
+        },
+        {
           "questionId": "q2-season-03-051",
           "score": 0.379,
           "matchId": "q2-season-03-042",
@@ -2547,19 +2547,22 @@
     },
     "nearDuplicateReviewNotes": [
       {
-        "questionId": "q2-season-03-045",
-        "matchId": "q2-season-05-008",
-        "note": "Highest token similarity 0.583 is lexical overlap in 'sum'; this item solves a radical equation and rejects an extraneous root, while the match evaluates a function at two inputs. Different skill and reasoning path."
+        "questionId": "q2-season-03-046",
+        "matchId": "q2-season-03-015",
+        "score": 0.467,
+        "reviewNote": "Reviewed: similarity is lexical; the underlying inference differs."
       },
       {
         "questionId": "q2-season-03-047",
         "matchId": "q2-season-03-041",
-        "note": "Similarity 0.462 is below the threshold; this item solves the symmetric roots of a fourth-root equation and sums them, while the match uses difference of squares to recover x+y."
+        "score": 0.462,
+        "reviewNote": "Reviewed against q2-season-03-041: this item solves a symmetric fourth-root equation and sums the roots, while the match uses difference of squares to recover x+y."
       },
       {
-        "questionId": "q2-season-03-049",
-        "matchId": "q2-season-03-004",
-        "note": "Similarity 0.545 is just below threshold; this item solves an equality of square/cube roots by balancing exponents, unlike the match's same-base exponent equation."
+        "questionId": "q2-season-03-050",
+        "matchId": "q2-season-03-034",
+        "score": 0.455,
+        "reviewNote": "Reviewed: similarity is lexical; the underlying inference differs."
       }
     ],
     "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation."
