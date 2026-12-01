@@ -8,8 +8,8 @@
     117
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۹۵–۱۱۷.",
-  "totalQuestions": 35,
-  "examInspiredQuestions": 35,
+  "totalQuestions": 43,
+  "examInspiredQuestions": 43,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۵",
@@ -58,7 +58,10 @@
       "questionIds": [
         "q2-season-05-022",
         "q2-season-05-023",
-        "q2-season-05-024"
+        "q2-season-05-024",
+        "q2-season-05-036",
+        "q2-season-05-037",
+        "q2-season-05-042"
       ]
     },
     {
@@ -94,6 +97,21 @@
         "q2-season-05-021",
         "q2-season-05-034",
         "q2-season-05-035"
+      ]
+    },
+    {
+      "sourceName": "یاوران دانش / Dyavari — سؤال‌های گردآوری‌شده فصل ۵ ریاضی دهم تجربی",
+      "year": "۱۴۰۱–۱۴۰۲",
+      "url": "https://dyavari.com/questions/t10-riazi-f5-g-1/",
+      "questionRef": "۴۰ سؤال گردآوری‌شدهٔ فصل ۵، سری اول",
+      "adaptationNote": "سبک تستی و ترکیب مهارت‌های تابع، دامنه و برد بررسی شد؛ صورت‌ها، جدول‌ها، داده‌ها و گزینه‌ها مستقل طراحی شده‌اند.",
+      "id": "ch5-dyavari-gathered",
+      "questionIds": [
+        "q2-season-05-038",
+        "q2-season-05-039",
+        "q2-season-05-040",
+        "q2-season-05-041",
+        "q2-season-05-043"
       ]
     }
   ],
@@ -1413,7 +1431,7 @@
       "fingerprint": "s5-unique-028",
       "difficulty": 2,
       "questionType": "numeric",
-      "question": "<p dir=\"rtl\">تابع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x+3</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥1</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>تعریف<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>شده<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">. </span>مقدار<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>چیست؟</p>",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x+3</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥1</span> تعریف شده است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(1)</span> چیست؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></span>",
@@ -1605,7 +1623,7 @@
       "fingerprint": "s5-unique-032",
       "difficulty": 3,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">تابع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x+2</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥0</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">. </span>مقدار<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−3)+f(2)</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>کدام<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x+2</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥0</span> تعریف شده است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−3)+f(2)</span> کدام است؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
@@ -1749,7 +1767,7 @@
       "fingerprint": "s5-unique-035",
       "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">دامنهٔ<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>تابع<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x+1</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x²</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>برای<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥0</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>به<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,2]</span><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>محدود<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>شده<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">. </span>برد<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>کدام<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\"> </span>است؟</p>",
+      "question": "<p dir=\"rtl\">دامنهٔ تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x+1</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x^2</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥0</span> به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,2]</span> محدود شده است. برد کدام است؟</p>",
       "options": [
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,1]</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,4)</span></span>",
@@ -1776,6 +1794,390 @@
       "masteryWeight": 1.6,
       "examSourceIds": [
         "ch5-yaadestan"
+      ]
+    },
+    {
+      "id": "q2-season-05-036",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-concept",
+      "skillName": "مفهوم تابع و بازنمایی",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "complete-missing-input-and-surjection",
+      "fingerprint": "s5-unique-036",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A={1,2,3,4}</span> و هم‌دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B={a,b,c}</span> است. رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R={(1,a),(2,a),(3,b)}</span> داده شده. کدام زوج را اضافه کنیم تا رابطه تابعی از A به B و پوشا باشد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,c)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,a)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(3,c)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,c)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ورودی ۴ هنوز زوج ندارد و خروجی c هم در برد نیست. فقط افزودن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,c)</span> هر ورودی را دقیقاً یک‌بار مشخص می‌کند و هر عضو B را در برد قرار می‌دهد.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ورودیِ جاافتاده را پیدا کن.</p>",
+        "<p dir=\"rtl\">برای پوشا شدن، زوج جدید باید خروجی c را معرفی کند؛ از ورودی ۴ استفاده کن تا تداخل نداشته باشد.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، مفهوم تابع و بازنمایی را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این زوج ورودی ۴ را کامل می‌کند، اما c در برد نیست؛ پوشا نمی‌شود.</p>",
+        "<p dir=\"rtl\">ورودی ۳ از قبل b دارد؛ افزودن c آن را از تابع خارج می‌کند.</p>",
+        "<p dir=\"rtl\">ورودی ۱ از قبل a دارد؛ افزودن c آن را از تابع خارج می‌کند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-037",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-eval",
+      "skillName": "مقدار تابع و ضابطه",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "linear-function-target-output-inverse",
+      "fingerprint": "s5-unique-037",
+      "difficulty": 3,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع خطی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f</span> از دو نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-2,5)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(4,-1)</span> می‌گذرد. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">شیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1-5)/(4-(-2))=-1</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=-x+3</span> . با قرار دادن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−x+3=2</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اختلاف yها را بر اختلاف xها تقسیم کن.</p>",
+        "<p dir=\"rtl\">پس از یافتن ضابطهٔ خطی، مقدار هدف را به جای f(x) قرار بده و x را حل کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، مقدار تابع و ضابطه را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">با شیب منفی یک و عرض از مبدأ ۳، ورودی درست خروجی ۲ را تولید می‌کند.</p>",
+        "",
+        "<p dir=\"rtl\">این ورودی خروجی صفر می‌دهد.</p>",
+        "<p dir=\"rtl\">این ورودی خروجی منفی می‌دهد.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-038",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-domain",
+      "skillName": "دامنهٔ تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 103,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "piecewise-domain-root-denominator-union",
+      "fingerprint": "s5-unique-038",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع زیر تعریف شده است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=√(4−x^2)</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=1/(x−2)</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;0</span> . دامنهٔ تابع کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,2)∪(2,+∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,2]∪(2,+∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,0]∪(2,+∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,2)∪(2,+∞)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">شاخهٔ اول شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4−x^2≥0</span> را می‌دهد، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2≤x≤2</span>؛ با شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤0</span>، دامنهٔ آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,0]</span> است. شاخهٔ دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≠2</span> دارد، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,2)∪(2,+∞)</span> . اجتماع برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,2)∪(2,+∞)</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای شاخهٔ رادیکال، شرط زیر رادیکال را نامنفی کن و با شرط همان شاخه اشتراک بگیر.</p>",
+        "<p dir=\"rtl\">برای شاخهٔ کسری، ورودی باید مثبت باشد و ۲ را به دلیل صفر شدن مخرج حذف کن؛ سپس دو دامنه را اجتماع کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، دامنهٔ تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این ورودی در شاخهٔ کسری تعریف نشده، پس نمی‌تواند در دامنه باشد.</p>",
+        "<p dir=\"rtl\">این گزینه دامنهٔ شاخهٔ دوم در بازهٔ بین صفر و ۲ را حذف کرده است.</p>",
+        "<p dir=\"rtl\">رادیکال در ورودی −۲ صفر است، بنابراین −۲ باید در دامنه باشد.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-05-039",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 106,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "discrete-print-cost-range",
+      "fingerprint": "s5-unique-039",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">یک چاپخانه هزینهٔ چاپ هر جزوه را با مدل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(n)=12n+18</span> تومان محاسبه می‌کند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n</span> تعداد جزوه و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n∈{1,2,3,4}</span> است. برد این تابع کدام مجموعه است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{12,24,36,48}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{30,42,54,66}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{30,42,54,78}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{18,30,42,54}</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=1,2,3,4</span> هزینه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30,42,54,66</span> می‌شوند؛ چون برد مجموعهٔ خروجی‌های مجاز است، برد همین چهار مقدار است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دامنه فقط تعداد جزوه‌های مجاز است؛ مقدار تابع را برای هرکدام حساب کن.</p>",
+        "<p dir=\"rtl\">هزینهٔ ثابت را به هر هزینهٔ متغیر اضافه کن؛ سپس مجموعهٔ خروجی‌ها را بنویس.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، برد تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این گزینه فقط بخش هزینهٔ متغیر را دارد و هزینهٔ ثابت را حذف کرده است.</p>",
+        "",
+        "<p dir=\"rtl\">در ورودی چهار، هزینه ۶۶ است نه ۷۸.</p>",
+        "<p dir=\"rtl\">این مجموعه از هزینهٔ ثابت و ورودی صفر آغاز می‌شود، درحالی‌که دامنه از یک شروع می‌شود.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-05-040",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 113,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-range-disconnected-domain",
+      "fingerprint": "s5-unique-040",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=(x−1)^2</span> با دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D=[0,1]∪[4,5]</span> تعریف شده است. برد آن کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,16]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,1]∪[9,16]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,1]∪[9,15]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,9,16}</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">روی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,1]</span>، مقدار تابع از ۰ تا ۱ تغییر می‌کند. روی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[4,5]</span>، مقدار آن از ۹ تا ۱۶ می‌رسد. چون دامنه دو بازهٔ جدا دارد، برد هم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,1]∪[9,16]</span> است و فاصلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,9)</span> پر نمی‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">در بخش اول رأس داخل دامنه است؛ مقدار کمینه و انتهای بازه را بررسی کن.</p>",
+        "<p dir=\"rtl\">در بخش دوم تابع افزایشی است؛ دو سر را حساب و دو بازهٔ خروجی را اجتماع کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، برد تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">تابع روی هر بخش بازه‌ای از مقدارها می‌دهد، نه فقط مقادیر نقاط انتهایی.</p>",
+        "",
+        "<p dir=\"rtl\">مقدار در انتهای راستِ دامنه به ۱۶ می‌رسد؛ این انتها باید شامل شود.</p>",
+        "<p dir=\"rtl\">برد تابع روی هر بازه پیوسته است، اما دامنه دو بازهٔ جدا دارد.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-05-041",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 110,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "same-domain-range-different-mappings",
+      "fingerprint": "s5-unique-041",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو تابع روی دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D={−2,−1,0,1,2}</span> با زوج‌های مرتب زیر تعریف شده‌اند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f={(-2,4),(-1,1),(0,0),(1,1),(2,4)}</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g={(-2,1),(-1,4),(0,0),(1,1),(2,4)}</span> . کدام گزاره درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">دو تابع کاملاً یکسان‌اند.</p>",
+        "<p dir=\"rtl\">بردهای آن‌ها متفاوت است.</p>",
+        "<p dir=\"rtl\">دامنه و برد برابرند، اما در دست‌کم یک ورودی مقدار متفاوت دارند.</p>",
+        "<p dir=\"rtl\">یکی از رابطه‌ها تابع نیست.</p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">هر دو دامنه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D</span> و برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,4}</span> دارند؛ اما <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−2)=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(−2)=1</span> . بنابراین برد و دامنه برابر است ولی دو تابع یکسان نیستند.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ورودی‌های اولِ زوج‌های مرتب را جمع‌آوری کن.</p>",
+        "<p dir=\"rtl\">خروجی‌های متمایز هر دو را مقایسه کن؛ سپس مقدار هر تابع در ورودی −۲ را بررسی کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، انواع تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">در ورودی −۲، f برابر ۴ و g برابر ۱ است؛ پس یکسان نیستند.</p>",
+        "<p dir=\"rtl\">بردهای هر دو برابر {۰،۱،۴} است، پس متفاوت نیستند.</p>",
+        "",
+        "<p dir=\"rtl\">در هر رابطه هر ورودی فقط یک خروجی دارد؛ پس هر دو تابع‌اند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-05-042",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 115,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parabola-symmetry-two-equal-values",
+      "fingerprint": "s5-unique-042",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−(x−a)^2+k</span> روی دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,6]</span> داده شده و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(0)=f(6)=1</span> است. کدام گزینه مقدارهای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> و برد تابع را درست بیان می‌کند؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=3, k=10</span>؛ برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,10]</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=6, k=10</span>؛ برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−26,10]</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=3, k=1</span>؛ برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−8,1]</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2, k=10</span>؛ برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−6,10]</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو مقدار برابر در نقاط ۰ و ۶ نشان می‌دهد محور تقارن در وسط آن‌هاست؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=3</span> . با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(0)=1</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−9+k=1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=10</span> . رأس مقدار ۱۰ دارد و دو انتهای دامنه مقدار ۱، پس برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,10]</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">محور تقارن را از وسط دو ورودیِ دارای مقدار برابر پیدا کن.</p>",
+        "<p dir=\"rtl\">یک مقدار تابع را جایگذاری کن تا k معلوم شود؛ سپس رأس و انتهای دامنه را مقایسه کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، انواع تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">محور x=6 با شرط f(0)=f(6) سازگار نیست.</p>",
+        "<p dir=\"rtl\">اگر k=1 باشد، f(0) برابر −۸ می‌شود نه ۱.</p>",
+        "<p dir=\"rtl\">برای a=2، مقدارها در دو انتها برابر نیستند؛ برد نیز این گزینه نیست.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-043",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 116,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "piecewise-branches-range-and-noninjective-counterexample",
+      "fingerprint": "s5-unique-043",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">تابع روی همهٔ اعداد حقیقی با ضابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x^2</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x</span> برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥0</span> تعریف شده است. کدام گزاره درست است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">برد تابع همهٔ اعداد حقیقی است.</p>",
+        "<p dir=\"rtl\">این رابطه تابع نیست، چون دو ضابطه دارد.</p>",
+        "<p dir=\"rtl\">تابع است، برد آن [0,+∞) است و یک‌به‌یک نیست.</p>",
+        "<p dir=\"rtl\">تابع است و یک‌به‌یک است.</p>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">هر دو شاخه خروجی نامنفی دارند؛ شاخهٔ دوم همهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y≥0</span> را پوشش می‌دهد، پس برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,+∞)</span> است. همچنین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−2)=f(4)=4</span>؛ دو ورودی متفاوت یک خروجی دارند، پس تابع یک‌به‌یک نیست.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دامنه را به دو بخش جدا تقسیم کن و خروجی هر بخش را بررسی کن.</p>",
+        "<p dir=\"rtl\">برای یک‌به‌یک بودن، دو ورودی متفاوت را امتحان کن که خروجی برابر می‌دهند؛ مثلاً −۲ و ۴.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، انواع تابع را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">برد هر دو شاخه نامنفی است؛ برد R نیست.</p>",
+        "<p dir=\"rtl\">دو ضابطه روی بخش‌های جدا از دامنه تعریف شده‌اند و تناقض ندارند.</p>",
+        "",
+        "<p dir=\"rtl\">وجود دو ورودی متفاوت با خروجی برابر، یک‌به‌یک بودن را نقض می‌کند.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-gathered"
       ]
     }
   ],
@@ -1820,5 +2222,6 @@
     "correctIndexConsistency": true,
     "progressiveHints": true,
     "examSourceCoverage": true
-  }
+  },
+  "lastReviewedAt": "2026-12-01"
 }
