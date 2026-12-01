@@ -2068,9 +2068,9 @@
       "commonMistake": "استفاده از ۸۰ به جای ۷۰ در مخرج، چون ۱۰ مورد خارج از جامعهٔ هدف‌اند.",
       "optionFeedback": [
         "",
-        "نسبت معتبر ۱۴/۷۰ برابر ۲۰٪ است؛ برآورد ۱۸۰ نیست.",
-        "این گزینه از نسبت نادرست ۱۴/۸۰ (شامل موارد خارج از جامعه) به دست می‌آید.",
-        "۲۰٪ از ۱۲۰۰ برابر ۲۴۰ است، نه ۲۸۰."
+        "نسبت معتبر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/70=20%</span> است؛ برآورد ۱۸۰ نیست.",
+        "این گزینه از نسبت نادرست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14/80</span> (شامل موارد خارج از جامعه) به دست می‌آید.",
+        "۲۰٪ از ۱۲۰۰ برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20%×1200=240</span> است، نه ۲۸۰."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6,
