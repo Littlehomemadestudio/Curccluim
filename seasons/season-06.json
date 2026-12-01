@@ -8,7 +8,7 @@
     140
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
-  "totalQuestions": 43,
+  "totalQuestions": 51,
   "examInspiredQuestions": 43,
   "examSources": [
     {
@@ -17,7 +17,7 @@
       "year": null,
       "url": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch6/",
       "questionRef": "۲۰ ویدیوی حل نمونه‌سؤال؛ مباحث اصل شمارش، جایگشت و ترکیب",
-      "adaptationNote": "فهرست موضوعات و قالب چهارگزینه‌ای بررسی شد؛ محتوای ویدیوهای قفل‌شده بازتولید نشده و سؤال‌ها/راه‌حل‌های این بانک مستقل‌اند. q036–q043 are independently authored; the locked video questions were not inspected item-by-item.",
+      "adaptationNote": "صفحهٔ عمومی پوشش موضوعی و قالب نمونه‌سؤال را تأیید می‌کند؛ متن کامل سؤال‌های ویدیوها در این اجرا در دسترس نبود. سؤال‌های تازه از مفاهیم کتاب و سبک امتحانی به‌طور مستقل طراحی شده‌اند و از متنِ ندیده اقتباس ادعا نمی‌شود.",
       "questionIds": [
         "q2-season-06-001",
         "q2-season-06-002",
@@ -61,7 +61,15 @@
         "q2-season-06-040",
         "q2-season-06-041",
         "q2-season-06-042",
-        "q2-season-06-043"
+        "q2-season-06-043",
+        "q2-season-06-044",
+        "q2-season-06-045",
+        "q2-season-06-046",
+        "q2-season-06-047",
+        "q2-season-06-048",
+        "q2-season-06-049",
+        "q2-season-06-050",
+        "q2-season-06-051"
       ]
     },
     {
@@ -70,7 +78,7 @@
       "year": null,
       "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
       "questionRef": "۱۲ نمونهٔ چهارگزینه‌ای تولیدشده با هوش مصنوعی؛ برخی صورت‌ها و حل‌ها قابل مشاهده",
-      "adaptationNote": "این منبع امتحان واقعی نیست؛ فقط ایدهٔ صورت‌بندی و ترکیب قیود بررسی شد. سؤال‌ها و اعداد جدیدند. q038 and q042 are original items; this reference is AI-generated, not a formal exam.",
+      "adaptationNote": "منبع AI-generated است و آزمون واقعی مدرسه نیست؛ فقط موضوع/صورت‌بندی کلی قابل مشاهده استفاده شده. سؤال‌های ارجاع‌شده مستقل و با اعداد و مسیر حل تازه‌اند.",
       "questionIds": [
         "q2-season-06-003",
         "q2-season-06-006",
@@ -83,7 +91,10 @@
         "q2-season-06-028",
         "q2-season-06-032",
         "q2-season-06-038",
-        "q2-season-06-042"
+        "q2-season-06-042",
+        "q2-season-06-045",
+        "q2-season-06-048",
+        "q2-season-06-051"
       ]
     },
     {
@@ -92,7 +103,7 @@
       "year": 2024,
       "url": "https://www.youtube.com/watch?v=9KCKw__4HOM",
       "questionRef": "بخش فصل ۶ از 00:18؛ بخش فصل ۷ از 30:59؛ منتشرشده 2024-06-12",
-      "adaptationNote": "فقط ساختار مرور امتحانی و پوشش دو فصل به‌عنوان الهام استفاده شد؛ سؤال‌های ویدیو مستقیماً در دسترس نبودند و بازنویسی نشده‌اند. q036–q043 are original items aligned to chapter topics; the video items themselves were not transcribed.",
+      "adaptationNote": "صفحهٔ عمومی پوشش موضوعی و قالب نمونه‌سؤال را تأیید می‌کند؛ متن کامل سؤال‌های ویدیوها در این اجرا در دسترس نبود. سؤال‌های تازه از مفاهیم کتاب و سبک امتحانی به‌طور مستقل طراحی شده‌اند و از متنِ ندیده اقتباس ادعا نمی‌شود.",
       "questionIds": [
         "q2-season-06-001",
         "q2-season-06-002",
@@ -136,7 +147,15 @@
         "q2-season-06-040",
         "q2-season-06-041",
         "q2-season-06-042",
-        "q2-season-06-043"
+        "q2-season-06-043",
+        "q2-season-06-044",
+        "q2-season-06-045",
+        "q2-season-06-046",
+        "q2-season-06-047",
+        "q2-season-06-048",
+        "q2-season-06-049",
+        "q2-season-06-050",
+        "q2-season-06-051"
       ]
     },
     {
@@ -671,19 +690,19 @@
       ],
       "correctIndex": 1,
       "correctAnswer": "2",
-      "solution": "<p dir=\"rtl\">رأس اول ۳ انتخاب. رأس سوم هم‌رنگ اول: ۴ حالت؛ متفاوت: ۲ حالت؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×(4+2)=18</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">رأس سوم دو حالت نسبت به رأس اول دارد.</p>",
+      "solution": "<p dir=\"rtl\">رأس اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> انتخاب و رأس دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> انتخاب دارد. رأس سوم پس از رأس دوم دو انتخاب دارد: هم‌رنگ رأس اول یا رنگ سوم. اگر رأس سوم هم‌رنگ رأس اول باشد، رأس چهارم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> انتخاب دارد؛ اگر رنگ سوم باشد، رأس چهارم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> انتخاب. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×2×(2+1)=18</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">اول دو رأس متوالی را رنگ کن؛ ۳ انتخاب برای رأس اول و ۲ برای دوم.</p>",
       "hints": [
-        "<p dir=\"rtl\">رأس سوم دو حالت نسبت به رأس اول دارد.</p>",
-        "<p dir=\"rtl\">هم‌رنگ: ۴؛ متفاوت: ۲؛ سپس در ۳ ضرب.</p>"
+        "<p dir=\"rtl\">اول دو رأس متوالی را رنگ کن؛ ۳ انتخاب برای رأس اول و ۲ برای دوم.</p>",
+        "<p dir=\"rtl\">برای رأس سوم دو حالت داریم؛ به‌ترتیب، رأس چهارم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> انتخاب دارد. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×2×(2+1)=18</span>.</p>"
       ],
       "conceptExplanation": "اصل جمع و ضرب برای گزینه‌های جایگزین و مراحل مستقل.",
-      "commonMistake": "فرض استقلال کامل رأس‌ها.",
+      "commonMistake": "شمردن حالت‌های رأس سوم و چهارم بدون رعایت شرط هم‌رنگیِ رأس‌های مجاور.",
       "optionFeedback": [
-        "فرض استقلال کامل رأس‌ها.",
         "",
-        "فرض استقلال کامل رأس‌ها.",
-        "فرض استقلال کامل رأس‌ها."
+        "در شمارش، حالت‌های مجاز رأس سوم و چهارم درست تفکیک نشده‌اند.",
+        "در شمارش، حالت‌های مجاز رأس سوم و چهارم درست تفکیک نشده‌اند.",
+        "در شمارش، حالت‌های مجاز رأس سوم و چهارم درست تفکیک نشده‌اند."
       ],
       "estimatedSeconds": 85,
       "masteryWeight": 1.6,
@@ -1896,26 +1915,26 @@
       "questionType": "word-problem",
       "question": "<p dir=\"rtl\">با رقم‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,2,3,4,5,6}</span>، بدون تکرار، چند عدد چهاررقمی می‌توان ساخت که هم بر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> بخش‌پذیر و هم بزرگ‌تر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3000</span> باشد؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">100</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">140</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">80</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">160</span>"
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">عدد باید به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ختم شود.</p><p dir=\"rtl\">اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> باشد: هزارگان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,5,6</span>، سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انتخاب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×5×4=60</span>. اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> باشد: هزارگان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,6</span>، سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> انتخاب: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×5×4=40</span>. جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60+40=100</span>.</p>",
+      "solution": "<p dir=\"rtl\">عدد باید به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ختم شود. اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> باشد، هزارگان از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,4,5,6}</span> چهار انتخاب و دو رقم میانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> انتخاب دارند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×5×4=80</span>. اگر یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> باشد، هزارگان از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,4,6}</span> سه انتخاب و دو رقم میانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4</span> انتخاب دارند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×5×4=60</span>. جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">80+60=140</span>.</p>",
       "conceptHint": "<p dir=\"rtl\">برای بخش‌پذیری بر ۵، فقط یکان را بررسی کن.</p>",
       "hints": [
         "<p dir=\"rtl\">برای بخش‌پذیری بر ۵، فقط یکان را بررسی کن.</p>",
-        "<p dir=\"rtl\">دو حالت یکان ۰ و ۵ را جدا بشمار؛ در هر حالت هزارگان باید شرط بزرگ‌تر از ۳۰۰۰ را داشته باشد.</p>"
+        "<p dir=\"rtl\">دو حالت یکان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> را جدا بشمار؛ در هر حالت هزارگان باید بزرگ‌تر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3000</span> باشد.</p>"
       ],
       "conceptExplanation": "اصل ضرب و اصل جمع برای شمارش حالت‌های مستقل، جایگزین و وابسته.",
-      "commonMistake": "نادیده گرفتن شرط هزارگان یا شمارش صفر در جایگاه نخست.",
+      "commonMistake": "محدود کردن هزارگان به ۴،۵،۶ در حالت یکان صفر یا حذف هزارگان ۳ در حالت یکان ۵.",
       "optionFeedback": [
         "",
-        "شرط هزارگان را بیش از حد محدود کرده است.",
+        "مجموع حالت‌ها را بیش از مقدار واقعی محدود کرده‌ای.",
         "حالت یکان ۵ یا بخشی از انتخاب‌های باقی‌مانده را جا انداخته.",
-        "به جای جمع دو حالت، ضرب کرده است."
+        "به جای جمع دو حالت، حاصل را بیش از مقدار واقعی شمرده‌ای."
       ],
       "estimatedSeconds": 60,
       "masteryWeight": 1.3,
@@ -2263,6 +2282,398 @@
       "examSourceIds": [
         "ch6-aligebra-sample",
         "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-044",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 122,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "alternating-letter-digit-code",
+      "fingerprint": "s6-original-044",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">یک رمز سه‌نویسه‌ای یا الگوی حرف–رقم–حرف دارد یا رقم–حرف–رقم. از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> حرف و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> رقم استفاده می‌کنیم و تکرار مجاز است. چند رمز می‌توان ساخت؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">72</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">96</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو الگوی جایگزین داریم. حرف–رقم–حرف: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×3×4=48</span>؛ رقم–حرف–رقم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×4×3=36</span>؛ با اصل جمع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48+36=84</span> رمز.</p>",
+      "conceptHint": "<p dir=\"rtl\">هر الگو را جدا بشمار؛ داخل یک الگو، انتخاب‌ها پشت سر هم‌اند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر الگو را جدا بشمار؛ داخل یک الگو، انتخاب‌ها پشت سر هم‌اند.</p>",
+        "<p dir=\"rtl\">حرف–رقم–حرف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×3×4</span> و رقم–حرف–رقم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×4×3</span>؛ دو نتیجه را جمع کن.</p>"
+      ],
+      "conceptExplanation": "اصل ضرب برای جایگاه‌های مستقل و اصل جمع برای دو الگوی جدا.",
+      "commonMistake": "فقط یکی از دو الگو را شمردن یا ضرب‌کردن دو مسیر جایگزین.",
+      "optionFeedback": [
+        "",
+        "الگوی رقم–حرف–رقم را با تعداد انتخاب‌های نادرست شمرده‌ای.",
+        "در دو الگو یک جایگاه را بیش از حد شمرده‌ای.",
+        "فقط الگوی حرف–رقم–حرف را شمرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-045",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        119,
+        126
+      ],
+      "bookPage": 124,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "reverse-four-part-code-letter-count",
+      "fingerprint": "s6-original-045",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">شناسه‌ای چهار بخش دارد: رقم اول از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,2,3,4,5}</span>، سپس دو حرف از الفبایی با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> حرف (تکرار مجاز)، و در پایان یک رقم از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,1,2,3,4,5}</span> که با رقم اول متفاوت است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">400</span> شناسهٔ ممکن وجود داشته باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> چند است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">رقم اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> انتخاب دارد و رقم آخر به دلیل متفاوت بودن از رقم اول نیز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> انتخاب. دو حرف مستقل با تکرار مجاز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m×m</span> حالت دارند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25m²=400</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m²=16</span>، بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=4</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا تعداد حالت دو رقم را پیدا کن؛ دو حرف اجازهٔ تکرار دارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا تعداد حالت دو رقم را پیدا کن؛ دو حرف اجازهٔ تکرار دارند.</p>",
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">400</span>، عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×5</span> مربوط به دو رقم را جدا کن؛ باقی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m²=16</span> است.</p>"
+      ],
+      "conceptExplanation": "اصل ضرب برای چهار جایگاه؛ در دو حرف تکرار مجاز است، ولی رقم آخر با اول متفاوت.",
+      "commonMistake": "اشتباه گرفتن تکرار مجازِ حروف با شرط عدم تکرارِ دو رقم.",
+      "optionFeedback": [
+        "اگر m=3 باشد، تعداد شناسه‌ها ۲۲۵ می‌شود، نه ۴۰۰.",
+        "",
+        "اگر m=5 باشد، تعداد شناسه‌ها ۶۲۵ می‌شود.",
+        "اگر m=6 باشد، تعداد شناسه‌ها ۹۰۰ می‌شود."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-046",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 129,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "arrange-four-of-nine-distinct",
+      "fingerprint": "s6-original-046",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> شیء متمایز، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> شیء را انتخاب و در یک ردیف مرتب می‌کنیم. تعداد چیدمان‌ها کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3024</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2016</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">504</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1260</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون ترتیب مهم است، جایگشت می‌گیریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9×8×7×6=3024</span> چیدمان.</p>",
+      "conceptHint": "<p dir=\"rtl\">در چیدمان، جایگاه‌ها با هم فرق دارند؛ انتخاب‌ها پشت سر هم و بدون تکرارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">در چیدمان، جایگاه‌ها با هم فرق دارند؛ انتخاب‌ها پشت سر هم و بدون تکرارند.</p>",
+        "<p dir=\"rtl\">برای چهار جایگاه، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>، سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> انتخاب ضرب می‌شوند.</p>"
+      ],
+      "conceptExplanation": "جایگشت: انتخاب مرتب بدون تکرار.",
+      "commonMistake": "استفاده از ترکیب به‌جای جایگشت در چیدمان.",
+      "optionFeedback": [
+        "",
+        "این مقدار در یکی از جایگاه‌ها تعداد انتخاب‌های باقی‌مانده را اشتباه گرفته.",
+        "این شمارش فقط سه جایگاه را پر می‌کند، نه چهار.",
+        "یک حاصل‌ضرب ناقص از انتخاب‌هاست؛ چهار جایگاه باید مرتب پر شوند."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-047",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 130,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "compare-adjacent-vs-before-five",
+      "fingerprint": "s6-original-047",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">پنج شیء متمایز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C,D,E</span> را می‌چینیم. تعداد چیدمان‌هایی که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> کنار هم‌اند، با تعداد چیدمان‌هایی که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> قبل از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> است مقایسه می‌شود. اختلاف دو تعداد چند است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کنار هم: بلوک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AB</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">BA</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> ترتیب بقیه، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×4!=48</span>. شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> قبل از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> نیمی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!</span> است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span>. اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60−48=12</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو شرط متفاوت‌اند: «کنار هم» با «قبل از» یکی نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو شرط متفاوت‌اند: «کنار هم» با «قبل از» یکی نیست.</p>",
+        "<p dir=\"rtl\">حالت کنارهم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×4!</span> و حالت A قبل B <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5!/2</span>؛ اختلاف را حساب کن.</p>"
+      ],
+      "conceptExplanation": "جایگشت و تفاوتِ شرط مجاورت با شرط تقدم.",
+      "commonMistake": "تعداد حالت‌های کنارهم را با تعداد حالت‌های A قبل B یکی گرفتن.",
+      "optionFeedback": [
+        "",
+        "تعداد چیدمان‌های مجاور را بیش از مقدار واقعی کم کرده‌ای.",
+        "حالت مجاور را بدون ترتیب داخلیِ دو شیء شمرده‌ای.",
+        "مقدار حالت مجاور را به جای اختلاف انتخاب کرده‌ای."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-048",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        132
+      ],
+      "bookPage": 131,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "six-objects-ends-and-precedence",
+      "fingerprint": "s6-original-048",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">شش شیء متمایز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C,D,E,F</span> در یک ردیف چیده می‌شوند. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> باید دو انتهای ردیف باشند (هر ترتیبی)، و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> قبل از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D</span> قرار گیرد. چند چیدمان مجاز است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">دو ترتیب برای دو انتها داریم. چهار شیء باقیمانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> چیدمان دارند؛ شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> قبل از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D</span> نصفشان را می‌گیرد: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×(4!/2)=24</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو انتها را اول پر کن؛ چهار شیء دیگر داخل می‌مانند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو انتها را اول پر کن؛ چهار شیء دیگر داخل می‌مانند.</p>",
+        "<p dir=\"rtl\">برای چهار شیء باقیمانده، شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C<D</span> نیمی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> چیدمان‌هاست؛ سپس در دو ترتیبِ انتها ضرب کن.</p>"
+      ],
+      "conceptExplanation": "جایگشت با جایگاه‌های ثابت و شرط تقدم.",
+      "commonMistake": "فراموش‌کردن دو ترتیبِ انتها یا شرط نصف شدن چیدمان‌های C و D.",
+      "optionFeedback": [
+        "",
+        "اگر شرط C قبل D را حذف کنی، 48 می‌شود.",
+        "فقط سه شیء باقی را مرتب کرده‌ای و یک شیء را جا انداخته‌ای.",
+        "همهٔ چیدمان‌ها را بدون اعمال محدودیت‌ها شمرده‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-1xai-ai"
+      ]
+    },
+    {
+      "id": "q2-season-06-049",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 137,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "committee-complement-bijection-10-3",
+      "fingerprint": "s6-original-049",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> عضو، کمیتهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> نفره انتخاب می‌شود. تعداد کمیته‌ها با تعداد گروه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> نفره‌ای که از همین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> نفر بیرون کمیته می‌مانند برابر است. دلیل درست کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\">هر کمیتهٔ ۳ نفره یک مکمل ۷ نفرهٔ یکتا دارد و هر مکمل هم یک کمیتهٔ یکتا می‌سازد.</p>",
+        "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3!</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7!</span> برابرند.</p>",
+        "<p dir=\"rtl\">چون در هر دو گروه همهٔ ۱۰ نفر حضور دارند.</p>",
+        "<p dir=\"rtl\">ترتیب انتخاب در هر دو حالت مهم است.</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">هر انتخاب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> نفره دقیقاً یک مجموعهٔ مکملِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> نفره دارد؛ این تناظر یک‌به‌یک است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(10,3)=C(10,7)=120</span> در هر دو شمارش.</p>",
+      "conceptHint": "<p dir=\"rtl\">به اعضایی که انتخاب نشده‌اند توجه کن؛ آن‌ها یک گروه مشخص می‌سازند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به اعضایی که انتخاب نشده‌اند توجه کن؛ آن‌ها یک گروه مشخص می‌سازند.</p>",
+        "<p dir=\"rtl\">هر کمیتهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> نفره به یک گروه بیرونی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> نفره و برعکس وصل می‌شود؛ پس تعداد برابر است.</p>"
+      ],
+      "conceptExplanation": "تقارن ترکیب‌ها و تناظر انتخاب با مکمل.",
+      "commonMistake": "شمارش ترتیب اعضای گروه به‌جای شمارش مجموعهٔ انتخاب‌شده.",
+      "optionFeedback": [
+        "",
+        "تساوی ۳! و ۷! نادرست است؛ دلیل برابری، تناظر مکمل مجموعه‌هاست.",
+        "کمیته و گروه بیرونی مکمل‌اند؛ همهٔ ۱۰ نفر در هر دو حضور ندارند.",
+        "در انتخاب گروه، ترتیب اهمیت ندارد."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-050",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 138,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "committee-include-c-exactly-one-ab",
+      "fingerprint": "s6-original-050",
+      "difficulty": 4,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> دانش‌آموز دیگر، کمیتهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> نفره انتخاب می‌شود. کمیته باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> را داشته باشد و دقیقاً یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> را شامل شود. چند کمیته ممکن است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">42</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">63</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">عضو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C</span> ثابت است. یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> راه انتخاب می‌کنیم؛ دو عضو دیگر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> نفر با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,2)=21</span> راه. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×21=42</span> کمیته.</p>",
+      "conceptHint": "<p dir=\"rtl\">عضو C از قبل باید در کمیته باشد؛ برای A و B دو حالت داری.</p>",
+      "hints": [
+        "<p dir=\"rtl\">عضو C از قبل باید در کمیته باشد؛ برای A و B دو حالت داری.</p>",
+        "<p dir=\"rtl\">پس از انتخاب C و یکی از A/B، دو نفر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> نفر دیگر با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,2)</span> انتخاب می‌شوند.</p>"
+      ],
+      "conceptExplanation": "ترکیب با شرط عضویت و حذفِ ترتیب.",
+      "commonMistake": "انتخاب هر دو یا هیچ‌کدام از A و B را مجاز دانستن.",
+      "optionFeedback": [
+        "",
+        "به جای انتخاب دو عضو از ۷ نفر، سه عضو انتخاب کرده‌ای.",
+        "انتخاب C را ثابت کن و از A/B فقط یک نفر بردار.",
+        "تعداد حالت‌های انتخاب A/B را با انتخاب دو نفر از ۷ ضرب نکرده‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-mahboube-2024"
+      ]
+    },
+    {
+      "id": "q2-season-06-051",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        140
+      ],
+      "bookPage": 140,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "committee-five-three-groups-atleast-one",
+      "fingerprint": "s6-original-051",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">از سه گروه با اندازه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> نفر، کمیته‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> نفره انتخاب می‌شود که از هر گروه دست‌کم یک نفر داشته باشد. چند کمیتهٔ مجاز؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">590</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">589</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">610</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">580</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">کل کمیته‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(12,5)=792</span> است. کمیته‌های بدون گروه اول <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,5)=56</span>، بدون گروه دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,5)=126</span>، و بدون گروه سوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,5)=21</span> هستند. اشتراکِ حذفِ گروه اول و دوم یک کمیته دارد (<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,5)=1</span>) و بقیهٔ اشتراک‌ها صفرند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">792−56−126−21+1=590</span> کمیته.</p>",
+      "conceptHint": "<p dir=\"rtl\">از روش متمم استفاده کن: همهٔ کمیته‌ها منهای کمیته‌هایی که یک گروه را ندارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از روش متمم استفاده کن: همهٔ کمیته‌ها منهای کمیته‌هایی که یک گروه را ندارند.</p>",
+        "<p dir=\"rtl\">برای حذفِ حالت‌های بدون گروه‌ها، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(12,5)</span> را از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,5)</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,5)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(7,5)</span> کم کن؛ اشتراکِ بدون دو گروه فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span> حالت است.</p>"
+      ],
+      "conceptExplanation": "ترکیب و اصل حذف/شمول برای سه گروه.",
+      "commonMistake": "کم کردن حالت‌های فاقد گروه بدون افزودن دوبارهٔ اشتراک‌ها.",
+      "optionFeedback": [
+        "",
+        "حالتِ اشتراکِ فاقد گروه اول و دوم را یک بار اضافه نکرده‌ای.",
+        "فقط گروه‌های اول و دوم را حذف کرده‌ای؛ گروه سوم هم باید لحاظ شود.",
+        "حالت‌های حذف را بیش از حد کم کرده‌ای."
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch6-aligebra-sample",
+        "ch6-1xai-ai"
       ]
     }
   ],
