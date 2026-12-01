@@ -8,8 +8,8 @@
     93
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۷۰–۹۳.",
-  "totalQuestions": 35,
-  "examInspiredQuestions": 35,
+  "totalQuestions": 43,
+  "examInspiredQuestions": 43,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۴",
@@ -94,6 +94,34 @@
       "id": "ch4-mediafarsi",
       "questionIds": [
         "q2-season-04-035"
+      ]
+    },
+    {
+      "sourceName": "یاوران دانش / Dyavari — کنکور سراسری فصل ۴ ریاضی دهم تجربی",
+      "year": "۱۴۰۱–۱۴۰۲",
+      "url": "https://dyavari.com/questions/t10-riazi-f4-s-1/",
+      "questionRef": "۲۴ سؤال تستی از کنکورهای داخل و خارج، ۱۴۰۱–۱۴۰۲",
+      "adaptationNote": "الگوهای حل و سطح استدلال آزمون‌های فصل‌محور بررسی شد؛ سؤال‌ها، اعداد، داده‌ها و صورت‌بندی‌ها مستقل و تازه هستند.",
+      "id": "ch4-dyavari-national",
+      "questionIds": [
+        "q2-season-04-036",
+        "q2-season-04-037",
+        "q2-season-04-038",
+        "q2-season-04-040",
+        "q2-season-04-041",
+        "q2-season-04-042"
+      ]
+    },
+    {
+      "sourceName": "یاوران دانش / Dyavari — سؤال‌های گردآوری‌شده فصل ۴ ریاضی دهم",
+      "year": "۱۴۰۱–۱۴۰۲",
+      "url": "https://dyavari.com/questions/t10-riazi-f4-g-1/",
+      "questionRef": "۴۰ سؤال گردآوری‌شدهٔ فصل ۴",
+      "adaptationNote": "از سبک آزمون و تیپ‌های فصل الهام گرفته شد؛ صورت سؤال و مسیر حل جدید طراحی شده و از متن منبع کپی نشده است.",
+      "id": "ch4-dyavari-gathered",
+      "questionIds": [
+        "q2-season-04-039",
+        "q2-season-04-043"
       ]
     }
   ],
@@ -1777,6 +1805,390 @@
       "examSourceIds": [
         "ch4-mediafarsi"
       ]
+    },
+    {
+      "id": "q2-season-04-036",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        78
+      ],
+      "bookPage": 76,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "root-extraction-domain-filter",
+      "fingerprint": "s4-unique-036",
+      "difficulty": 3,
+      "questionType": "equation",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)^2=16</span> را حل کنید، اما فقط جواب‌هایی را بپذیرید که در دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,4]</span> قرار دارند. جواب نهایی کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ابتدا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x−3=±4</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=7</span> . از دامنهٔ داده‌شده فقط −۱ پذیرفته می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از دو طرف ریشهٔ دوم بگیر و دو جواب احتمالی را جدا به دست بیاور.</p>",
+        "<p dir=\"rtl\">جواب‌ها را با بازهٔ مجاز مقایسه کن؛ فقط یکی داخل آن است.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، حل و روابط ریشه‌ها را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این ریشه خارج از بازهٔ مجاز است.</p>",
+        "<p dir=\"rtl\">جایگذاری این مقدار در معادله تساوی را برقرار نمی‌کند.</p>",
+        "<p dir=\"rtl\">جایگذاری این مقدار در معادله تساوی را برقرار نمی‌کند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-037",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "روابط ریشه‌های معادله",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 75,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "known-root-coefficient-reconstruction",
+      "fingerprint": "s4-unique-037",
+      "difficulty": 3,
+      "questionType": "equation",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2+mx+6=0</span> یک ریشهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−2</span> دارد. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> و ریشهٔ دیگر کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=5</span>؛ ریشهٔ دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=−5</span>؛ ریشهٔ دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=5</span>؛ ریشهٔ دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=3</span>؛ ریشهٔ دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">جایگذاری ریشهٔ −۲ می‌دهد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4−2m+6=0</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=5</span> . با رابطهٔ مجموع ریشه‌ها، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">r_1+r_2=−5</span>؛ پس ریشهٔ دیگر −۳ است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا با جایگذاری ریشهٔ معلوم، مقدار m را پیدا کن.</p>",
+        "<p dir=\"rtl\">پس از یافتن m، از مجموع ریشه‌ها برای تعیین ریشهٔ دوم استفاده کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، روابط ریشه‌های معادله را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این مقدار m علامتِ جملهٔ خطی را نادرست می‌کند.</p>",
+        "<p dir=\"rtl\">علامت ریشهٔ دوم با مجموع ریشه‌ها سازگار نیست.</p>",
+        "<p dir=\"rtl\">این مقدار m با ریشهٔ معلوم سازگار نیست.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-038",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و تعداد ریشه‌ها",
+      "sourcePages": [
+        74,
+        77
+      ],
+      "bookPage": 76,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parameter-positive-roots-vieta-discriminant",
+      "fingerprint": "s4-unique-038",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2+mx+1=0</span> دقیقاً دو ریشهٔ حقیقیِ مثبت دارد. کدام شرط بر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m</span> لازم و کافی است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m&lt;−2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m&gt;2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m&lt;−2 یا m&gt;2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2&lt;m&lt;2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">حاصل‌ضرب ریشه‌ها ۱ است، پس ریشه‌ها هم‌علامت‌اند. برای مثبت بودن هر دو، مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−m</span> باید مثبت باشد؛ همچنین دو ریشهٔ متمایز لازم است، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=m^2−4&gt;0</span> . ترکیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m&lt;0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m^2&gt;4</span> فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m&lt;−2</span> را می‌دهد.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای مثبت بودن هر دو ریشه، مجموعشان نیز باید مثبت باشد.</p>",
+        "<p dir=\"rtl\">دو ریشهٔ متمایز شرط ممیز مثبت دارد؛ شرط‌های مجموع و ممیز را با هم ترکیب کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، ممیز و تعداد ریشه‌ها را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این گزینه ریشه‌های متمایز دارد، اما مجموع آن‌ها منفی است؛ پس هر دو ریشه منفی‌اند.</p>",
+        "<p dir=\"rtl\">این گزینه حالت ریشه‌های منفی را هم شامل می‌شود و شرط مثبت بودن را از دست می‌دهد.</p>",
+        "<p dir=\"rtl\">در این بازه ممیز منفی است؛ ریشهٔ حقیقی وجود ندارد.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-039",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "کاربرد معادله درجه دوم",
+      "sourcePages": [
+        72,
+        73
+      ],
+      "bookPage": 72,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "square-cardboard-box-volume-model",
+      "fingerprint": "s4-unique-039",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">از مقوای مربع‌شکل، چهار مربعِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2 cm</span> در گوشه‌ها بریده و لبه‌ها تا می‌شوند تا جعبه‌ای با ارتفاع ۲ سانتی‌متر و قاعدهٔ مربع با ضلع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> ساخته شود. اگر حجم جعبه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">200 cm^3</span> باشد، ضلع مقوای اولیه چند سانتی‌متر بوده است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12 cm</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14 cm</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">20 cm</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24 cm</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">حجم برابر مساحت قاعده در ارتفاع است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x^2=200</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2=100</span> و چون طول مثبت است <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=10</span> . ضلع مقوای اولیه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+4=14 cm</span> خواهد بود.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">رابطهٔ حجم را بساز: مساحت قاعده در ارتفاع برابر ۲۰۰ است.</p>",
+        "<p dir=\"rtl\">ضلع قاعده را پیدا کن؛ چهار گوشهٔ ۲ سانتی‌متری، مجموعاً ۴ سانتی‌متر از ضلع مقوا کم می‌کنند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، کاربرد معادله درجه دوم را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این مقدار از ضلع قاعده به‌دست می‌آید، نه ضلع مقوای اولیه.</p>",
+        "",
+        "<p dir=\"rtl\">این گزینه برابر با دو برابر ضلع قاعده است، اما ضلع مقوا ۴ سانتی‌متر بیشتر است.</p>",
+        "<p dir=\"rtl\">این گزینه مقدار برش‌ها را دوباره اضافه کرده است.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-gathered"
+      ]
+    },
+    {
+      "id": "q2-season-04-040",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "مقایسهٔ سهمی‌ها",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 81,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "different-vertex-parabola-inequality",
+      "fingerprint": "s4-unique-040",
+      "difficulty": 4,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">دو سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2(x−1)^2+1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=(x+1)^2−3</span> داده شده‌اند. برای کدام xها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)&lt;g(x)</span> برقرار است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;1 یا x&gt;5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1≤x≤5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1&lt;x&lt;5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1&lt;x≤5</span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">اختلاف را ساده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)−g(x)=x^2−6x+5=(x−1)(x−5)</span> . این حاصل‌ضرب در فاصلهٔ بین دو ریشه منفی است؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1&lt;x&lt;5</span> .</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">عبارت اختلاف دو تابع را گسترش و ساده کن.</p>",
+        "<p dir=\"rtl\">اختلاف به حاصل‌ضرب دو عامل با ریشه‌های ۱ و ۵ تبدیل می‌شود؛ علامت آن را بین دو ریشه بررسی کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، مقایسهٔ سهمی‌ها را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این گزینه ناحیهٔ بیرونی را انتخاب می‌کند؛ در آنجا اختلاف مثبت است.</p>",
+        "<p dir=\"rtl\">این گزینه نقاط برابری را شامل می‌کند، درحالی‌که نامعادله strict است.</p>",
+        "",
+        "<p dir=\"rtl\">۵ نقطهٔ برابری است و نباید در نامعادلهٔ strict شامل شود.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-041",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "تعیین علامت عبارت گویا",
+      "sourcePages": [
+        83,
+        87
+      ],
+      "bookPage": 86,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "rational-double-root-isolated-zero",
+      "fingerprint": "s4-unique-041",
+      "difficulty": 3,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">((x−3)^2)/(x+1)≤0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1)∪{3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1]∪{3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,3]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">صورت یک مربع است و فقط در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=3</span> صفر می‌شود. برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;−1</span> مخرج منفی است، پس کسر منفی؛ در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=3</span> کسر صفر است. <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=−1</span> تعریف نشده، بنابراین جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1)∪{3}</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نقطهٔ ممنوعِ مخرج و صفرِ صورت را جدا روی محور علامت مشخص کن.</p>",
+        "<p dir=\"rtl\">کسر در سمت چپ نقطهٔ ممنوع منفی است و در ریشهٔ صورت صفر می‌شود؛ نقطهٔ ممنوع را حذف کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، تعیین علامت عبارت گویا را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">نقطهٔ ممنوع به دلیل صفر شدن مخرج نباید در جواب باشد.</p>",
+        "<p dir=\"rtl\">این گزینه صفرِ صورت را جا می‌اندازد.</p>",
+        "<p dir=\"rtl\">این بازه شامل نقاطی است که مخرج مثبت است و کسر مثبت می‌شود.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-042",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ قدرمطلق",
+      "sourcePages": [
+        83,
+        88
+      ],
+      "bookPage": 88,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "absolute-linear-right-side-positivity",
+      "fingerprint": "s4-unique-042",
+      "difficulty": 4,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|2x−3|&lt;x+1</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,4)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2/3,4)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2/3,4)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,4)</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">ابتدا لازم است <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+1&gt;0</span>، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;−1</span> . سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−(x+1)&lt;2x−3&lt;x+1</span>؛ از این دو نامعادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&gt;2/3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x&lt;4</span> به دست می‌آید. اشتراک، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2/3,4)</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">شرط لازمِ مثبت بودن سمت راست را فراموش نکن.</p>",
+        "<p dir=\"rtl\">دو نامعادلهٔ حاصل را حل و با شرط مثبت بودن سمت راست اشتراک بگیر.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، نامعادلهٔ قدرمطلق را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این گزینه نقطه‌ای را در نظر می‌گیرد که شرط نامعادله برقرار نیست.</p>",
+        "",
+        "<p dir=\"rtl\">در نقطهٔ مرزی دو طرف برابرند و چون علامت strict است، نقطه حذف می‌شود.</p>",
+        "<p dir=\"rtl\">این گزینه ورودی‌های منفیِ نامجاز را شامل می‌شود.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-043",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ ترکیبی",
+      "sourcePages": [
+        83,
+        89
+      ],
+      "bookPage": 89,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "absolute-quadratic-inequality-simplification",
+      "fingerprint": "s4-unique-043",
+      "difficulty": 4,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|x^2−4|&lt;5</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−3,3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−3)∪(3,+∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,1]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نامعادلهٔ قدرمطلق را به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5&lt;x^2−4&lt;5</span> تبدیل می‌کنیم. با افزودن ۴، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1&lt;x^2&lt;9</span> می‌شود. شرط چپ همیشه برقرار است چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2≥0</span>؛ شرط راست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3&lt;x&lt;3</span> را می‌دهد.</p>",
+      "conceptHint": "<p dir=\"rtl\">این سؤال را با بررسی شرط‌ها و انتخاب مسیر مناسب حل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا نامعادله را به صورت دو کران بنویس.</p>",
+        "<p dir=\"rtl\">پس از افزودن ۴، کران پایین خودکار برقرار است؛ فقط کران بالایی را حل کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در این مهارت، نامعادلهٔ ترکیبی را به صورت مرحله‌ای به کار می‌بری.</p>",
+      "commonMistake": "<p dir=\"rtl\">بی‌توجهی به شرط‌های مسئله، علامت‌ها یا محدودیت دامنه.</p>",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">دو سر باز هستند؛ در دو سر مقدار قدرمطلق برابر ۵ است و شرط strict برقرار نیست.</p>",
+        "<p dir=\"rtl\">این گزینه ناحیهٔ بیرونی را انتخاب می‌کند، جایی که مربع دست‌کم ۹ است.</p>",
+        "<p dir=\"rtl\">این گزینه بیش از حد محدود است و همهٔ ورودی‌های بین دو سر را حذف می‌کند.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-gathered"
+      ]
     }
   ],
   "auditSummary": {
@@ -1820,5 +2232,6 @@
     "correctIndexConsistency": true,
     "progressiveHints": true,
     "examSourceCoverage": true
-  }
+  },
+  "lastReviewedAt": "2026-12-01"
 }
