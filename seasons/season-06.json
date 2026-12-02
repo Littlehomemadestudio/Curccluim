@@ -9,7 +9,7 @@
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
   "totalQuestions": 59,
-  "examInspiredQuestions": 58,
+  "examInspiredQuestions": 57,
   "examSources": [
     {
       "id": "ch6-aligebra-sample",
@@ -165,21 +165,17 @@
       "url": "https://ww.ghadam.com/files/%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D8%B1%D8%B4%D8%AA%D9%87-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D9%88-%D8%AA%D8%AC%D8%B1%D8%A8%DB%8C-%D9%81%D8%B5%D9%84-6-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B4%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%AA%DB%8C%D8%B2%D9%87%D9%88%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1%DB%8C",
       "questionRef": "آزمون ورودی مدارس نمونه دولتی استان‌های مختلف، تیر ۱۳۹۵؛ صفحهٔ عمومی عنوان آزمون و فصل را نشان می‌دهد اما شمارهٔ سؤال/متن PDF در این اجرا بازیابی نشد.",
       "adaptationNote": "به‌عنوان منبع واقعیِ سبک آزمون جایگشت ثبت شد؛ چون متن فایل قابل بازیابی نبود، هیچ سؤال تازه‌ای به سؤال مشخصی از این آزمون نسبت داده نشده است.",
-      "questionIds": [
-        "q2-season-06-054",
-        "q2-season-06-055"
-      ]
+      "questionIds": []
     },
     {
       "id": "ch6-konkour-official-index",
       "sourceName": "کنکورهای رسمی سازمان سنجش — فصل ۶ ریاضی دهم (نمایهٔ سؤال‌ها در 1xAI)",
       "year": "۱۳۹۸، ۱۴۰۱، ۱۴۰۲، ۱۴۰۳، ۱۴۰۵",
       "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
-      "questionRef": "ریاضی ۱۴۰۵ سؤال‌های ۴ و ۳۸؛ ریاضی ۱۴۰۳ نوبت دوم سؤال ۳۷؛ ریاضی ۱۴۰۲ نوبت اول سؤال ۲۰؛ تجربی ۱۴۰۱ سؤال ۱۲۶؛ تجربی ۱۳۹۸ سؤال ۱۲۹.",
+      "questionRef": "ریاضی ۱۴۰۵ سؤال‌های ۴ و ۳۸؛ ریاضی ۱۴۰۳ نوبت دوم سؤال ۳۷؛ ریاضی ۱۴۰۲ نوبت اول سؤال ۲۰؛ تجربی ۱۳۹۸ سؤال ۱۲۹.",
       "adaptationNote": "فقط الگوی سنجشِ انتخاب مقید، چیدمان و شمارش زیرمجموعه‌ها استفاده شد؛ همهٔ زمینه‌ها، شرط‌ها، داده‌ها، گزینه‌ها و حل‌ها مستقل و تازه‌اند و هیچ متن یا گزینه‌ای کپی نشده است.",
       "questionIds": [
         "q2-season-06-054",
-        "q2-season-06-055",
         "q2-season-06-056",
         "q2-season-06-057",
         "q2-season-06-058",
@@ -2843,8 +2839,7 @@
       ],
       "estimatedSeconds": 65,
       "examSourceIds": [
-        "ch6-konkour-official-index",
-        "ch6-ghadam-1395"
+        "ch6-konkour-official-index"
       ],
       "correctAnswer": "1",
       "masteryWeight": 1.4
@@ -2860,43 +2855,40 @@
         130
       ],
       "bookPage": 130,
-      "family": "challenge",
-      "familyLabel": "چالشی",
-      "tier": 4,
-      "tierLabel": "خبره",
-      "template": "exactly-one-special-in-first-two-positions",
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "endpoint-order-symmetry-half-permutations",
       "fingerprint": "s6-original-055",
-      "difficulty": 4,
-      "questionType": "challenge",
-      "question": "<p dir=\"rtl\">شش کارت متمایز با نام‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C,D,E,F</span> داریم. آن‌ها را در یک ردیف می‌چینیم. چند چیدمان وجود دارد که در دو جایگاه نخست، دقیقاً یکی از کارت‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> قرار بگیرد؟</p>",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">هفت کارت متمایز با برچسب‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,2,3,4,5,6,7</span> را در یک ردیف می‌چینیم. چند چیدمان وجود دارد که برچسب کارتِ جایگاه نخست از برچسب کارتِ جایگاه آخر کوچک‌تر باشد؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">432</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">216</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">648</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2520</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1680</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5040</span>"
       ],
       "correctIndex": 0,
-      "solution": "<p dir=\"rtl\">برای دو جایگاه نخست باید یک کارت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> و یک کارت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D,E,F</span> انتخاب شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3</span> انتخاب. این دو کارت در دو جایگاه به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2!</span> ترتیب قرار می‌گیرند. چهار کارت باقی‌مانده نیز به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> روش چیده می‌شوند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3×2×4!=432</span> چیدمان داریم.</p>",
-      "conceptHint": "<p dir=\"rtl\">شرط فقط به دو جایگاه اول مربوط است؛ ابتدا ترکیب کارت‌های ویژه و عادی را برای همین دو جایگاه مشخص کن.</p>",
+      "solution": "<p dir=\"rtl\">کل چیدمان‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7!=5040</span> است. هر چیدمان را با چیدمانی جفت می‌کنیم که فقط جای کارت نخست و آخر در آن عوض شده باشد. در هر جفت، دقیقاً یکی از دو چیدمان شرط «نخست کوچک‌تر از آخر» را دارد؛ چون برچسب‌ها متمایزند، هیچ چیدمانی با خودش جفت نمی‌شود. پس نصف کل چیدمان‌ها مطلوب‌اند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5040/2=2520</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">به جای شمردن مستقیم، یک تناظر یک‌به‌یک بین چیدمان‌های مطلوب و نامطلوب پیدا کن.</p>",
       "hints": [
-        "<p dir=\"rtl\">برای دو جایگاه اول، یکی از سه کارت ویژه و یکی از سه کارت دیگر لازم است.</p>",
-        "<p dir=\"rtl\">پس از انتخاب دو کارت، ترتیب آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2!</span> حالت دارد و چهار کارت باقی‌مانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> حالت.</p>"
+        "<p dir=\"rtl\">در هر چیدمان، فقط جای کارت نخست و آخر را عوض کن؛ بقیهٔ کارت‌ها ثابت می‌مانند.</p>",
+        "<p dir=\"rtl\">این جابه‌جایی نامساوی را معکوس می‌کند؛ پس چیدمان‌ها به جفت‌های یکی‌مطلوب و یکی‌نامطلوب تقسیم می‌شوند.</p>"
       ],
-      "conceptExplanation": "<p dir=\"rtl\">در جایگشتِ مقید، جایگاه‌های دارای شرط را نخست می‌شماریم و سپس بقیهٔ اشیا را مرتب می‌کنیم.</p>",
-      "commonMistake": "<p dir=\"rtl\">فقط انتخاب دو کارت را شمردن و ترتیب آن‌ها یا چیدمان چهار کارت باقی‌مانده را فراموش کردن.</p>",
+      "conceptExplanation": "<p dir=\"rtl\">تقارنِ جابه‌جایی دو جایگاه، تعداد چیدمان‌های دارای ترتیب اول<آخر را نصف کل جایگشت‌ها می‌کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن همهٔ جایگشت‌ها به عنوان مطلوب یا فرض کردن اینکه فقط یک‌سوم آن‌ها شرط را دارند.</p>",
       "optionFeedback": [
         "",
-        "در این عدد ترتیب دو کارت اول یا چیدمان چهار کارت باقی‌مانده کامل لحاظ نشده است.",
-        "این مقدار بخشی از حالت‌های انتخاب کارت ویژه و عادی را حذف می‌کند.",
-        "این مقدار برخی انتخاب‌های نامجاز را نیز می‌شمارد."
+        "این مقدار یک‌سوم کل چیدمان‌هاست؛ تناظر جفتی نشان می‌دهد نصف آن‌ها مطلوب‌اند.",
+        "این مقدار دوسوم کل چیدمان‌هاست و با تقارن سازگار نیست.",
+        "این مقدار همهٔ جایگشت‌ها را می‌شمارد و شرط را نادیده می‌گیرد."
       ],
-      "estimatedSeconds": 85,
-      "examSourceIds": [
-        "ch6-konkour-official-index",
-        "ch6-ghadam-1395"
-      ],
+      "estimatedSeconds": 70,
+      "examSourceIds": [],
       "correctAnswer": "1",
-      "masteryWeight": 1.6
+      "masteryWeight": 1.4
     },
     {
       "id": "q2-season-06-056",
@@ -3057,31 +3049,31 @@
       "familyLabel": "چندمرحله‌ای",
       "tier": 4,
       "tierLabel": "خبره",
-      "template": "two-pair-constraints-variable-size",
+      "template": "variable-size-even-special-count",
       "fingerprint": "s6-original-059",
       "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">از مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{A,B,C,D,E,F,G,H}</span> زیرمجموعه‌ای با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> عضو انتخاب می‌شود. دقیقاً یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B</span> باید انتخاب شود و دست‌کم یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D</span> نیز باید در زیرمجموعه باشد. چند انتخاب ممکن است؟</p>",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> کارت متمایز، سه کارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> ویژه‌اند. زیرمجموعه‌ای با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> کارت انتخاب می‌شود. تعداد کارت‌های ویژهٔ انتخاب‌شده باید زوج باشد. چند انتخاب ممکن است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">50</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">70</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">73</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">48</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">148</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span>"
       ],
       "correctIndex": 0,
-      "solution": "<p dir=\"rtl\">برای شرطِ دقیقاً یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B</span>، دو انتخاب داریم. از شش عضو باقی‌مانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D,E,F,G,H</span> باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> عضو برگزینیم و دست‌کم یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D</span> را داشته باشیم. برای دو عضو: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,2)-C(4,2)=15-6=9</span>. برای سه عضو: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,3)-C(4,3)=20-4=16</span>. در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×(9+16)=50</span> انتخاب داریم.</p>",
-      "conceptHint": "<p dir=\"rtl\">شرط‌های دو جفت را جدا کن: ابتدا دقیقاً یکی از A و B، سپس اندازهٔ باقی‌مانده و شرط C یا D.</p>",
+      "solution": "<p dir=\"rtl\">تعداد کارت‌های ویژه می‌تواند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> باشد. برای زیرمجموعهٔ دوعضوی: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,2)+C(3,2)C(5,0)=10+3=13</span>. برای سه‌عضوی: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,3)+C(3,2)C(5,1)=10+15=25</span>. برای چهارعضوی: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,4)+C(3,2)C(5,2)=5+30=35</span>. جمع سه اندازه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13+25+35=73</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">تعداد کارت‌های ویژه باید زوج باشد؛ با سه کارت ویژه، فقط دو حالتِ صفر یا دو کارت ویژه ممکن است.</p>",
       "hints": [
-        "<p dir=\"rtl\">یکی از A و B را انتخاب کن؛ پس دو عضو دیگر برای زیرمجموعهٔ سه‌تایی و سه عضو دیگر برای چهارتایی لازم است.</p>",
-        "<p dir=\"rtl\">برای شرط «دست‌کم یکی از C,D»، از کل انتخاب‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> عضو از شش‌تایی، حالت‌های فاقد هر دو را کم کن.</p>"
+        "<p dir=\"rtl\">برای هر اندازهٔ کل، حالتِ صفر کارت ویژه و حالتِ دو کارت ویژه را جداگانه بشمار.</p>",
+        "<p dir=\"rtl\">برای k عضو، از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(5,k)</span> حالتِ بدون کارت ویژه و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(3,2)C(5,k-2)</span> حالتِ دارای دو کارت ویژه استفاده کن.</p>"
       ],
-      "conceptExplanation": "<p dir=\"rtl\">اصل جمع بین اندازه‌های مجاز و اصل ضرب بین انتخاب جفت ویژه و انتخاب اعضای باقی‌مانده به کار می‌روند؛ متمم، شرط «دست‌کم یکی» را ساده می‌کند.</p>",
-      "commonMistake": "<p dir=\"rtl\">شرط دقیقاً یکی از A و B را با دست‌کم یکی اشتباه گرفتن یا حالت‌های فاقد هر دو عضو C و D را کم نکردن.</p>",
+      "conceptExplanation": "<p dir=\"rtl\">ترکیب برای انتخاب بدون ترتیب به کار می‌رود؛ شمارش بر اساس اندازهٔ کل و تعداد اعضای ویژه، چند حالت مجزا می‌سازد.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن حالت‌های دارای یک یا سه کارت ویژه، یا فراموش کردن زیرمجموعه‌های بدون کارت ویژه.</p>",
       "optionFeedback": [
         "",
-        "این عدد شرطِ دست‌کم یکی از C و D را نادیده می‌گیرد.",
-        "این عدد فقط حالت‌های دارای دقیقاً یکی از C و D را می‌شمارد.",
-        "این عدد یکی از اندازه‌های مجاز زیرمجموعه را حذف می‌کند."
+        "این عدد فقط زیرمجموعه‌های دارای دقیقاً دو کارت ویژه را می‌شمارد و حالتِ صفر ویژه را حذف می‌کند.",
+        "این عدد حالت‌های با تعداد فرد کارت ویژه را نیز وارد می‌کند.",
+        "این عدد فقط انتخاب‌های سه‌عضوی را می‌شمارد."
       ],
       "estimatedSeconds": 100,
       "examSourceIds": [
@@ -3097,8 +3089,8 @@
     "tierDistribution": {
       "1": 2,
       "2": 4,
-      "3": 27,
-      "4": 26
+      "3": 28,
+      "4": 25
     },
     "lessonCoverage": {
       "ch6-l1": 19,
@@ -3116,21 +3108,21 @@
       "reverse": 8,
       "multi-step": 8,
       "comparison": 5,
-      "conceptual": 4,
+      "conceptual": 5,
       "application": 8,
-      "challenge": 10
+      "challenge": 9
     },
     "highTierCount": 53,
     "highTierPct": 89.83,
-    "tier4Count": 26,
-    "tier4Pct": 44.07,
+    "tier4Count": 25,
+    "tier4Pct": 42.37,
     "newQuestionsAdded": 8,
     "newQuestionTierDistribution": {
-      "3": 4,
-      "4": 4
+      "3": 5,
+      "4": 3
     },
     "newQuestionHighTierPct": 100,
-    "newQuestionTier4Pct": 50,
+    "newQuestionTier4Pct": 37.5,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -3144,15 +3136,21 @@
     "allMathLTR": true,
     "duplicateAudit": {
       "repositorySeasonFilesChecked": 7,
-      "repositoryQuestionsChecked": 403,
+      "repositoryQuestionsChecked": 411,
       "mathArenaBankQuestionsChecked": 732,
+      "newQuestionsChecked": 16,
       "exactIdCollisions": 0,
-      "fingerprintCollisions": 0
+      "fingerprintCollisions": 0,
+      "templateCollisions": 0,
+      "highestExistingTextSimilarity": 0.429,
+      "highestWithinNewTextSimilarity": 0.28,
+      "withinNewPairsAbove025": 1,
+      "preexistingDuplicateFingerprintKeysInCombinedCorpus": 211
     },
     "scopeNotes": [
-      "این فایل فقط فصل ۶ کتاب را پوشش می‌دهد؛ هیچ فصل دیگری تغییر نکرد.",
-      "در این اجرا ۸ سؤال تازه افزوده شد؛ ۴ سؤال سخت و ۴ سؤال خبره؛ پاسخ‌ها و گزینه‌های نادرست دوباره محاسبه شدند.",
-      "همهٔ هفت فایل فصل‌های مخزن و بانک فعلی MA برای شناسه و اثرانگشت بررسی شدند.",
+      "این فایل فقط فصل تعیین‌شده را پوشش می‌دهد؛ هیچ فایل فصل دیگری تغییر نکرد.",
+      "هشت سؤال تازه در این اجرا افزوده شد؛ همهٔ پاسخ‌ها و گزینه‌های نادرست بازبینی شدند.",
+      "هفت فایل فصل‌های مخزن و بانک ۷۳۲‌سؤالی فعلی MA از نظر شناسه، اثرانگشت، قالب و شباهت متن بررسی شدند.",
       "فرمول‌ها در span جداشدهٔ LTR و متن فارسی در بلوک RTL قرار دارد."
     ]
   },
