@@ -8,8 +8,8 @@
     93
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۷۰–۹۳.",
-  "totalQuestions": 51,
-  "examInspiredQuestions": 51,
+  "totalQuestions": 59,
+  "examInspiredQuestions": 59,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۴",
@@ -85,7 +85,10 @@
         "q2-season-04-034",
         "q2-season-04-044",
         "q2-season-04-045",
-        "q2-season-04-046"
+        "q2-season-04-046",
+        "q2-season-04-053",
+        "q2-season-04-056",
+        "q2-season-04-058"
       ]
     },
     {
@@ -115,7 +118,12 @@
         "q2-season-04-042",
         "q2-season-04-047",
         "q2-season-04-049",
-        "q2-season-04-050"
+        "q2-season-04-050",
+        "q2-season-04-052",
+        "q2-season-04-054",
+        "q2-season-04-055",
+        "q2-season-04-057",
+        "q2-season-04-059"
       ]
     },
     {
@@ -2581,6 +2589,390 @@
       "examSourceIds": [
         "ch4-dyavari-gathered"
       ]
+    },
+    {
+      "id": "q2-season-04-052",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parabola-line-intersections-reconstruct-coefficients",
+      "fingerprint": "s4-run3-parabola-line-intersections-vieta-reconstruct",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع درجه‌دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x^2+bx+c</span> و خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2x+1</span> در دو نقطه با طول مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> همدیگر را قطع می‌کنند. زوج مرتب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(b,c)</span> کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(b,c)=(-8,25)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(b,c)=(-8,23)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(b,c)=(8,25)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(b,c)=(-6,25)</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای نقاط تقاطع، دو ضابطه را برابر می‌گذاریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2+bx+c=2x+1</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2+(b-2)x+(c-1)=0</span> ریشه‌های ۶ و ۴ را دارد. مجموع ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10=2-b</span> و حاصل‌ضرب آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24=c-1</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=-8</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c=25</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">معادلهٔ نقاط تقاطع را از برابر قرار دادن دو ضابطه بساز و از مجموع و حاصل‌ضرب ریشه‌ها استفاده کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو ضابطه را برابر قرار بده تا یک معادلهٔ درجه‌دوم بر حسب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> به دست آید.</p>",
+        "<p dir=\"rtl\">ریشه‌ها ۶ و ۴ هستند؛ مجموعشان ۱۰ و حاصل‌ضربشان ۲۴ است. ضرایب را با روابط ویتا مقایسه کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">بازسازی ضرایب تابع درجه‌دوم از مختصات تقاطع با یک خط، با استفاده از روابط ویتا.</p>",
+      "commonMistake": "مقایسهٔ ضرایب را با علامت اشتباه انجام دادن یا ثابت‌های دو طرف را جابه‌جا نکردن.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c=23</span> باشد، حاصل‌ضرب ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c-1=22</span> می‌شود، نه ۲۴.</p>",
+        "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=8</span> باشد، مجموع ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2-b=-6</span> می‌شود، نه ۱۰.</p>",
+        "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=-6</span> باشد، مجموع ریشه‌ها ۸ می‌شود، نه ۱۰.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-053",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "three-side-river-fence-quadratic-area-maximum",
+      "fingerprint": "s4-run3-river-fence-area-vertex",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">کنار یک رودخانه، زمینی مستطیلی را فقط از سه طرف حصارکشی می‌کنیم؛ ضلع چهارم کنار رودخانه است و حصار نمی‌خواهد. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span> متر حصار داشته باشیم، بیشترین مساحت ممکن زمین چند مترمربع است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">200</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">180</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">400</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">160</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر عرض عمود بر رودخانه را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> و ضلع موازی رودخانه را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y</span> بگیریم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x+y=40</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=40-2x</span> است. مساحت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A=x(40-2x)=-2(x-10)^2+200</span> می‌شود. چون سهمی رو به پایین است، بیشینه در رأس و در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=10</span> رخ می‌دهد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=20</span> و مساحت بیشینه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">200</span> مترمربع است.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو ضلع عرض و یک ضلع طول حصار دارند؛ ابتدا قید طول حصار را بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اگر عرض را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> بگیری، طول مستطیل برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40-2x</span> می‌شود.</p>",
+        "<p dir=\"rtl\">مساحت را به صورت سهمی بنویس و با کامل کردن مربع، مقدار رأس را پیدا کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">مدل‌سازی مساحت با تابع درجه‌دوم و تعیین بیشینه از رأس سهمی.</p>",
+      "commonMistake": "برای طول، ۴۰−x نوشتن و فراموش کردن اینکه دو ضلع عرض حصارکشی می‌شوند.",
+      "optionFeedback": [
+        "",
+        "این مقدار از جای‌گذاری یک عرض نامناسب به دست می‌آید؛ رأس سهمی را بررسی کن.",
+        "در این مدل باید دو عرض از ۴۰ کم شوند؛ ۴۰۰ حاصل حذف یکی از آن‌هاست.",
+        "مقدار رأس سهمی ۲۰۰ است؛ ۱۶۰ بیشینه نیست."
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-054",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-formula",
+      "skillName": "مربع کامل و فرمول کلی",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-formula-negative-leading-coefficient-discriminant-error",
+      "fingerprint": "s4-run3-negative-leading-coefficient-discriminant",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموز برای حل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-2x^2+5x+3=0</span> در محاسبهٔ ممیّز، ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2</span> را به‌اشتباه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> گرفته است. مجموعهٔ ریشه‌های درست کدام است؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-1/2,3}</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-3,1/2}</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1/2,3}</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-3,-1/2}</span></p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ضرایب درست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=-2</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">b=5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c=3</span> هستند؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=b^2-4ac=25-4(-2)(3)=49</span> است. از فرمول کلی، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=(-5±7)/(-4)</span> و در نتیجه ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1/2</span> هستند.</p>",
+      "conceptHint": "<p dir=\"rtl\">علامت ضریب جملهٔ درجه‌دوم را هنگام جای‌گذاری در ممیّز حفظ کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">در فرمول ممیّز، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> همان ضریبِ علامت‌دارِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2</span> است.</p>",
+        "<p dir=\"rtl\">ممیّز را با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=-2</span> حساب کن؛ سپس هر دو حالت علامت ± را در فرمول کلی جای‌گذاری کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">تشخیص خطای علامت در ضریب درجه‌دوم و اثر آن بر ممیّز و ریشه‌ها.</p>",
+      "commonMistake": "استفاده از قدرمطلق ضریب درجه‌دوم به جای ضریب علامت‌دار آن.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">در این گزینه، علامت ضریب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> در محاسبهٔ ریشه‌ها نادرست اعمال شده است.</p>",
+        "<p dir=\"rtl\">ریشهٔ منفی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-5-7)/(-4)</span> به دست می‌آید؛ این گزینه آن را مثبت گرفته است.</p>",
+        "<p dir=\"rtl\">یکی از ریشه‌ها مثبت است؛ هر دو ریشه نمی‌توانند منفی باشند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-055",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و علامت ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parabola-line-tangency-parameter-discriminant",
+      "fingerprint": "s4-run3-parabola-line-tangent-parameter",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">خط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=2x+k</span> با سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x^2-4x+1</span> دقیقاً در یک نقطه مشترک است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-9</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای نقاط مشترک داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-4x+1=2x+k</span>، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-6x+(1-k)=0</span>. یک نقطهٔ مشترک یعنی معادلهٔ درجه‌دوم ریشهٔ مضاعف دارد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Δ=(-6)^2-4(1)(1-k)=32+4k=0</span> و بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k=-8</span> است. در این حالت معادله <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-3)^2=0</span> می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">«دقیقاً یک نقطهٔ مشترک» برای خط و سهمی یعنی معادلهٔ تقاطع یک ریشهٔ مضاعف دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو ضابطه را برابر قرار بده تا معادلهٔ نقاط تقاطع را بسازی.</p>",
+        "<p dir=\"rtl\">برای ریشهٔ مضاعف، ممیّز باید صفر باشد؛ آن را بر حسب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k</span> بنویس.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">ارتباط مماس بودن خط با سهمی و صفر شدن ممیّز معادلهٔ تقاطع.</p>",
+      "commonMistake": "یک نقطهٔ مشترک را با نداشتن ریشهٔ حقیقی اشتباه گرفتن یا ممیّز را مثبت فرض کردن.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این مقدار ممیّز مثبت می‌دهد و دو نقطهٔ تقاطع ایجاد می‌کند.</p>",
+        "<p dir=\"rtl\">این مقدار نیز ممیّز را صفر نمی‌کند.</p>",
+        "<p dir=\"rtl\">این مقدار ممیّز منفی می‌دهد؛ خط و سهمی نقطهٔ مشترک حقیقی ندارند.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-056",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "common-binomial-factor-both-sides-zero-product",
+      "fingerprint": "s4-run3-common-binomial-factor-equation",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x(x-4)=3(x-4)</span> را حل کنید. مجموعهٔ جواب کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3,4}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-3,4}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{4}</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">همهٔ جمله‌ها را به یک طرف می‌بریم و عامل مشترک را خارج می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x(x-4)-3(x-4)=0</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-4)(x-3)=0</span> و از ویژگی حاصل‌ضرب صفر، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=3</span> به دست می‌آید.</p>",
+      "conceptHint": "<p dir=\"rtl\">عبارت مشترک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x-4</span> در هر دو طرف معادله وجود دارد؛ آن را پس از انتقال طرفین عامل بگیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا همهٔ جمله‌ها را به یک طرف منتقل کن.</p>",
+        "<p dir=\"rtl\">عامل مشترک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x-4</span> را خارج کن و از ویژگی حاصل‌ضرب صفر استفاده کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">حل معادلهٔ درجه‌دوم با خارج کردن عامل مشترک و به‌کارگیری ویژگی حاصل‌ضرب صفر.</p>",
+      "commonMistake": "تقسیم دو طرف بر عامل مشترک و حذف یکی از ریشه‌ها.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">ریشهٔ اول باید از عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x-4</span> برابر ۴ باشد؛ علامت ریشهٔ دیگر نادرست است.</p>",
+        "<p dir=\"rtl\">با تقسیم بر عامل مشترک، ریشهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4</span> حذف می‌شود.</p>",
+        "<p dir=\"rtl\">این فقط یکی از دو ریشه است؛ عامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x-3</span> نیز باید صفر شود.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-057",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "absolute-distance-nearer-to-point-midpoint-inequality",
+      "fingerprint": "s4-run3-absolute-distance-midpoint",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">روی محور اعداد، کدام بازه تمام نقطه‌هایی را دربر می‌گیرد که فاصله‌شان از ۱ کمتر از فاصله‌شان از ۳- است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-1,∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R\\{-1}</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دو طرف نامعادله فاصله‌های x از عددهای ۱ و ۳- هستند و نامنفی‌اند؛ پس می‌توان آن‌ها را به توان دو رساند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-1)^2<(x+3)^2</span>. با بسط و ساده‌سازی، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-2x+1<6x+9</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>-1</span> به دست می‌آید.</p>",
+      "conceptHint": "<p dir=\"rtl\">این نامعادله می‌گوید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> به کدام‌یک از دو عدد ۱ و ۳- نزدیک‌تر است؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر دو قدرمطلق فاصله‌اند و نامنفی هستند؛ می‌توان دو طرف را مربع کرد.</p>",
+        "<p dir=\"rtl\">پس از بسط مربع‌ها، جمله‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2</span> حذف می‌شوند و یک نامعادلهٔ خطی می‌ماند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">تبدیل مقایسهٔ دو فاصله به نامعادلهٔ خطی و تعیین نقطهٔ میانی.</p>",
+      "commonMistake": "برابر دانستن فاصله‌ها در نقطهٔ میانی و انتخاب بازهٔ سمت نادرست.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این بازه شامل نقاطی است که به ۳- نزدیک‌ترند، نه به ۱.</p>",
+        "",
+        "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> به علت نامساوی strict پذیرفته نمی‌شود.</p>",
+        "<p dir=\"rtl\">نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> تنها نقطهٔ مرزی است که باید حذف شود؛ سایر نقاط مجازند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-04-058",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-roots-ratio-and-sum-reconstruct-equation",
+      "fingerprint": "s4-run3-roots-ratio-sum-vieta",
+      "difficulty": 3,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">دو ریشهٔ حقیقی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">β</span> یک معادلهٔ درجه‌دوم یکه‌اند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α=2β</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α+β=9</span> است. معادله کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-9x+18=0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2+9x+18=0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-18x+9=0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-9x-18=0</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α=2β</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α+β=9</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3β=9</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">β=3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α=6</span> است. حاصل‌ضرب ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span> و مجموع آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> است؛ بنابراین معادلهٔ یکه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-9x+18=0</span> خواهد بود.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا نسبت دو ریشه را با استفاده از مجموع آن‌ها به عدد تبدیل کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">به جای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">α</span>، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2β</span> را در رابطهٔ مجموع قرار بده.</p>",
+        "<p dir=\"rtl\">پس از یافتن دو ریشه، مجموع و حاصل‌ضرب آن‌ها را در رابطهٔ ویتا به کار ببر.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">بازسازی معادلهٔ یکه از نسبت و مجموع ریشه‌ها با روابط ویتا.</p>",
+      "commonMistake": "اشتباه گرفتن نسبت دو ریشه یا علامت جملهٔ x در معادلهٔ یکه.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">علامت مجموع ریشه‌ها در معادلهٔ یکه منفی است، نه مثبت.</p>",
+        "<p dir=\"rtl\">ضریب x باید منفیِ مجموع ریشه‌ها باشد و ثابت حاصل‌ضرب آن‌هاست.</p>",
+        "<p dir=\"rtl\">حاصل‌ضرب دو ریشهٔ مثبت، مثبت است؛ ثابت منفی نمی‌شود.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-dyavari-mock"
+      ]
+    },
+    {
+      "id": "q2-season-04-059",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 89,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "intersection-of-two-quadratic-sign-conditions-single-endpoint",
+      "fingerprint": "s4-run3-two-quadratic-inequality-intersection",
+      "difficulty": 4,
+      "questionType": "inequality",
+      "question": "<p dir=\"rtl\">مقدار x باید هم‌زمان دو شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-5x+6≤0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2-4x+3≥0</span> را برقرار کند. کدام مجموعه همهٔ چنین xهایی را نشان می‌دهد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">∅</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نامعادلهٔ اول به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-2)(x-3)≤0</span> است و جواب آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,3]</span> می‌شود. نامعادلهٔ دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-1)(x-3)≥0</span> است و جواب آن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,1]∪[3,∞)</span> است. اشتراک این دو مجموعه فقط نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر نامعادله جداگانه ریشه‌ها و علامت عبارت را بررسی کن؛ سپس دو مجموعه را اشتراک بگیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نامعادلهٔ اول بین دو ریشهٔ ۲ و ۳ برقرار است.</p>",
+        "<p dir=\"rtl\">نامعادلهٔ دوم بیرون بازهٔ بین ریشه‌های ۱ و ۳ برقرار است؛ فقط بخش مشترک را نگه دار.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">ترکیب دو جدول علامت درجه‌دوم و تشخیص اشتراک دقیق مجموعه‌های جواب.</p>",
+      "commonMistake": "گرفتن اجتماع به جای اشتراک یا حذف اشتباه نقطهٔ مرزی مشترک.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">این بازه جواب نامعادلهٔ اول است، اما همهٔ آن جواب نامعادلهٔ دوم نیست.</p>",
+        "<p dir=\"rtl\">نقطهٔ ۳ به دلیل علامت مساوی در هر دو نامعادله پذیرفته می‌شود.</p>",
+        "<p dir=\"rtl\">نقطهٔ ۳ هر دو نامعادله را برقرار می‌کند؛ جواب تهی نیست.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-dyavari-national"
+      ]
     }
   ],
   "auditSummary": {
@@ -2630,5 +3022,5 @@
     "formulaIsolationAudit": true,
     "allMathLTR": true
   },
-  "lastReviewedAt": "2026-12-01"
+  "lastReviewedAt": "2026-12-02"
 }
