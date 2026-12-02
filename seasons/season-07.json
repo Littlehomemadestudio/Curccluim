@@ -2361,7 +2361,7 @@
       "fingerprint": "s7-original-045",
       "difficulty": 4,
       "questionType": "challenge",
-      "question": "<p dir=\"rtl\">یک سکهٔ سالم را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> بار می‌اندازیم. احتمال اینکه در هیچ دو پرتابِ پیاپی، هر دو رو نیایند، کدام است؟</p>",
+      "question": "<p dir=\"rtl\">چهار چراغ مستقل در یک ردیف قرار دارند. هر چراغ با احتمال برابر روشن یا خاموش می‌شود. احتمال اینکه هیچ دو چراغ مجاور هم‌زمان روشن نباشند، کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/8</span>",
@@ -2369,19 +2369,19 @@
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/16</span>"
       ],
       "correctIndex": 0,
-      "solution": "<p dir=\"rtl\">کل رشته‌های ممکن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^4=16</span> است. اگر پرتاب نخست پشت باشد، سه پرتاب بعدی باید رشته‌ای بدون دو روی پیاپی بسازند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> رشتهٔ مجاز دارند. اگر پرتاب نخست رو باشد، پرتاب دوم باید پشت باشد و برای دو پرتاب آخر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> رشتهٔ مجاز می‌ماند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+3=8</span> رشته مطلوب‌اند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=8/16=1/2</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">فضای نمونهٔ چهار پرتاب را هم‌شانس بگیر و بر اساس نتیجهٔ پرتاب نخست حالت‌بندی کن.</p>",
+      "solution": "<p dir=\"rtl\">کل الگوهای روشن/خاموش <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^4=16</span> است. اگر چراغ نخست خاموش باشد، سه چراغ بعدی باید الگویی بدون دو روشنِ پیاپی بسازند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> الگوی مجاز دارند. اگر چراغ نخست روشن باشد، چراغ دوم باید خاموش باشد و برای دو چراغ آخر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> الگوی مجاز می‌ماند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+3=8</span> الگوی مطلوب داریم و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=8/16=1/2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">فضای نمونهٔ چهار چراغ را هم‌شانس بگیر و بر اساس وضعیت چراغ نخست حالت‌بندی کن.</p>",
       "hints": [
-        "<p dir=\"rtl\">اگر پرتاب نخست پشت باشد، سه پرتاب باقی‌مانده باید شرطِ نداشتن دو روی پیاپی را داشته باشند.</p>",
-        "<p dir=\"rtl\">اگر پرتاب نخست رو باشد، پرتاب دوم ناچار پشت است؛ برای دو پرتاب پایانی سه رشتهٔ مجاز می‌ماند.</p>"
+        "<p dir=\"rtl\">اگر چراغ نخست خاموش باشد، سه چراغ باقی‌مانده باید شرطِ نداشتن دو روشنِ پیاپی را داشته باشند.</p>",
+        "<p dir=\"rtl\">اگر چراغ نخست روشن باشد، چراغ دوم ناچار خاموش است؛ برای دو چراغ پایانی سه الگوی مجاز می‌ماند.</p>"
       ],
-      "conceptExplanation": "<p dir=\"rtl\">شمارش رشته‌های پرتاب با حالت‌بندی بر اساس پرتاب نخست، شرطِ مجاورت را بدون فهرست‌کردن هر شانزده حالت مدیریت می‌کند.</p>",
-      "commonMistake": "<p dir=\"rtl\">شمردن رشته‌های دارای حداکثر یک رو به جای شرط دقیقِ نداشتن دو روی پیاپی.</p>",
+      "conceptExplanation": "<p dir=\"rtl\">شمارش الگوهای روشن/خاموش با حالت‌بندی بر اساس چراغ نخست، شرطِ مجاورت را بدون فهرست‌کردن هر شانزده حالت مدیریت می‌کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن الگوهای دارای حداکثر یک چراغ روشن به جای شرط دقیقِ نداشتن دو چراغ روشنِ مجاور.</p>",
       "optionFeedback": [
         "",
-        "این مقدار بیش از نیمی از رشته‌ها را مجاز می‌گیرد.",
-        "این مقدار بخشی از رشته‌های مجاز را حذف می‌کند.",
-        "این مقدار از شمارش ناقص حالت‌های آغازشونده با رو به دست می‌آید."
+        "این مقدار بیش از نیمی از الگوها را مجاز می‌گیرد.",
+        "این مقدار بخشی از الگوهای مجاز را حذف می‌کند.",
+        "این مقدار از شمارش ناقص حالت‌های آغازشونده با چراغ روشن به دست می‌آید."
       ],
       "estimatedSeconds": 90,
       "examSourceIds": [],
@@ -2546,7 +2546,7 @@
       "exactIdCollisions": 0,
       "fingerprintCollisions": 0,
       "templateCollisions": 0,
-      "highestExistingTextSimilarity": 0.429,
+      "highestExistingTextSimilarity": 0.313,
       "highestWithinNewTextSimilarity": 0.28,
       "withinNewPairsAbove025": 1,
       "preexistingDuplicateFingerprintKeysInCombinedCorpus": 211
