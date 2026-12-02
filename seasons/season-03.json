@@ -2677,25 +2677,43 @@
     },
     "nearDuplicateReviewNotes": [
       {
-        "questionId": "q2-season-03-046",
-        "matchId": "q2-season-03-015",
-        "score": 0.467,
-        "reviewNote": "Reviewed: similarity is lexical; the underlying inference differs."
+        "questionId": "q2-season-02-056",
+        "matchId": "q2-season-02-057",
+        "scoreBeforeRevision": 0.667,
+        "reviewNote": "Resolved: q056 is now a lower-bound proof for sin⁴+cos⁴; q057 is a reverse inference from tan−cot to the sum of squares. Their required reasoning paths differ."
       },
       {
-        "questionId": "q2-season-03-047",
-        "matchId": "q2-season-03-041",
-        "score": 0.462,
-        "reviewNote": "Reviewed against q2-season-03-041: this item solves a symmetric fourth-root equation and sums the roots, while the match uses difference of squares to recover x+y."
+        "questionId": "q2-season-03-022",
+        "matchId": "q2-season-03-027",
+        "scoreBeforeRevision": 0.667,
+        "reviewNote": "Resolved: q022 inverts one rational power; q027 now simplifies a quotient of powers and then sums two different roots of the recovered base."
       },
       {
-        "questionId": "q2-season-03-050",
-        "matchId": "q2-season-03-034",
-        "score": 0.455,
-        "reviewNote": "Reviewed: similarity is lexical; the underlying inference differs."
+        "questionId": "q2-season-03-024",
+        "matchId": "q2-season-03-029",
+        "score": 0.714,
+        "reviewNote": "Nested rational powers and polynomial binomial expansion share notation but use different operations and inference."
+      },
+      {
+        "questionId": "q2-season-02-043",
+        "matchId": "q2-season-02-050",
+        "score": 0.688,
+        "reviewNote": "One uses a known sine and quadrant sign to find tan+cot; the other uses a difference of squares and product sign to find tan."
+      },
+      {
+        "questionId": "q2-season-02-017",
+        "matchId": "q2-season-02-026",
+        "score": 0.625,
+        "reviewNote": "Reconstructing tan/cot from a known cosine differs from solving an angle using tan=cot."
+      },
+      {
+        "questionId": "q2-season-03-025",
+        "matchId": "q-roots-simplify-001",
+        "score": 0.6,
+        "reviewNote": "Negative rational-power comparison differs from the MA bank's radical-distribution error diagnosis."
       }
     ],
-    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation.",
+    "manualVerification": "بازپاسخ‌گویی مستقل برای پرسش‌های بازنگری‌شده انجام شد؛ پاسخ و هر چهار گزینه دوباره بررسی شدند. اصلاح‌های q046/q048 و q014/q039/q047/q048 صرفاً بستن پرانتزهای ناقص در نمایش ریاضی بود؛ q056/q057 و q027 نیز از نو حل و بازطراحی شدند.",
     "examResearchThisRun": [
       {
         "sourceName": "Riaziat_m — نمونه‌سؤال تشریحی فصل سوم، سری‌های ۱ و ۲",
@@ -2727,6 +2745,45 @@
       "q2-season-03-048"
     ],
     "distinctFamilyCount": 8,
-    "sourcePagesWithinAssignedChapter": true
-  }
+    "sourcePagesWithinAssignedChapter": true,
+    "noNewQuestionsReason": "No new questions were added: all assigned lessons and skills already have meaningful coverage, each season has eight distinct question families, and more than 74% of each bank is Tier 3–4. This pass prioritized repairing malformed math markup and replacing repeated inference paths rather than padding the bank."
+  },
+  "nearDuplicateReviewNotes": [
+    {
+      "questionId": "q2-season-02-056",
+      "matchId": "q2-season-02-057",
+      "scoreBeforeRevision": 0.667,
+      "reviewNote": "Resolved: q056 is now a lower-bound proof for sin⁴+cos⁴; q057 is a reverse inference from tan−cot to the sum of squares. Their required reasoning paths differ."
+    },
+    {
+      "questionId": "q2-season-03-022",
+      "matchId": "q2-season-03-027",
+      "scoreBeforeRevision": 0.667,
+      "reviewNote": "Resolved: q022 inverts one rational power; q027 now simplifies a quotient of powers and then sums two different roots of the recovered base."
+    },
+    {
+      "questionId": "q2-season-03-024",
+      "matchId": "q2-season-03-029",
+      "score": 0.714,
+      "reviewNote": "Nested rational powers and polynomial binomial expansion share notation but use different operations and inference."
+    },
+    {
+      "questionId": "q2-season-02-043",
+      "matchId": "q2-season-02-050",
+      "score": 0.688,
+      "reviewNote": "One uses a known sine and quadrant sign to find tan+cot; the other uses a difference of squares and product sign to find tan."
+    },
+    {
+      "questionId": "q2-season-02-017",
+      "matchId": "q2-season-02-026",
+      "score": 0.625,
+      "reviewNote": "Reconstructing tan/cot from a known cosine differs from solving an angle using tan=cot."
+    },
+    {
+      "questionId": "q2-season-03-025",
+      "matchId": "q-roots-simplify-001",
+      "score": 0.6,
+      "reviewNote": "Negative rational-power comparison differs from the MA bank's radical-distribution error diagnosis."
+    }
+  ]
 }
