@@ -606,7 +606,7 @@
       "fingerprint": "s3-roots-nth-even-root-negative-domain",
       "difficulty": 3,
       "questionType": "error-id",
-      "question": "<p dir=\"rtl\">کدام پاسخ برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(−16</span> در مجموعهٔ اعداد حقیقی درست است؟</p>",
+      "question": "<p dir=\"rtl\">کدام پاسخ برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(−16)</span> در مجموعهٔ اعداد حقیقی درست است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span>",
@@ -1182,40 +1182,40 @@
         59,
         62
       ],
-      "bookPage": 60,
-      "family": "reverse",
-      "familyLabel": "وارونه",
+      "bookPage": 61,
+      "family": "multi-step",
+      "familyLabel": "ترکیبی",
       "tier": 4,
       "tierLabel": "خبره",
-      "template": "rational-power-inverse-base",
-      "fingerprint": "s3-exp-rational-rational-power-inverse-base",
+      "template": "rational-power-quotient-recover-root-sum",
+      "fingerprint": "s3-audit-rational-power-quotient-recover-root-sum",
       "difficulty": 4,
       "questionType": "reverse",
-      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(2/3)=4</span> باشد، a کدام است؟</p>",
+      "question": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a>0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/2)/a^(1/3)=2</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/2)+a^(1/3)</span> کدام است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">64</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">14</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>"
       ],
-      "correctIndex": 0,
-      "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">دو طرف را به توان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> می‌رسانیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=4^(3/2)=8</span> .</p>",
-      "conceptHint": "توان معکوس ۳/۲ را اعمال کن.",
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">از قانون تقسیم توان‌های هم‌پایه، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/2)/a^(1/3)=a^(1/6)=2</span>؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2⁶=64</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/2)+a^(1/3)=√64+∛64=8+4=12</span> .</p>",
+      "conceptHint": "ابتدا از نسبت دو توان گویا پایه را پیدا کن؛ سپس ریشهٔ دوم و سوم را جداگانه حساب کن.",
       "hints": [
-        "توان معکوس ۳/۲ را اعمال کن.",
-        "ریشهٔ دوم ۴ و سپس توان ۳ را حساب کن."
+        "<p dir=\"rtl\">در تقسیم توان‌های هم‌پایه، نماها کم می‌شوند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2−1/3=1/6</span> .</p>",
+        "<p dir=\"rtl\">ابتدا از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/6)=2</span> پایه را پیدا کن؛ سپس ریشهٔ دوم و سوم آن را جمع بزن.</p>"
       ],
-      "conceptExplanation": "تعریف توان کسری، ریشه و توان‌های منفی و مقایسهٔ توان‌های گویا",
-      "commonMistake": "مستقیم برابر گرفتن a با ۴.",
+      "conceptExplanation": "تقسیم توان‌های هم‌پایه توان‌ها را کم می‌کند و a^(1/6)=2 می‌دهد؛ پس a=64 و مجموع ریشه‌های دوم و سوم ۱۲ است.",
+      "commonMistake": "نسبت را با مجموع اشتباه گرفتن یا پس از یافتن پایه، یکی از دو ریشه را فراموش کردن.",
       "optionFeedback": [
+        "<p dir=\"rtl\">برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=64</span>، ریشهٔ دوم ۸ و ریشهٔ سوم ۴ است؛ جمع ۱۲ می‌شود.</p>",
         "",
-        "",
-        "",
-        ""
+        "<p dir=\"rtl\">عدد ۱۴ با مجموع ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">64</span> سازگار نیست.</p>",
+        "<p dir=\"rtl\">عدد ۱۶ حاصل جمع ریشهٔ دوم و سوم نیست؛ یکی از ریشه‌ها را دوباره شمرده‌ای.</p>"
       ],
-      "estimatedSeconds": 85,
-      "masteryWeight": 1.6
+      "estimatedSeconds": 90,
+      "masteryWeight": 1.7
     },
     {
       "id": "q2-season-03-028",
@@ -1744,7 +1744,7 @@
       "conceptHint": "وقتی پایه بین صفر و یک است، افزایش توان مقدار را کاهش می‌دهد.",
       "hints": [
         "توان منفی را معکوس کن؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(−1/3)>1</span> .",
-        "برای توان‌های مثبت، چون پایه کمتر از ۱ است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)>a^(2/3</span> ."
+        "برای توان‌های مثبت، چون پایه کمتر از ۱ است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a^(1/3)>a^(2/3)</span> ."
       ],
       "conceptExplanation": "مقایسهٔ توان‌های گویا برای پایه‌های بین صفر و یک و توان منفی",
       "commonMistake": "به‌کار بردن قانون افزایش توان برای پایهٔ بزرگ‌تر از یک در بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0<a<1</span> .",
@@ -2091,7 +2091,7 @@
       "fingerprint": "s3-run2-nested-root-equality-inverse",
       "difficulty": 4,
       "questionType": "reverse",
-      "question": "<p dir=\"rtl\">برای y مثبت، اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(√256)=∛(√y</span> باشد، مقدار y کدام است؟</p>",
+      "question": "<p dir=\"rtl\">برای y مثبت، اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">⁴√(√256)=∛(√y)</span> باشد، مقدار y کدام است؟</p>",
       "options": [
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span>",
         "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32</span>",
@@ -2136,10 +2136,10 @@
       "fingerprint": "s3-run2-rational-exponents-common-power-different-bases",
       "difficulty": 3,
       "questionType": "comparison",
-      "question": "<p dir=\"rtl\">کدام عبارت بزرگ‌تر است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(3/4</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3^(2/3</span>؟</p>",
+      "question": "<p dir=\"rtl\">کدام عبارت بزرگ‌تر است: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(3/4)</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3^(2/3)</span>؟</p>",
       "options": [
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(3/4</span> بزرگ‌تر است</span>",
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3^(2/3</span> بزرگ‌تر است</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^(3/4)</span> بزرگ‌تر است</span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3^(2/3)</span> بزرگ‌تر است</span>",
         "<span dir=\"rtl\">برابرند</span>",
         "<span dir=\"rtl\">بدون ماشین‌حساب قابل مقایسه نیستند</span>"
       ],
@@ -2367,6 +2367,11 @@
           "questionId": "q2-season-03-051",
           "reference": "Q35",
           "adaptationNote": "از سبک خطایابی محاسبات الهام گرفته شد؛ بسط مربع سه‌جمله‌ای و جمله‌های میانی متفاوت."
+        },
+        {
+          "questionId": "q2-season-03-027",
+          "reference": "فصل ۳، سؤال‌های ۱ تا ۵، PDF صفحهٔ ۴۲ (قوانین توان و تبدیل توان گویا؛ ارجاع موضوعی)",
+          "adaptationNote": "مسیر معکوس‌سازی از تقسیم دو توان گویا با پایهٔ مشترک به بازیابی پایه و سپس جمع ریشه‌های دوم و سوم گسترش یافته است؛ صورت و داده‌ها مستقل‌اند."
         }
       ]
     },
@@ -2441,20 +2446,11 @@
       "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-12-01",
+  "lastReviewedAt": "2026-12-02",
   "auditSummary": {
-    "lastReviewedAt": "2026-12-01",
-    "addedQuestionIds": [
-      "q2-season-03-044",
-      "q2-season-03-045",
-      "q2-season-03-046",
-      "q2-season-03-047",
-      "q2-season-03-048",
-      "q2-season-03-049",
-      "q2-season-03-050",
-      "q2-season-03-051"
-    ],
-    "addedCount": 8,
+    "lastReviewedAt": "2026-12-02",
+    "addedQuestionIds": [],
+    "addedCount": 0,
     "totalQuestions": 51,
     "tierDistribution": {
       "1": 5,
@@ -2479,8 +2475,8 @@
     "familyDistribution": {
       "direct": 12,
       "error-id": 6,
-      "reverse": 7,
-      "multi-step": 7,
+      "reverse": 6,
+      "multi-step": 8,
       "conceptual": 4,
       "challenge": 5,
       "application": 3,
@@ -2498,50 +2494,184 @@
     "examSourceCoverage": true,
     "duplicateAudit": {
       "exactTextMatchesAgainstExisting": 0,
+      "exactPromptMatchesAcrossAllSources": 0,
       "nearDuplicateThreshold": 0.55,
-      "nearDuplicateCandidatesReviewed": 3,
+      "nearDuplicateCandidatesReviewed": 25,
+      "unresolvedNearDuplicateReasoningPaths": 0,
       "maBankQuestionsCompared": 732,
+      "repositoryQuestionsCompared": 379,
+      "totalComparisonPool": 1111,
       "repositorySeasonsCompared": [
         1,
         2,
         3,
         4,
-        5
-      ],
-      "missingSeasonFiles": [
+        5,
         6,
         7
       ],
+      "missingSeasonFiles": [],
+      "repositoryIdsUnique": true,
+      "repositoryFingerprintsUnique": true,
+      "assignedFingerprintCollisionsWithMABank": 0,
       "highestSimilarityScores": [
         {
-          "questionId": "q2-season-03-046",
-          "score": 0.467,
-          "matchId": "q2-season-03-015",
-          "template": "even-root-principal-negative-a"
+          "questionId": "q2-season-03-024",
+          "matchId": "q2-season-03-029",
+          "matchSeason": 3,
+          "score": 0.714,
+          "template": "nested-rational-power",
+          "matchTemplate": "binomial-product-expand"
         },
         {
-          "questionId": "q2-season-03-047",
-          "score": 0.462,
-          "matchId": "q2-season-03-041",
-          "template": "difference-of-squares-recover-sum"
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-02-050",
+          "matchSeason": 2,
+          "score": 0.688,
+          "template": "tan-cot-sum-quadrant-synthesis",
+          "matchTemplate": "tan-from-square-difference-and-sign"
         },
         {
-          "questionId": "q2-season-03-050",
-          "score": 0.455,
-          "matchId": "q2-season-03-034",
-          "template": "difference-cubes-identity"
+          "questionId": "q2-season-02-019",
+          "matchId": "q2-season-02-025",
+          "matchSeason": 2,
+          "score": 0.667,
+          "template": "unit-circle-180-boundary",
+          "matchTemplate": "identity-square-proof"
         },
         {
-          "questionId": "q2-season-03-045",
-          "score": 0.417,
-          "matchId": "q2-season-05-019",
-          "template": "denominator-exclusion"
+          "questionId": "q2-season-03-003",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.643,
+          "template": "exponent-product-inverse",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
         },
         {
-          "questionId": "q2-season-03-051",
-          "score": 0.379,
-          "matchId": "q2-season-03-042",
-          "template": "cube-difference-expansion-missing-middle-terms"
+          "questionId": "q2-season-02-017",
+          "matchId": "q2-season-02-026",
+          "matchSeason": 2,
+          "score": 0.625,
+          "template": "unit-circle-cos-quadrant-tan-cot",
+          "matchTemplate": "tan-cot-equality-quadrant"
+        },
+        {
+          "questionId": "q2-season-03-022",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.615,
+          "template": "rational-power-equation-27",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
+        },
+        {
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.6,
+          "template": "tan-cot-sum-quadrant-synthesis",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
+        },
+        {
+          "questionId": "q2-season-03-016",
+          "matchId": "q2-season-03-022",
+          "matchSeason": 3,
+          "score": 0.6,
+          "template": "cube-root-equation-reverse",
+          "matchTemplate": "rational-power-equation-27"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-001",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-003",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-005",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-02-029",
+          "matchId": "q2-season-02-031",
+          "matchSeason": 2,
+          "score": 0.583,
+          "template": "sine-square-cos-simplify",
+          "matchTemplate": "tan-denominator-identity"
+        }
+      ],
+      "nearDuplicateReviewNotes": [
+        {
+          "questionId": "q2-season-03-024",
+          "matchId": "q2-season-03-029",
+          "score": 0.714,
+          "reviewNote": "ریشه‌گیری تو‌در‌تو با توان گویا با بسط حاصل‌ضرب دو دوجمله‌ای فرق دارد؛ شباهت واژگانی از نمادهای جبری است."
+        },
+        {
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-02-050",
+          "score": 0.688,
+          "reviewNote": "یکی از sin و علامت cos برای tan+cot استفاده می‌کند؛ دیگری از تفاضل مربع‌ها و علامت حاصل‌ضرب برای tan. ورودی و استنتاج یکسان نیست."
+        },
+        {
+          "questionId": "q2-season-02-019",
+          "matchId": "q2-season-02-025",
+          "score": 0.667,
+          "reviewNote": "نقطهٔ مرزی دایرهٔ واحد با اثبات اتحاد بنیادی مسیر حل مشترک ندارد."
+        },
+        {
+          "questionId": "q2-season-03-003",
+          "matchId": "q2-season-03-027",
+          "score": 0.643,
+          "reviewNote": "q003 معادلهٔ حاصل‌ضرب توان‌های صحیح را حل می‌کند؛ q027 پس از تقسیم توان‌های گویا، پایه را بازیابی و دو ریشه را جمع می‌کند."
+        },
+        {
+          "questionId": "q2-season-02-017",
+          "matchId": "q2-season-02-026",
+          "score": 0.625,
+          "reviewNote": "بازسازی tan و cot از cos معلوم با یافتن زاویه از شرط tan=cot دو استنتاج متفاوت‌اند."
+        },
+        {
+          "questionId": "q2-season-03-022",
+          "matchId": "q2-season-03-027",
+          "score": 0.615,
+          "reviewNote": "q022 معکوس‌سازی مستقیم یک توان گویاست؛ q027 نسبت دو توان را ساده می‌کند و سپس مجموع دو ریشه را می‌خواهد."
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-001",
+          "score": 0.6,
+          "reviewNote": "مقایسهٔ توان‌های گویای منفی با تشخیص خطای پخش ریشه روی جمع/تفریق متفاوت است؛ مهارت‌ها و پاسخ‌گویی متفاوت‌اند."
+        },
+        {
+          "questionId": "q2-season-02-021",
+          "matchId": "q2-season-02-042",
+          "score": 0.579,
+          "reviewNote": "تشخیص نقطهٔ محور از sin=−1 با بازیابی زاویه از مجموع sin و cos متفاوت است."
+        },
+        {
+          "questionId": "q2-season-02-029",
+          "matchId": "q2-season-02-031",
+          "score": 0.583,
+          "reviewNote": "ساده‌سازی sin²/cos² با تبدیل مخرج tan به اتحاد بنیادی، هدف و زنجیرهٔ تبدیل متفاوت دارند."
+        },
+        {
+          "questionId": "q2-season-03-029",
+          "matchId": "q2-season-03-033",
+          "score": 0.571,
+          "reviewNote": "بسط چندجمله‌ای با اتحاد مزدوج رادیکال‌ها صرفاً نمادهای مشترک دارند."
         }
       ]
     },
@@ -2565,6 +2695,38 @@
         "reviewNote": "Reviewed: similarity is lexical; the underlying inference differs."
       }
     ],
-    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation."
+    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation.",
+    "examResearchThisRun": [
+      {
+        "sourceName": "Riaziat_m — نمونه‌سؤال تشریحی فصل سوم، سری‌های ۱ و ۲",
+        "sourceYear": "نامشخص",
+        "sourceUrl": "https://t.me/riaziat_m/131",
+        "questionReference": "پست‌های ۱۳۱ و ۱۳۷ فایل‌های فصل سوم سری اول و دوم را فهرست می‌کنند؛ متن سؤال‌های منفرد در نمای عمومی در دسترس نبود.",
+        "adaptationNote": "برای شناسایی منبع و سبک تمرین بررسی شد؛ هیچ سؤال مشخصی در این پاس به این فایل‌ها نسبت داده نشد."
+      },
+      {
+        "sourceName": "علی جبرا — ۲۰ نمونه‌سؤال فصل سوم ریاضی دهم",
+        "sourceYear": "نامشخص",
+        "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch3/",
+        "questionReference": "سؤال‌های ۱ تا ۲۰ به‌صورت ویدئوی حل تشریحی فهرست شده‌اند؛ محتوای کامل نیازمند اشتراک است.",
+        "adaptationNote": "فقط فهرست و دامنهٔ موضوعی بررسی شد؛ چون سؤال‌های کامل gated هستند، هیچ سؤال منفردی به آن منبع نسبت داده نشد."
+      },
+      {
+        "sourceName": "یادستان — آزمون و تمرین فصل سوم توان‌های گویا و عبارت‌های جبری",
+        "sourceYear": "نامشخص",
+        "sourceUrl": "https://yaadestan.com/school/math-10/ch-3-rational-exponents-algebraic-expressions",
+        "questionReference": "صفحهٔ فصل ۳، ۳۲ سؤال و آزمون ۲۰دقیقه‌ای را معرفی می‌کند.",
+        "adaptationNote": "برای تطبیق مهارت‌های چهار درس استفاده شد؛ مجموعهٔ آموزشی/تمرینی است و به‌عنوان امتحان رسمی مدرسه معرفی نشده است."
+      }
+    ],
+    "revisedQuestionIds": [
+      "q2-season-03-014",
+      "q2-season-03-027",
+      "q2-season-03-039",
+      "q2-season-03-047",
+      "q2-season-03-048"
+    ],
+    "distinctFamilyCount": 8,
+    "sourcePagesWithinAssignedChapter": true
   }
 }
