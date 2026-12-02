@@ -8,8 +8,8 @@
     117
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۹۵–۱۱۷.",
-  "totalQuestions": 51,
-  "examInspiredQuestions": 51,
+  "totalQuestions": 59,
+  "examInspiredQuestions": 59,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۵",
@@ -49,7 +49,10 @@
         "q2-season-05-044",
         "q2-season-05-046",
         "q2-season-05-048",
-        "q2-season-05-050"
+        "q2-season-05-050",
+        "q2-season-05-054",
+        "q2-season-05-055",
+        "q2-season-05-057"
       ]
     },
     {
@@ -68,7 +71,12 @@
         "q2-season-05-042",
         "q2-season-05-045",
         "q2-season-05-047",
-        "q2-season-05-051"
+        "q2-season-05-051",
+        "q2-season-05-052",
+        "q2-season-05-053",
+        "q2-season-05-056",
+        "q2-season-05-058",
+        "q2-season-05-059"
       ]
     },
     {
@@ -2571,6 +2579,390 @@
       "examSourceIds": [
         "ch5-dyavari-national"
       ]
+    },
+    {
+      "id": "q2-season-05-052",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "absolute-difference-global-range-piecewise",
+      "fingerprint": "s5-run3-absolute-difference-range",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">برای همهٔ xهای حقیقی، خروجی عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=|x-1|-|x-4|</span> را بررسی کنید. کدام بازه دقیقاً همهٔ خروجی‌های ممکن را دربر می‌گیرد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-3,3)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-4,4]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">سه ناحیه را بررسی می‌کنیم. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤1</span> باشد، تابع برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-3</span> است. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1≤x≤4</span> باشد، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x-5</span> و مقادیر آن از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-3</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> تغییر می‌کند. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥4</span> باشد، تابع برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> است. پس برد دقیقاً <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,3]</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر دو قدرمطلق، نقطه‌های تغییر علامت یعنی ۱ و ۴ را مرز بازه‌ها قرار بده.</p>",
+      "hints": [
+        "<p dir=\"rtl\">محور را به سه ناحیهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤1</span>، بین ۱ و ۴، و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥4</span> تقسیم کن.</p>",
+        "<p dir=\"rtl\">در ناحیهٔ میانی تابع خطی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x-5</span> است و دو ناحیهٔ بیرونی به‌ترتیب مقدار ثابت ۳- و ۳ می‌دهند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">یافتن برد تفاضل دو قدرمطلق با بررسی ضابطه در بازه‌های جداگانه.</p>",
+      "commonMistake": "فقط ناحیهٔ میانی را بررسی کردن و از قلم انداختن مقدارهای ثابت در دو سوی محور.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">دو انتهای بازه به دست می‌آیند و هر دو در برد حضور دارند؛ پس بازه باز نیست.</p>",
+        "<p dir=\"rtl\">بیشینه و کمینهٔ تابع به‌ترتیب ۳ و ۳- هستند، نه ۴ و ۴-.</p>",
+        "<p dir=\"rtl\">تابع فقط مقدارهای حقیقی بین ۳- و ۳ را می‌گیرد، نه همهٔ اعداد حقیقی.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-053",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-domain",
+      "skillName": "دامنهٔ تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 104,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "domain-intersection-rational-radical-and-linear-radical",
+      "fingerprint": "s5-run3-domain-two-radicals-rational-sign",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">برای تعریف‌پذیر بودن عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√((x-2)/(x+1))+√(5-x)</span> باید هر دو شرط رادیکال هم‌زمان برقرار باشند. مجموعهٔ همهٔ ورودی‌های مجاز کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1)∪[2,5]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1]∪[2,5]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,5]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,5]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای رادیکال اول باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x-2)/(x+1)≥0</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≠-1</span> باشد؛ جدول علامت می‌دهد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1)∪[2,∞)</span> . رادیکال دوم شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤5</span> را می‌دهد. اشتراک دو شرط برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-1)∪[2,5]</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">دامنهٔ هر رادیکال را جداگانه پیدا کن و در پایان اشتراک بگیر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای کسر زیر رادیکال، نقاط بحرانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> هستند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> به علت مخرج حذف می‌شود.</p>",
+        "<p dir=\"rtl\">رادیکال دوم شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤5</span> می‌دهد؛ آن را با دامنهٔ رادیکال اول اشتراک بگیر.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">ترکیب جدول علامتِ کسر زیر رادیکال با شرط رادیکال دوم و گرفتن اشتراک دامنه‌ها.</p>",
+      "commonMistake": "پذیرفتن مقدار مرزیِ مخرج یا فراموش کردن شرط رادیکال دوم.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=-1</span> مخرج را صفر می‌کند و نمی‌تواند در دامنه باشد.</p>",
+        "<p dir=\"rtl\">این گزینه شاخهٔ مجاز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x<-1</span> را حذف کرده است.</p>",
+        "<p dir=\"rtl\">بازهٔ [−۱،۵] شامل مقدارهای بین −۱ و ۲ است که رادیکال اول را منفی می‌کنند.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-054",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-one-to-one-maximal-branch-domain-preserve-range",
+      "fingerprint": "s5-run3-quadratic-injective-branch-domain",
+      "difficulty": 4,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=(x-2)^2-1</span> ابتدا روی همهٔ اعداد حقیقی تعریف شده است. دامنه را به یک بازهٔ یک‌طرفه محدود می‌کنیم تا تابع یک‌به‌یک شود و برد آن همچنان دقیقاً <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,∞)</span> بماند. کدام گزینه همهٔ بازه‌های ممکن را نشان می‌دهد؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,2]</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,∞)</span></p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,2)</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,∞)</span></p>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,∞)</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">محور تقارن سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> است. روی هر یک از دو شاخهٔ بستهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,2]</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,∞)</span> تابع یکنواخت و در نتیجه یک‌به‌یک است؛ چون رأس نیز در دامنه می‌ماند، کمینهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> حفظ می‌شود و برد هر دو شاخه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-1,∞)</span> است. روی کل R یا بازهٔ [۰،∞)، دو ورودی متفاوت می‌توانند خروجی برابر داشته باشند.</p>",
+      "conceptHint": "<p dir=\"rtl\">سهمی را در محور تقارنش به دو شاخه تقسیم کن؛ هر شاخه جداگانه یکنواخت است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">رأس در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> قرار دارد و دو شاخه در دو سوی آن شکل می‌گیرند.</p>",
+        "<p dir=\"rtl\">برای حفظ کمینهٔ ۱-، خود رأس را نگه دار؛ پس بازه‌های یک‌طرفه باید در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> بسته باشند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">محدود کردن دامنهٔ سهمی به یکی از شاخه‌های یکنواخت، بدون تغییر برد.</p>",
+      "commonMistake": "انتخاب بازه‌ای که رأس را حذف می‌کند یا هر دو شاخه را در یک دامنه نگه می‌دارد.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">با حذف رأس، مقدار ۱- در برد باقی نمی‌ماند.</p>",
+        "<p dir=\"rtl\">روی کل R سهمی یک‌به‌یک نیست.</p>",
+        "<p dir=\"rtl\">این بازه هنوز دو ورودی متقارن در دو سوی رأس دارد و تابع یک‌به‌یک نمی‌شود.</p>"
+      ],
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-dyavari-final"
+      ]
+    },
+    {
+      "id": "q2-season-05-055",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 104,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "candle-linear-model-domain-range-and-inverse-time",
+      "fingerprint": "s5-run3-candle-model-domain-range-time",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">ارتفاع یک شمع در آغاز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24</span> سانتی‌متر است و در هر ساعت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> سانتی‌متر از ارتفاع آن کم می‌شود. زمان را از لحظهٔ روشن کردن شمع تا خاموش شدن کامل آن در نظر بگیرید. کدام گزینه دامنه، برد و زمان رسیدن ارتفاع به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> سانتی‌متر را درست بیان می‌کند؟</p>",
+      "options": [
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D=[0,8]</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=[0,24]</span>، زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ساعت</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D=[0,24]</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=[0,8]</span>، زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ساعت</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D=[0,8]</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=(0,24]</span>، زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> ساعت</p>",
+        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D=[0,8]</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R=[0,24]</span>، زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> ساعت</p>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">مدل ارتفاع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">h(t)=24-3t</span> است. شمع پس از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24/3=8</span> ساعت خاموش می‌شود؛ بنابراین دامنهٔ زمان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,8]</span> و برد ارتفاع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,24]</span> است. برای ارتفاع ۹ داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24-3t=9</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t=5</span> ساعت.</p>",
+      "conceptHint": "<p dir=\"rtl\">متغیر ورودی زمان و خروجی ارتفاع است؛ هر دو باید با محدودیت فیزیکی شمع سازگار باشند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ارتفاع با رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">h(t)=24-3t</span> داده می‌شود؛ زمان خاموش شدن را از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">h=0</span> پیدا کن.</p>",
+        "<p dir=\"rtl\">پس از تعیین دامنه و برد، برای زمان موردنظر معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24-3t=9</span> را حل کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">مدل خطیِ یک پدیدهٔ واقعی، همراه با دامنه، برد و بازیابی ورودی از خروجی.</p>",
+      "commonMistake": "جابه‌جا گرفتن دامنه و برد یا حذف ارتفاع صفر در لحظهٔ خاموش شدن.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">دامنه ورودی زمان است و برد خروجی ارتفاع؛ این دو جابه‌جا شده‌اند.</p>",
+        "<p dir=\"rtl\">در لحظهٔ خاموش شدن، ارتفاع صفر نیز در برد قرار می‌گیرد.</p>",
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24-3t=9</span> زمان برابر ۵ ساعت می‌شود، نه ۳ ساعت.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-final"
+      ]
+    },
+    {
+      "id": "q2-season-05-056",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "absolute-value-range-reconstruct-center-from-endpoint-maximum",
+      "fingerprint": "s5-run3-absolute-range-reconstruct-parameter",
+      "difficulty": 3,
+      "questionType": "symbolic",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=|x-a|</span> روی دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,6]</span> تعریف شده و خروجی‌های آن دقیقاً از صفر تا ۴ تغییر می‌کنند. مقدارهای ممکن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{2,4}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{0,4}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{-2,8}</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{3}</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">برای اینکه کمینهٔ برد صفر باشد، باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> داخل بازهٔ [۰،۶] باشد. بیشترین فاصلهٔ نقاط بازه از a در یکی از دو سر رخ می‌دهد؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">max(a,6-a)=4</span> . از این رابطه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=4</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=2</span> به دست می‌آید.</p>",
+      "conceptHint": "<p dir=\"rtl\">کمینهٔ قدرمطلق و بیشینهٔ آن روی یک بازه را جداگانه بررسی کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برد از صفر شروع می‌شود؛ پس نقطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> باید داخل بازهٔ دامنه باشد.</p>",
+        "<p dir=\"rtl\">بیشترین فاصله از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a</span> تا یکی از دو سر ۰ یا ۶ است؛ آن فاصله باید ۴ باشد.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">بازسازی مکان رأس تابع قدرمطلق از برد آن روی یک دامنهٔ بسته.</p>",
+      "commonMistake": "فقط فاصله تا یکی از دو سر بازه را بررسی کردن و جواب متقارن دوم را از دست دادن.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=0</span> باشد، بیشینهٔ خروجی ۶ است، نه ۴.</p>",
+        "<p dir=\"rtl\">این مقدارها بیرون دامنه‌اند و کمینهٔ برد صفر نخواهد بود.</p>",
+        "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=3</span> باشد، برد [۰،۳] می‌شود، نه [۰،۴].</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-057",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 104,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "square-function-range-negative-input-misconception",
+      "fingerprint": "s5-run3-square-range-domain-confusion",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x^2</span> روی همهٔ اعداد حقیقی تعریف شده است. دانش‌آموز می‌گوید «چون ورودی می‌تواند منفی باشد، خروجی تابع هم می‌تواند منفی باشد». کدام اصلاح دقیق است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(0,∞)</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,0]</span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">دامنه همهٔ اعداد حقیقی است، اما مربع هر عدد نامنفی است؛ پس خروجی منفی نداریم. از طرف دیگر، هر عدد نامنفی مانند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y</span> به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=√y</span> خروجی تابع است. بنابراین برد دقیقاً <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,∞)</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">دامنه دربارهٔ ورودی‌هاست؛ برد از مقدارهای خروجی به دست می‌آید.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span>، مربع آن منفی نمی‌شود؛ پس خروجی منفی ممکن نیست.</p>",
+        "<p dir=\"rtl\">صفر با ورودی صفر به دست می‌آید و هر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y≥0</span> با ورودی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√y</span> تولید می‌شود.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">تفکیک دامنه از برد و اثبات اینکه مربع‌ها دقیقاً همهٔ اعداد نامنفی را می‌سازند.</p>",
+      "commonMistake": "یکی گرفتن مجموعهٔ ورودی‌های مجاز با مجموعهٔ خروجی‌های تابع.",
+      "optionFeedback": [
+        "<p dir=\"rtl\">این مجموعه دامنه است، نه برد.</p>",
+        "",
+        "<p dir=\"rtl\">صفر نیز خروجی تابع است و باید در برد باشد.</p>",
+        "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x^2</span> هیچ خروجی منفی ندارد.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-final"
+      ]
+    },
+    {
+      "id": "q2-season-05-058",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-eval",
+      "skillName": "مقدار تابع و ضابطه",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "quadratic-function-symmetry-equal-offset-inputs",
+      "fingerprint": "s5-run3-function-evaluation-axis-symmetry",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">دو ورودی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2+t</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2-t</span> نسبت به عدد ۲ متقارن‌اند. اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x^2-4x+1</span> باشد، اختلاف <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(2+t)-f(2-t)</span> برای هر t حقیقی چیست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4t</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-4t</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2t^2</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با کامل کردن مربع، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=(x-2)^2-3</span> می‌شود. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(2+t)=t^2-3</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(2-t)=(-t)^2-3=t^2-3</span>؛ دو مقدار برابرند و تفاضل آن‌ها صفر است.</p>",
+      "conceptHint": "<p dir=\"rtl\">ضابطه را به فرم رأس بنویس تا تقارن نسبت به محور <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> آشکار شود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">عبارت درجه‌دوم را به صورت مربع کامل بنویس.</p>",
+        "<p dir=\"rtl\">ورودی‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2+t</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2-t</span> به یک فاصله از محور تقارن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> قرار دارند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">استفاده از تقارن سهمی برای مقایسهٔ مقدار تابع در دو ورودی متقارن.</p>",
+      "commonMistake": "فراموش کردن اینکه مربع t و مربع −t برابرند.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">دو ورودی در دو سوی محور تقارن‌اند؛ اختلاف مقدارها خطی نیست.</p>",
+        "<p dir=\"rtl\">علامت t در مربع حذف می‌شود، پس اختلاف منفیِ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4t</span> نیست.</p>",
+        "<p dir=\"rtl\">جمله‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t^2</span> در دو مقدار یکسان‌اند و در تفاضل حذف می‌شوند.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
+    },
+    {
+      "id": "q2-season-05-059",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 104,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "range-transform-absolute-value-plus-constant",
+      "fingerprint": "s5-run3-range-absolute-transform",
+      "difficulty": 3,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">خروجی‌های تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f</span> همهٔ عددهای بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,2]</span> هستند. اگر هر خروجی را ابتدا قدرمطلق بگیریم و سپس یک واحد به آن بیفزاییم، بازهٔ خروجی‌های جدید کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,4]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-2,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,3]</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,4]</span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون بازهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[-3,2]</span> شامل صفر است، قدرمطلق خروجی‌ها از صفر تا ۳ تغییر می‌کند؛ پس برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|f(x)|</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,3]</span> است. با افزودن ۱ به همهٔ خروجی‌ها، بازه به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[1,4]</span> منتقل می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا برد f را از نظر فاصله تا صفر بررسی کن؛ سپس انتقال عمودی را اعمال کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">چون صفر در بازهٔ برد f قرار دارد، قدرمطلق کمینهٔ صفر دارد.</p>",
+        "<p dir=\"rtl\">بیشترین قدرمطلق برابر ۳ است؛ سپس یک واحد به ابتدا و انتهای بازه اضافه کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">تبدیل برد با قدرمطلق و سپس انتقال عمودی خروجی‌ها.</p>",
+      "commonMistake": "قدر مطلق را فقط به دو سر بازه اعمال کردن و نادیده گرفتن اینکه صفر داخل برد است.",
+      "optionFeedback": [
+        "",
+        "<p dir=\"rtl\">خروجی جدید نمی‌تواند منفی باشد.</p>",
+        "<p dir=\"rtl\">بیشترین قدرمطلق ۳ است و با افزودن ۱ به ۴ می‌رسد.</p>",
+        "<p dir=\"rtl\">کمینهٔ خروجی جدید برابر ۱ است، نه صفر.</p>"
+      ],
+      "estimatedSeconds": 60,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-dyavari-national"
+      ]
     }
   ],
   "auditSummary": {
@@ -2620,5 +3012,5 @@
     "formulaIsolationAudit": true,
     "allMathLTR": true
   },
-  "lastReviewedAt": "2026-12-01"
+  "lastReviewedAt": "2026-12-02"
 }
