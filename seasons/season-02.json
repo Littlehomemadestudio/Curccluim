@@ -2055,7 +2055,7 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(cosθ,sinθ</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP²=(cosθ−1)²+sin²θ=2−2cosθ</span>. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP=1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=1/2</span>. نیم‌صفحهٔ بالایی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ>0</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=√3/2</span>.</p>",
+      "solution": "<p dir=\"rtl\">با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=(cosθ,sinθ)</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP²=(cosθ−1)²+sin²θ=2−2cosθ</span>. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">AP=1</span>، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=1/2</span>. نیم‌صفحهٔ بالایی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ>0</span> است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=60°</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=√3/2</span>.</p>",
       "conceptHint": "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را روی دایرهٔ واحد بنویس و فرمول فاصله تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,0)</span> را به کار ببر.</p>",
       "hints": [
         "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را روی دایرهٔ واحد بنویس و فرمول فاصله تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,0)</span> را به کار ببر.</p>",
@@ -2145,7 +2145,7 @@
       ],
       "correctIndex": 0,
       "correctAnswer": "1",
-      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> در ۱۵۰° مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-√3/2,1/2</span> دارد. قرینه نسبت به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> مؤلفه‌ها را جابه‌جا می‌کند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q=(1/2,−√3/2</span>، که روی دایرهٔ واحد در ۳۰۰° قرار دارد.</p>",
+      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> در ۱۵۰° مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-√3/2,1/2)</span> دارد. قرینه نسبت به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=x</span> مؤلفه‌ها را جابه‌جا می‌کند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">Q=(1/2,−√3/2)</span>، که روی دایرهٔ واحد در ۳۰۰° قرار دارد.</p>",
       "conceptHint": "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را از زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span> بنویس.</p>",
       "hints": [
         "<p dir=\"rtl\">مختصات <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P</span> را از زاویهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">150°</span> بنویس.</p>",
@@ -2487,40 +2487,40 @@
         42,
         46
       ],
-      "bookPage": 44,
-      "family": "reverse",
-      "familyLabel": "وارونه",
-      "tier": 3,
-      "tierLabel": "سخت",
-      "template": "identity-sum-to-product-tan-cot",
-      "fingerprint": "s2-run2-identity-sum-to-product-tan-cot",
-      "difficulty": 3,
+      "bookPage": 43,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "trig-fourth-power-minimum-proof",
+      "fingerprint": "s2-audit-trig-fourth-power-minimum-proof",
+      "difficulty": 4,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">زاویه در ربع دوم است و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ=1/2</span> . مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">برای هر زاویهٔ حقیقی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ</span>، کمترین مقدار عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sin⁴θ+cos⁴θ</span> کدام است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8/3</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/8</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−8/3</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1</span>"
       ],
-      "correctIndex": 2,
-      "correctAnswer": "3",
-      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ+cosθ)²=1+2sinθcosθ</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=−3/8</span> . از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=(sin²θ+cos²θ)/(sinθcosθ)=1/(sinθcosθ)</span> نتیجه می‌شود <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−8/3</span> .</p>",
-      "conceptHint": "<p dir=\"rtl\">مربع مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> را باز کن تا حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ</span> پیدا شود.</p>",
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">بگذارید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u=sin²θ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">v=cos²θ</span>؛ از اتحاد بنیادی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u+v=1</span> است. چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−v)²≥0</span>، داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2(u²+v²)≥(u+v)²=1</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u²+v²≥1/2</span>. برابری وقتی رخ می‌دهد که <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u=v=1/2</span>، که برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">θ=45°</span> ممکن است؛ بنابراین کمینه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span> است.</p>",
+      "conceptHint": "برای کمینهٔ مجموع توان‌های چهارم، مربع‌های سینوس و کسینوس را دو عدد نامنفی با مجموع یک در نظر بگیر.",
       "hints": [
-        "<p dir=\"rtl\">مربع مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ+cosθ</span> را باز کن تا حاصل‌ضرب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ</span> پیدا شود.</p>",
-        "<p dir=\"rtl\">حاصل‌ضرب را پیدا کن؛ سپس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1/(sinθcosθ</span> را به کار ببر.</p>"
+        "<p dir=\"rtl\">دو متغیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u=sin²θ</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">v=cos²θ</span> تعریف کن؛ اتحاد بنیادی می‌گوید مجموعشان ۱ است.</p>",
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−v)²≥0</span> نتیجه بگیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2(u²+v²)≥(u+v)²</span> و برابری را بررسی کن.</p>"
       ],
-      "conceptExplanation": "استنتاج حاصل‌ضرب از مربع مجموع و تبدیل به tan و cot",
-      "commonMistake": "مربع مجموع را بدون جملهٔ میانی نوشته یا حاصل‌ضرب را به جای معکوس آن در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> گذاشته است.",
+      "conceptExplanation": "اگر u+v=1 باشد، از نامنفی بودن (u−v)² نتیجه می‌شود u²+v²≥(u+v)²/2=1/2؛ برابری برای u=v=1/2 رخ می‌دهد.",
+      "commonMistake": "مجموع مربع‌ها را با مربع مجموع اشتباه گرفتن یا تصور اینکه مقدار کمینه در زاویهٔ صفر رخ می‌دهد.",
       "optionFeedback": [
-        "<p dir=\"rtl\">علامت مثبت با ربع دوم سازگار نیست؛ حاصل‌ضرب سینوس و کسینوس منفی است.</p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−3/8</span> حاصل‌ضرب است، نه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> .</p>",
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u+v=1</span> و نامنفی بودن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(u−v)²</span> نتیجه می‌شود مجموع مربع‌ها نمی‌تواند کمتر از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span> باشد.</p>",
         "",
-        "<p dir=\"rtl\">علامت مثبت نادرست است و کسر نیز معکوسِ حاصل‌ضرب را لازم دارد.</p>"
+        "<p dir=\"rtl\">این مقدار ممکن است، اما کمینه نیست؛ در حالت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">u=v=1/2</span> مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span> به دست می‌آید.</p>",
+        "<p dir=\"rtl\">مقدار ۱ در حالت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ=0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">cosθ=0</span> رخ می‌دهد؛ کمینه نیست.</p>"
       ],
-      "estimatedSeconds": 60,
-      "masteryWeight": 1.3
+      "estimatedSeconds": 85,
+      "masteryWeight": 1.6
     },
     {
       "id": "q2-season-02-057",
@@ -2533,39 +2533,39 @@
         46
       ],
       "bookPage": 44,
-      "family": "multi-step",
-      "familyLabel": "چندمرحله‌ای",
-      "tier": 4,
-      "tierLabel": "خبره",
-      "template": "identity-tan-cot-to-sine-cosine-difference",
-      "fingerprint": "s2-run2-identity-tan-cot-to-difference",
-      "difficulty": 4,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "tan-cot-difference-to-sum-squares",
+      "fingerprint": "s2-audit-tan-cot-difference-sum-squares",
+      "difficulty": 3,
       "questionType": "multi-step",
-      "question": "<p dir=\"rtl\">در ربع دوم، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=−4</span> . مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ</span> کدام است؟</p>",
+      "question": "<p dir=\"rtl\">در زاویه‌ای که هر دو نسبت تعریف شده‌اند، اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ−cotθ=3</span> باشد، مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tan²θ+cot²θ</span> کدام است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√3/2</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√6/2</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−√6/2</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">13</span>"
       ],
-      "correctIndex": 1,
-      "correctAnswer": "2",
-      "solution": "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ=1/(sinθcosθ)</span>، پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθcosθ=−1/4</span> . آنگاه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(sinθ−cosθ)²=1−2sinθcosθ=3/2</span> . در ربع دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ&gt;0</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√(3/2)=√6/2</span> .</p>",
-      "conceptHint": "<p dir=\"rtl\">ابتدا مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به حاصل‌ضرب سینوس و کسینوس تبدیل کن.</p>",
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">می‌دانیم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ·cotθ=1</span>. از اتحاد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(a−b)²=a²+b²−2ab</span> داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(tanθ−cotθ)²=tan²θ+cot²θ−2</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9=tan²θ+cot²θ−2</span> و مقدار خواسته‌شده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span> است.</p>",
+      "conceptHint": "از tanθ·cotθ=1 استفاده کن و مربع تفاضل را باز کن.",
       "hints": [
-        "<p dir=\"rtl\">ابتدا مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> را به حاصل‌ضرب سینوس و کسینوس تبدیل کن.</p>",
-        "<p dir=\"rtl\">مربع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">sinθ−cosθ</span> را با اتحاد بنیادی محاسبه کن و علامت را از ربع دوم تعیین کن.</p>"
+        "<p dir=\"rtl\">ابتدا از تعریف نسبت‌ها نتیجه بگیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ·cotθ=1</span> است.</p>",
+        "<p dir=\"rtl\">مربع تفاضل را باز کن؛ جملهٔ حاصل‌ضرب را با مقدار ۱ جایگزین کن.</p>"
       ],
-      "conceptExplanation": "ترکیب رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">tanθ+cotθ</span> با مربع تفاضل سینوس و کسینوس و انتخاب علامت",
-      "commonMistake": "حاصل‌ضرب را نادرست وارونه کرده یا ریشهٔ مثبت/منفی را بدون توجه به ربع انتخاب کرده است.",
+      "conceptExplanation": "(tanθ−cotθ)²=tan²θ+cot²θ−2tanθcotθ؛ چون حاصل‌ضرب یک است، مجموع مربع‌ها دو واحد از مربع تفاضل بیشتر است.",
+      "commonMistake": "اشتباه گرفتن علامت جملهٔ متقاطع یا فراموش کردن اینکه tan و cot وارون یکدیگرند.",
       "optionFeedback": [
-        "<p dir=\"rtl\">مربع تفاضل برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> است، پس ریشه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√6/2</span> می‌شود.</p>",
+        "<p dir=\"rtl\">در اتحاد مربع تفاضل، جملهٔ حاصل‌ضرب منفی است؛ پس برای یافتن مجموع مربع‌ها باید ۲ را به ۹ اضافه کرد.</p>",
+        "<p dir=\"rtl\">مربع تفاضل ۹ است، اما مجموع مربع‌ها ۲ واحد بیشتر از آن است.</p>",
         "",
-        "<p dir=\"rtl\">در ربع دوم سینوس مثبت و کسینوس منفی است؛ تفاضل نمی‌تواند منفی باشد.</p>",
-        "<p dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">√2</span> با مقدار مربع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/2</span> سازگار نیست.</p>"
+        "<p dir=\"rtl\">افزودن ۴ به‌جای ۲، جملهٔ متقاطع را دوبار شمرده است.</p>"
       ],
-      "estimatedSeconds": 85,
-      "masteryWeight": 1.6
+      "estimatedSeconds": 65,
+      "masteryWeight": 1.4
     },
     {
       "id": "q2-season-02-058",
@@ -2680,8 +2680,6 @@
         "q2-season-02-053",
         "q2-season-02-054",
         "q2-season-02-055",
-        "q2-season-02-056",
-        "q2-season-02-057",
         "q2-season-02-058",
         "q2-season-02-059"
       ],
@@ -2782,7 +2780,9 @@
         "q2-season-02-048",
         "q2-season-02-049",
         "q2-season-02-050",
-        "q2-season-02-051"
+        "q2-season-02-051",
+        "q2-season-02-056",
+        "q2-season-02-057"
       ],
       "questionAdaptations": [
         {
@@ -2824,6 +2824,16 @@
           "questionId": "q2-season-02-051",
           "reference": "Q17–18 (روابط و ساده‌سازی نسبت‌ها)",
           "adaptationNote": "عبارت تازه با ساده‌سازی از اتحاد بنیادی؛ متن و گزینه‌ها مستقل."
+        },
+        {
+          "questionId": "q2-season-02-056",
+          "reference": "Q17–18 (روابط و هویت‌های مثلثاتی)",
+          "adaptationNote": "از سبک استدلال هویتی الهام گرفته شد؛ کمینه‌سازی مجموع توان‌های چهارم با مربع نامنفی و شرط برابری حل می‌شود. صورت و گزینه‌ها مستقل‌اند."
+        },
+        {
+          "questionId": "q2-season-02-057",
+          "reference": "Q17–18 (روابط و ساده‌سازی نسبت‌های مثلثاتی)",
+          "adaptationNote": "از تیپ رابطه‌های tan و cot الهام گرفته شد؛ تفاضل داده می‌شود و مجموع مربع‌ها به‌صورت وارونه استنتاج می‌شود. داده‌ها و صورت تازه‌اند."
         }
       ]
     },
@@ -2846,20 +2856,11 @@
       "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-12-01",
+  "lastReviewedAt": "2026-12-02",
   "auditSummary": {
-    "lastReviewedAt": "2026-12-01",
-    "addedQuestionIds": [
-      "q2-season-02-052",
-      "q2-season-02-053",
-      "q2-season-02-054",
-      "q2-season-02-055",
-      "q2-season-02-056",
-      "q2-season-02-057",
-      "q2-season-02-058",
-      "q2-season-02-059"
-    ],
-    "addedCount": 8,
+    "lastReviewedAt": "2026-12-02",
+    "addedQuestionIds": [],
+    "addedCount": 0,
     "totalQuestions": 59,
     "tierDistribution": {
       "1": 4,
@@ -2879,14 +2880,14 @@
       "trig-identities": 18
     },
     "familyDistribution": {
-      "multi-step": 12,
+      "multi-step": 11,
       "comparison": 10,
       "error-id": 3,
       "application": 5,
       "conceptual": 6,
       "direct": 7,
       "reverse": 9,
-      "challenge": 7
+      "challenge": 8
     },
     "highTierCount": 47,
     "highTierPct": 79.7,
@@ -2900,50 +2901,184 @@
     "examSourceCoverage": true,
     "duplicateAudit": {
       "exactTextMatchesAgainstExisting": 0,
+      "exactPromptMatchesAcrossAllSources": 0,
       "nearDuplicateThreshold": 0.55,
-      "nearDuplicateCandidatesReviewed": 3,
+      "nearDuplicateCandidatesReviewed": 25,
+      "unresolvedNearDuplicateReasoningPaths": 0,
       "maBankQuestionsCompared": 732,
+      "repositoryQuestionsCompared": 379,
+      "totalComparisonPool": 1111,
       "repositorySeasonsCompared": [
         1,
         2,
         3,
         4,
-        5
-      ],
-      "missingSeasonFiles": [
+        5,
         6,
         7
       ],
+      "missingSeasonFiles": [],
+      "repositoryIdsUnique": true,
+      "repositoryFingerprintsUnique": true,
+      "assignedFingerprintCollisionsWithMABank": 0,
       "highestSimilarityScores": [
         {
-          "questionId": "q2-season-02-056",
-          "score": 0.529,
-          "matchId": "q2-season-02-057",
-          "template": "identity-tan-cot-to-sine-cosine-difference"
+          "questionId": "q2-season-03-024",
+          "matchId": "q2-season-03-029",
+          "matchSeason": 3,
+          "score": 0.714,
+          "template": "nested-rational-power",
+          "matchTemplate": "binomial-product-expand"
         },
         {
-          "questionId": "q2-season-02-057",
-          "score": 0.529,
-          "matchId": "q2-season-02-056",
-          "template": "identity-sum-to-product-tan-cot"
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-02-050",
+          "matchSeason": 2,
+          "score": 0.688,
+          "template": "tan-cot-sum-quadrant-synthesis",
+          "matchTemplate": "tan-from-square-difference-and-sign"
         },
         {
-          "questionId": "q2-season-02-058",
-          "score": 0.471,
-          "matchId": "q2-season-02-035",
-          "template": "identity-synthesis-known-sine"
-        },
-        {
-          "questionId": "q2-season-02-053",
-          "score": 0.333,
-          "matchId": "q2-season-02-045",
-          "template": "right-triangle-perimeter-area-reconstruction"
-        },
-        {
-          "questionId": "q2-season-02-059",
-          "score": 0.333,
+          "questionId": "q2-season-02-019",
           "matchId": "q2-season-02-025",
-          "template": "identity-square-proof"
+          "matchSeason": 2,
+          "score": 0.667,
+          "template": "unit-circle-180-boundary",
+          "matchTemplate": "identity-square-proof"
+        },
+        {
+          "questionId": "q2-season-03-003",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.643,
+          "template": "exponent-product-inverse",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
+        },
+        {
+          "questionId": "q2-season-02-017",
+          "matchId": "q2-season-02-026",
+          "matchSeason": 2,
+          "score": 0.625,
+          "template": "unit-circle-cos-quadrant-tan-cot",
+          "matchTemplate": "tan-cot-equality-quadrant"
+        },
+        {
+          "questionId": "q2-season-03-022",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.615,
+          "template": "rational-power-equation-27",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
+        },
+        {
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-03-027",
+          "matchSeason": 3,
+          "score": 0.6,
+          "template": "tan-cot-sum-quadrant-synthesis",
+          "matchTemplate": "rational-power-quotient-recover-root-sum"
+        },
+        {
+          "questionId": "q2-season-03-016",
+          "matchId": "q2-season-03-022",
+          "matchSeason": 3,
+          "score": 0.6,
+          "template": "cube-root-equation-reverse",
+          "matchTemplate": "rational-power-equation-27"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-001",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-003",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-005",
+          "matchSeason": "MA",
+          "score": 0.6,
+          "template": "compare-negative-rational-powers",
+          "matchTemplate": "legacy-error-id"
+        },
+        {
+          "questionId": "q2-season-02-029",
+          "matchId": "q2-season-02-031",
+          "matchSeason": 2,
+          "score": 0.583,
+          "template": "sine-square-cos-simplify",
+          "matchTemplate": "tan-denominator-identity"
+        }
+      ],
+      "nearDuplicateReviewNotes": [
+        {
+          "questionId": "q2-season-03-024",
+          "matchId": "q2-season-03-029",
+          "score": 0.714,
+          "reviewNote": "ریشه‌گیری تو‌در‌تو با توان گویا با بسط حاصل‌ضرب دو دوجمله‌ای فرق دارد؛ شباهت واژگانی از نمادهای جبری است."
+        },
+        {
+          "questionId": "q2-season-02-043",
+          "matchId": "q2-season-02-050",
+          "score": 0.688,
+          "reviewNote": "یکی از sin و علامت cos برای tan+cot استفاده می‌کند؛ دیگری از تفاضل مربع‌ها و علامت حاصل‌ضرب برای tan. ورودی و استنتاج یکسان نیست."
+        },
+        {
+          "questionId": "q2-season-02-019",
+          "matchId": "q2-season-02-025",
+          "score": 0.667,
+          "reviewNote": "نقطهٔ مرزی دایرهٔ واحد با اثبات اتحاد بنیادی مسیر حل مشترک ندارد."
+        },
+        {
+          "questionId": "q2-season-03-003",
+          "matchId": "q2-season-03-027",
+          "score": 0.643,
+          "reviewNote": "q003 معادلهٔ حاصل‌ضرب توان‌های صحیح را حل می‌کند؛ q027 پس از تقسیم توان‌های گویا، پایه را بازیابی و دو ریشه را جمع می‌کند."
+        },
+        {
+          "questionId": "q2-season-02-017",
+          "matchId": "q2-season-02-026",
+          "score": 0.625,
+          "reviewNote": "بازسازی tan و cot از cos معلوم با یافتن زاویه از شرط tan=cot دو استنتاج متفاوت‌اند."
+        },
+        {
+          "questionId": "q2-season-03-022",
+          "matchId": "q2-season-03-027",
+          "score": 0.615,
+          "reviewNote": "q022 معکوس‌سازی مستقیم یک توان گویاست؛ q027 نسبت دو توان را ساده می‌کند و سپس مجموع دو ریشه را می‌خواهد."
+        },
+        {
+          "questionId": "q2-season-03-025",
+          "matchId": "q-roots-simplify-001",
+          "score": 0.6,
+          "reviewNote": "مقایسهٔ توان‌های گویای منفی با تشخیص خطای پخش ریشه روی جمع/تفریق متفاوت است؛ مهارت‌ها و پاسخ‌گویی متفاوت‌اند."
+        },
+        {
+          "questionId": "q2-season-02-021",
+          "matchId": "q2-season-02-042",
+          "score": 0.579,
+          "reviewNote": "تشخیص نقطهٔ محور از sin=−1 با بازیابی زاویه از مجموع sin و cos متفاوت است."
+        },
+        {
+          "questionId": "q2-season-02-029",
+          "matchId": "q2-season-02-031",
+          "score": 0.583,
+          "reviewNote": "ساده‌سازی sin²/cos² با تبدیل مخرج tan به اتحاد بنیادی، هدف و زنجیرهٔ تبدیل متفاوت دارند."
+        },
+        {
+          "questionId": "q2-season-03-029",
+          "matchId": "q2-season-03-033",
+          "score": 0.571,
+          "reviewNote": "بسط چندجمله‌ای با اتحاد مزدوج رادیکال‌ها صرفاً نمادهای مشترک دارند."
         }
       ]
     },
@@ -2967,6 +3102,37 @@
         "reviewNote": "Revised to a 3–4–5 triangle ratio reconstruction and cos−tan difference; distinct from the two sum/product identity items."
       }
     ],
-    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation."
+    "manualVerification": "Each new answer was independently re-solved; each distractor was checked against the conditions or calculation.",
+    "examResearchThisRun": [
+      {
+        "sourceName": "بخون — پنج مجموعهٔ نمونه‌سؤال فصل دوم (تهیه‌شده توسط استادان بشیری، شرفی، لهراب، اسکندری و قادری)",
+        "sourceYear": "صفحهٔ معرفی: ۱۴۰۳؛ سال فایل‌های PDF نامشخص",
+        "sourceUrl": "https://bekhun.com/exam-season2-math10/",
+        "questionReference": "پنج PDF در جدول دانلود فهرست شده‌اند؛ شمارهٔ سؤال منفرد در این اجرا قابل بازیابی نبود و دانلودها خطای 502 دادند.",
+        "adaptationNote": "برای بررسی تنوع تیپ‌های آزمونی استفاده شد؛ چون محتوای PDFها قابل دریافت نبود، هیچ سؤال مشخصی به این منبع نسبت داده نشد."
+      },
+      {
+        "sourceName": "Riaziat_m — نمونه‌سؤال تشریحی فصل دوم، سری‌های ۲ تا ۴",
+        "sourceYear": "نامشخص",
+        "sourceUrl": "https://t.me/riaziat_m/118",
+        "questionReference": "پست‌های ۱۱۸، ۱۲۱ و ۱۲۶ فایل‌های فصل دوم مثلثات سری دوم، سوم و چهارم را فهرست می‌کنند؛ شمارهٔ سؤال منفرد در نمای عمومی دیده نشد.",
+        "adaptationNote": "فقط فهرست فایل‌ها بررسی شد؛ بدون دسترسی به متن PDFها هیچ سؤال جدیدی به این منبع منتسب نشد."
+      },
+      {
+        "sourceName": "یادستان — آزمون فصل دوم مثلثات",
+        "sourceYear": "نامشخص",
+        "sourceUrl": "https://yaadestan.com/school/math-10/ch-2-trigonometry",
+        "questionReference": "صفحه، آزمون ۳۰سؤالی برای سه درس فصل دوم را معرفی می‌کند.",
+        "adaptationNote": "برای بازبینی پوشش مهارت‌ها استفاده شد؛ این مجموعه تمرینی/آموزشی است و به‌عنوان امتحان رسمی مدرسه معرفی نشده است."
+      }
+    ],
+    "revisedQuestionIds": [
+      "q2-season-02-046",
+      "q2-season-02-048",
+      "q2-season-02-056",
+      "q2-season-02-057"
+    ],
+    "distinctFamilyCount": 8,
+    "sourcePagesWithinAssignedChapter": true
   }
 }
