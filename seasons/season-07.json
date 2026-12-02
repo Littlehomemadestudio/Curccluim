@@ -8,8 +8,8 @@
     170
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۷، صفحات چاپی ۱۴۱–۱۷۰؛ سه درس احتمال یا اندازه‌گیری شانس، مقدمه‌ای بر علم آمار/جامعه و نمونه، متغیر و انواع آن.",
-  "totalQuestions": 39,
-  "examInspiredQuestions": 39,
+  "totalQuestions": 47,
+  "examInspiredQuestions": 46,
   "examSources": [
     {
       "id": "ch7-aligebra-sample",
@@ -163,6 +163,33 @@
       "questionRef": "فهرست ۷ سؤال کنکور داخل و خارج ۱۳۹۸ تا ۱۴۰۲؛ صفحهٔ فهرست قابل مشاهده بود، متن کامل سؤال‌ها در این اجرا دسترسی نداشت.",
       "adaptationNote": "برای ثبت مرجع آزمون واقعی؛ چون متن سؤال‌ها باز نشد، هیچ سؤال جدیدی به این منبع نسبت داده نشده است.",
       "questionIds": []
+    },
+    {
+      "id": "ch7-konkour-official-index",
+      "sourceName": "کنکورهای رسمی سازمان سنجش — فصل ۷ ریاضی دهم (نمایهٔ سؤال‌ها در 1xAI)",
+      "year": "۱۳۹۹، ۱۴۰۳، ۱۴۰۴",
+      "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-7",
+      "questionRef": "تجربی ۱۴۰۳ نوبت اول سؤال ۱۳۱ و ریاضی ۱۴۰۳ نوبت دوم سؤال ۱۲۹؛ تجربی ۱۴۰۴ نوبت دوم سؤال‌های ۱۳۵ و ۱۳۶؛ تجربی ۱۳۹۹ سؤال ۱۵۱.",
+      "adaptationNote": "از سبک شمارش حالت‌های مرتب، انتخاب سه‌تایی و احتمالِ انتخاب بدون جایگذاری ایده گرفته شد؛ رویدادها، اعداد، شرط‌ها و گزینه‌های سؤال‌های تازه متفاوت‌اند و متن رسمی بازنویسی نشده است.",
+      "questionIds": [
+        "q2-season-07-040",
+        "q2-season-07-042",
+        "q2-season-07-043",
+        "q2-season-07-044",
+        "q2-season-07-045"
+      ]
+    },
+    {
+      "id": "ch7-yaadestan-exam-27",
+      "sourceName": "یادستان — آزمون ۲۰ دقیقه‌ای ۲۷ سؤالی فصل ۷ آمار و احتمال",
+      "year": null,
+      "url": "https://yaadestan.com/school/math-10/ch-7-statistics-probability/",
+      "questionRef": "آزمون فصل ۷ و اهداف درس‌های ۲ و ۳: تشخیص جامعه/نمونه، اندازهٔ نمونه و طبقه‌بندی متغیرها؛ شمارهٔ دقیق پرسش در صفحهٔ عمومی برای این دو ایده مشخص نشده است.",
+      "adaptationNote": "قالب آزمون و دامنهٔ مهارت‌ها بررسی شد؛ دو پرسش تازه با موقعیت و استدلال مستقل ساخته شدند و متن آزمون کپی نشده است.",
+      "questionIds": [
+        "q2-season-07-046",
+        "q2-season-07-047"
+      ]
     }
   ],
   "questions": [
@@ -2077,44 +2104,432 @@
       "examSourceIds": [
         "ch7-yaadestan-test"
       ]
+    },
+    {
+      "id": "q2-season-07-040",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        147
+      ],
+      "bookPage": 143,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "two-dice-gap-two",
+      "fingerprint": "s7-original-040",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دو تاس سالم و متمایز را هم‌زمان می‌اندازیم. احتمال اینکه اختلاف دو عدد ظاهرشده از نظر قدرمطلق دقیقاً <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> باشد، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/9</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">فضای نمونه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6×6=36</span> عضو هم‌شانس دارد. زوج‌های مرتب با اختلاف قدرمطلق <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> عبارت‌اند از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,3),(2,4),(3,5),(4,6)</span> و وارونۀ آن‌ها؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> حالت مطلوب داریم. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=8/36=2/9</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">چون تاس‌ها متمایزند، زوج‌های مرتب را بشمار؛ هر جفت عدد متفاوت دو ترتیب دارد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای عدد کوچک‌تر، چهار انتخاب ممکن وجود دارد: ۱ تا ۴.</p>",
+        "<p dir=\"rtl\">هر یک از چهار جفت را می‌توان با دو ترتیب نوشت؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> حالت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در دو تاس متمایز، نتیجه‌ها زوج مرتب‌اند؛ جابه‌جایی دو عدد یک حالت تازه می‌سازد.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن فقط چهار جفت بدون در نظر گرفتن ترتیب تاس قرمز و آبی.</p>",
+      "optionFeedback": [
+        "",
+        "این کسر تعداد حالت‌های مطلوب را کمتر از مقدار واقعی می‌شمارد.",
+        "این کسر فقط بخشی از ترتیب‌های مجاز را در نظر می‌گیرد.",
+        "این مقدار تعداد حالت‌های مطلوب را بیش از حد می‌شمارد."
+      ],
+      "estimatedSeconds": 55,
+      "examSourceIds": [
+        "ch7-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-07-041",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-events",
+      "skillName": "پیشامدهای مرکب",
+      "sourcePages": [
+        144,
+        148
+      ],
+      "bookPage": 148,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "nested-even-sum-events",
+      "fingerprint": "s7-original-041",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دو تاس سالم را می‌اندازیم. پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> یعنی «مجموع دو عدد زوج باشد» و پیشامد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> یعنی «هر دو عدد فرد باشند». دانش‌آموزی می‌گوید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B</span> ناسازگارند و احتمال اجتماعشان برابر مجموع احتمال‌هایشان است. کدام مقدار درست است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/12</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">اگر هر دو عدد فرد باشند، مجموع آن‌ها حتماً زوج است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">B⊆A</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A∪B=A</span>. از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت مرتب، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span> حالت مجموع زوج دارند؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P(A∪B)=18/36=1/2</span>. دو پیشامد ناسازگار نیستند.</p>",
+      "conceptHint": "<p dir=\"rtl\">به جای جمع احتمال‌ها، بررسی کن آیا رخ دادن B الزاماً رخ دادن A را به دنبال دارد یا نه.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مجموع دو عدد فرد همیشه زوج است؛ پس هر عضو B در A نیز قرار دارد.</p>",
+        "<p dir=\"rtl\">بنابراین اجتماع همان A است؛ تعداد حالت‌های مجموع زوج را از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت بشمار.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">اگر یک پیشامد زیرمجموعهٔ پیشامد دیگر باشد، اجتماع آن‌ها برابر پیشامد بزرگ‌تر است و دو پیشامد ناسازگار نیستند.</p>",
+      "commonMistake": "<p dir=\"rtl\">اشتباه گرفتن «دو توصیف متفاوت» با «دو پیشامد ناسازگار»؛ باید اشتراک را بررسی کرد.</p>",
+      "optionFeedback": [
+        "",
+        "این مقدار از جمع دو احتمال بدون کم کردن اشتراک به دست می‌آید.",
+        "این مقدار فقط احتمال B است، نه اجتماع.",
+        "این مقدار تعداد حالت‌های زوج را کامل نمی‌شمارد."
+      ],
+      "estimatedSeconds": 65,
+      "examSourceIds": [],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-07-042",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        146,
+        147
+      ],
+      "bookPage": 147,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "unknown-green-count-both-green",
+      "fingerprint": "s7-original-042",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">در کیسه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> مهرهٔ سیاه و تعدادی مهرهٔ سبز وجود دارد. دو مهره را هم‌زمان و بدون جایگذاری برمی‌داریم. اگر احتمال اینکه هر دو مهره سبز باشند <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2/7</span> باشد، تعداد مهره‌های سبز چندتاست؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>"
+      ],
+      "correctIndex": 1,
+      "solution": "<p dir=\"rtl\">اگر تعداد مهره‌های سبز را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x</span> بگیریم، تعداد انتخاب‌های هم‌شانس دو مهره <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(x+3,2)</span> و تعداد انتخاب‌های دو مهرهٔ سبز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(x,2)</span> است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(x,2)/C(x+3,2)=2/7</span>. با ساده‌سازی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7x(x-1)=2(x+3)(x+2)</span>; بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5x^2-17x-12=0=(5x+3)(x-4)</span>. چون x تعداد مهره است، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=4</span> پذیرفته می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">تعداد کل انتخاب‌های دوتایی و تعداد انتخاب‌های دوتاییِ سبز را با ترکیب بنویس.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اگر x مهرهٔ سبز باشد، کل مهره‌ها x+3 است؛ ترتیب برداشتن مهم نیست.</p>",
+        "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(x,2)/C(x+3,2)=2/7</span> را ساده کن و ریشهٔ مثبت صحیح را انتخاب کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">احتمال در انتخاب هم‌زمان از نسبت تعداد زیرمجموعه‌های مطلوب به تعداد کل زیرمجموعه‌های هم‌اندازه به دست می‌آید؛ اینجا تعداد کل نامعلوم است.</p>",
+      "commonMistake": "<p dir=\"rtl\">ترتیب برداشتن را مهم دانستن یا تعداد مهره‌های سبز را با کل مهره‌ها اشتباه گرفتن.</p>",
+      "optionFeedback": [
+        "برای سه مهرهٔ سبز، نسبت انتخاب دو سبز به کل انتخاب‌ها برابر این کسر نیست.",
+        "",
+        "برای پنج مهرهٔ سبز، احتمال دو سبز برابر این مقدار نیست.",
+        "برای شش مهرهٔ سبز نیز نسبت ترکیب‌ها با مقدار داده‌شده برابر نمی‌شود."
+      ],
+      "estimatedSeconds": 100,
+      "examSourceIds": [
+        "ch7-konkour-official-index"
+      ],
+      "correctAnswer": "2",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-07-043",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        146,
+        147
+      ],
+      "bookPage": 147,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "sum-of-two-equals-third",
+      "fingerprint": "s7-original-043",
+      "difficulty": 4,
+      "questionType": "application",
+      "question": "<p dir=\"rtl\">سه عدد متمایز را به‌طور هم‌زمان و با شانس برابر از مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{1,2,3,4,5,6,7,8,9}</span> انتخاب می‌کنیم. احتمال اینکه بزرگ‌ترین عدد برابر مجموع دو عدد دیگر باشد، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4/21</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/21</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/6</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">کل انتخاب‌های سه‌تایی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(9,3)=84</span> است. اگر دو عدد کوچک‌تر را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a<b</span> بگیریم، بزرگ‌ترین عدد باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b</span> باشد و شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b≤9</span> برقرار بماند. برای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a=1,2,3,4</span> به‌ترتیب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7,5,3,1</span> انتخاب برای b داریم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">16</span> حالت مطلوب. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=16/84=4/21</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">چون انتخاب هم‌زمان است، کل فضا با ترکیب شمرده می‌شود؛ برای حالت مطلوب، دو عدد کوچک‌تر را تعیین کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">در هر سه‌تایی مطلوب، بزرگ‌ترین عدد یکتا و برابر مجموع دو عدد کوچک‌تر است.</p>",
+        "<p dir=\"rtl\">زوج‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a<b</span> را با شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b≤9</span> بشمار: برای aهای ۱ تا ۴ تعدادها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7,5,3,1</span> است.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">برای انتخاب هم‌زمان از ترکیب استفاده می‌کنیم؛ شرط روی بزرگ‌ترین عضو، شمارش حالت‌های مطلوب را به شمارش زوج‌های کوچک‌تر تبدیل می‌کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن ترتیب‌های مختلف یک سه‌تایی به عنوان حالت‌های جدا یا دوباره شمردن یک سه‌تایی.</p>",
+      "optionFeedback": [
+        "",
+        "این کسر چند زوج مجاز را بیش از تعداد واقعی می‌شمارد.",
+        "این کسر بخشی از زوج‌های مجاز را حذف می‌کند.",
+        "این کسر تعداد کل انتخاب‌های سه‌تایی را نادرست در نظر می‌گیرد."
+      ],
+      "estimatedSeconds": 100,
+      "examSourceIds": [
+        "ch7-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-07-044",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        149,
+        151
+      ],
+      "bookPage": 149,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "fixed-endpoints-random-permutation",
+      "fingerprint": "s7-original-044",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">شش کارت با حروف متمایز را به‌تصادف در یک ردیف می‌چینیم. احتمال اینکه دو حرف مشخص، دو سر ردیف را اشغال کنند (با هر ترتیبی)، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/15</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/12</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/30</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/10</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">کل چیدمان‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6!</span> است. برای دو حرف مشخص در دو سر ردیف، دو ترتیب برای دو سر و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> ترتیب برای چهار حرف میانی داریم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×4!</span> حالت مطلوب است. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=2×4!/6!=48/720=1/15</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای احتمال چیدمان، تعداد چیدمان‌های مطلوب را بر تعداد کل جایگشت‌ها تقسیم کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تعداد کل چیدمان‌های شش کارت برابر شش فاکتوریل است.</p>",
+        "<p dir=\"rtl\">دو حرف مشخص می‌توانند دو سر را در دو ترتیب بگیرند؛ چهار حرف باقی‌مانده را در وسط بچین.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">وقتی همهٔ جایگشت‌ها هم‌شانس‌اند، احتمال یک شرطِ چیدمانی از نسبت تعداد چیدمان‌های مطلوب به کل چیدمان‌ها به دست می‌آید.</p>",
+      "commonMistake": "<p dir=\"rtl\">دو سر ردیف را ثابت فرض کردن بدون در نظر گرفتن دو ترتیب ممکنِ دو حرف مشخص.</p>",
+      "optionFeedback": [
+        "",
+        "این مقدار یکی از دو ترتیب ممکنِ دو حرف در دو سر را حذف می‌کند.",
+        "این مقدار تعداد چیدمان‌های مطلوب را کمتر از مقدار واقعی می‌شمارد.",
+        "این مقدار بیش از حالت‌های مجاز را مطلوب حساب می‌کند."
+      ],
+      "estimatedSeconds": 65,
+      "examSourceIds": [
+        "ch7-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-07-045",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l1",
+      "skill": "probability-basics",
+      "skillName": "احتمال پایه",
+      "sourcePages": [
+        142,
+        147
+      ],
+      "bookPage": 143,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "ordered-dice-odd-sum",
+      "fingerprint": "s7-original-045",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">دو تاس سالم و متمایز را می‌اندازیم. احتمال اینکه عدد تاس نخست از عدد تاس دوم کوچک‌تر باشد و مجموع دو عدد فرد شود، کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/18</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">مجموع فرد زمانی رخ می‌دهد که یکی از دو عدد فرد و دیگری زوج باشد. سه عدد فرد و سه عدد زوج داریم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3=9</span> جفتِ بدون ترتیب با دو نوع زوج‌وفرد وجود دارد. از هر جفتِ متفاوت، دقیقاً یک ترتیب شرطِ «تاس نخست کوچک‌تر باشد» را برآورده می‌کند. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> حالت مطلوب از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت داریم و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=9/36=1/4</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">ابتدا شرط فرد بودن مجموع را به نوع زوج‌وفرد دو عدد تبدیل کن؛ سپس شرط ترتیب را اعمال کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای مجموع فرد، باید دقیقاً یک عدد فرد و یک عدد زوج ظاهر شود.</p>",
+        "<p dir=\"rtl\">از هر جفتِ فرد-زوج فقط یکی از دو ترتیب، تاس نخست را کوچک‌تر می‌کند.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">این مسئله دو شرط را ترکیب می‌کند: زوج‌وفرد بودن مجموع و ترتیب دو تاس متمایز.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن هر جفتِ فرد-زوج در هر دو ترتیب، با وجود شرط کوچک‌تر بودن تاس نخست.</p>",
+      "optionFeedback": [
+        "",
+        "این مقدار همهٔ جفت‌های فرد-زوج را در دو ترتیب می‌شمارد.",
+        "این مقدار بخشی از ترتیب‌های مجاز را دوباره می‌شمارد.",
+        "این مقدار شرط کوچک‌تر بودن تاس نخست را نادیده می‌گیرد."
+      ],
+      "estimatedSeconds": 85,
+      "examSourceIds": [
+        "ch7-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-07-046",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l3",
+      "skill": "stats-variable-types",
+      "skillName": "متغیر و انواع آن",
+      "sourcePages": [
+        166,
+        168
+      ],
+      "bookPage": 167,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "temperature-vs-ordered-air-quality",
+      "fingerprint": "s7-original-046",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">در یک گزارش هواشناسی، دو ویژگی ثبت می‌شود: «دمای هوا بر حسب درجهٔ سلسیوس» و «سطح کیفیت هوا» با سه مقدارِ مرتب‌شدهٔ نامطلوب، متوسط و مطلوب. کدام طبقه‌بندی درست است؟</p>",
+      "options": [
+        "دمای هوا: کمی پیوسته؛ کیفیت هوا: کیفی ترتیبی",
+        "دمای هوا: کمی گسسته؛ کیفیت هوا: کیفی اسمی",
+        "دمای هوا: کیفی ترتیبی؛ کیفیت هوا: کمی پیوسته",
+        "دمای هوا: کیفی اسمی؛ کیفیت هوا: کمی گسسته"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">دما یک اندازه‌گیری عددی است و می‌تواند مقدارهای حقیقی بین دو درجهٔ صحیح بگیرد؛ پس متغیر کمی پیوسته است. سطح کیفیت هوا صفتی با ترتیب طبیعی نامطلوب، متوسط و مطلوب است؛ بنابراین کیفی ترتیبی است.</p>",
+      "conceptHint": "<p dir=\"rtl\">برای هر ویژگی بپرس: آیا مقدار آن اندازه‌گیری عددی است یا یک دسته/صفت؟ اگر دسته است، آیا ترتیب طبیعی دارد؟</p>",
+      "hints": [
+        "<p dir=\"rtl\">دما اندازه‌گیری است، نه شمارش؛ بین دو مقدار ثبت‌شده نیز می‌تواند مقدارهای میانی داشته باشد.</p>",
+        "<p dir=\"rtl\">سه سطح کیفیت، دسته‌های دارای ترتیب طبیعی‌اند و فاصلهٔ عددی اندازه‌گیری‌شده‌ای میان آن‌ها تعریف نشده است.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">متغیر کمی پیوسته با اندازه‌گیری به دست می‌آید؛ متغیر کیفی ترتیبی دسته‌هایی دارد که ترتیب طبیعی دارند.</p>",
+      "commonMistake": "<p dir=\"rtl\">اشتباه گرفتن تعداد درجه‌های ثبت‌شده با گسسته بودن دما یا کمی دانستن هر دسته‌ای که بتوان به آن عدد نسبت داد.</p>",
+      "optionFeedback": [
+        "",
+        "",
+        "دما صفت کیفی نیست و کیفیت هوا نیز مقدار عددیِ اندازه‌گیری‌شده نیست.",
+        "هیچ‌یک از دو ویژگی، با این طبقه‌بندی سازگار نیست."
+      ],
+      "estimatedSeconds": 60,
+      "examSourceIds": [
+        "ch7-yaadestan-exam-27"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-07-047",
+      "chapterId": "ch7",
+      "sectionId": "ch7-l2",
+      "skill": "stats-population-sample",
+      "skillName": "جامعه و نمونه",
+      "sourcePages": [
+        156,
+        158
+      ],
+      "bookPage": 157,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "repeated-responses-sample-unit",
+      "fingerprint": "s7-original-047",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">مدرسه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">900</span> دانش‌آموز دارد. برای برآورد سهم دانش‌آموزانی که پیاده به مدرسه می‌آیند، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span> دانش‌آموز از فهرست کل مدرسه به‌طور تصادفی انتخاب می‌شوند. هرکدام دو بار به همان پرسش پاسخ می‌دهند و در مجموع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span> نفر از این <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span> دانش‌آموز پیاده‌روی را گزارش می‌کنند. کدام گزارش درست است؟</p>",
+      "options": [
+        "جامعه ۹۰۰ دانش‌آموز، نمونه ۶۰ دانش‌آموز و برآورد ۲۷۰ دانش‌آموز پیاده‌رو",
+        "جامعه ۹۰۰ دانش‌آموز، نمونه ۱۲۰ پاسخ و برآورد ۱۳۵ دانش‌آموز",
+        "جامعه ۶۰ دانش‌آموز، نمونه ۱۸ دانش‌آموز و برآورد ۲۷۰ دانش‌آموز",
+        "جامعه ۹۰۰ دانش‌آموز، نمونه ۶۰ دانش‌آموز و برآورد ۱۸۰ دانش‌آموز"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">جامعه همهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">900</span> دانش‌آموزان مدرسه است. نمونه شامل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">60</span> دانش‌آموزِ متمایز است؛ پاسخ دوبارهٔ همان افراد، عضو تازه‌ای به نمونه اضافه نمی‌کند. نسبت مشاهده‌شده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18/60=0.3</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">30%</span> است؛ بنابراین برآورد تعداد دانش‌آموزان پیاده‌رو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0.3×900=270</span> نفر است.</p>",
+      "conceptHint": "<p dir=\"rtl\">اندازهٔ نمونه بر اساس تعداد افرادِ متمایز انتخاب‌شده تعیین می‌شود، نه تعداد دفعاتی که هر فرد پاسخ می‌دهد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دو پاسخ از یک دانش‌آموز همچنان متعلق به همان عضو نمونه است؛ پس نمونه ۶۰ نفر دارد.</p>",
+        "<p dir=\"rtl\">نسبت پیاده‌روها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18/60</span> است؛ این نسبت را در اندازهٔ جامعه ضرب کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در پژوهش آماری، واحد نمونه فرد یا شیء انتخاب‌شده است؛ تکرار اندازه‌گیری از همان عضو، اندازهٔ نمونه را افزایش نمی‌دهد.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن دو پاسخ هر دانش‌آموز به عنوان دو عضو مستقل نمونه.</p>",
+      "optionFeedback": [
+        "",
+        "",
+        "جامعه، همهٔ دانش‌آموزان مورد مطالعه است؛ ۶۰ نفر فقط نمونه‌اند.",
+        "این برآورد از نسبت نادرست ۲۰ درصد استفاده می‌کند."
+      ],
+      "estimatedSeconds": 90,
+      "examSourceIds": [
+        "ch7-yaadestan-exam-27"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
     }
   ],
   "auditSummary": {
-    "run": "run-2",
-    "totalQuestions": 39,
+    "run": "run-3",
+    "totalQuestions": 47,
     "tierDistribution": {
       "1": 4,
       "2": 10,
-      "3": 15,
-      "4": 10
+      "3": 19,
+      "4": 14
     },
     "lessonCoverage": {
-      "ch7-l1": 20,
-      "ch7-l2": 11,
-      "ch7-l3": 8
+      "ch7-l1": 26,
+      "ch7-l2": 12,
+      "ch7-l3": 9
     },
     "skillCoverage": {
-      "probability-basics": 8,
+      "probability-basics": 13,
       "probability-complement": 4,
-      "probability-events": 8,
-      "stats-population-sample": 11,
-      "stats-variable-types": 8,
-      "stats-central": 0
+      "probability-events": 9,
+      "stats-population-sample": 12,
+      "stats-variable-types": 9
     },
     "familyDistribution": {
-      "direct": 10,
+      "direct": 12,
       "conceptual": 4,
-      "multi-step": 5,
-      "application": 4,
-      "reverse": 5,
-      "comparison": 5,
-      "error-id": 4,
-      "challenge": 2
+      "multi-step": 6,
+      "application": 5,
+      "reverse": 6,
+      "comparison": 6,
+      "error-id": 5,
+      "challenge": 3
     },
-    "highTierCount": 25,
-    "highTierPct": 64.1,
-    "tier4Count": 10,
-    "tier4Pct": 25.64,
+    "highTierCount": 33,
+    "highTierPct": 70.21,
+    "tier4Count": 14,
+    "tier4Pct": 29.79,
+    "newQuestionsAdded": 8,
+    "newQuestionTierDistribution": {
+      "3": 4,
+      "4": 4
+    },
+    "newQuestionHighTierPct": 100,
+    "newQuestionTier4Pct": 50,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -2126,15 +2541,22 @@
     "nearDuplicateAudit": true,
     "formulaIsolationAudit": true,
     "allMathLTR": true,
+    "duplicateAudit": {
+      "repositorySeasonFilesChecked": 7,
+      "repositoryQuestionsChecked": 411,
+      "mathArenaBankQuestionsChecked": 732,
+      "exactIdCollisions": 0,
+      "fingerprintCollisions": 0
+    },
     "scopeNotes": [
-      "پوشش سه درس فصل ۷: احتمال، متمم/پیشامدها، جامعه/نمونه و انواع متغیر.",
-      "run-2: چهار سؤال تازه برای تعمیق جامعه/نمونه و فرایند علم آمار؛ هر چهار tier3/4 و دو tier4.",
-      "مهارت stats-central در فرادادهٔ MA است، اما میانگین/میانه/مد در صفحات چاپی ۱۴۱–۱۷۰ کتاب یافت نشد؛ عمداً سؤال خارج از منبع اضافه نشد.",
-      "متغیرها با ۸ سؤال موجود پوشش دارند؛ سؤال جدیدی در این مهارت اضافه نشد تا از تکرار دسته‌بندی‌های هم‌مسیر جلوگیری شود.",
-      "فهرست آزمون کنکور فصل ۷ ثبت شد، اما متن کامل سؤال‌ها در این اجرا دسترسی نداشت و به آن سؤال جدیدی نسبت داده نشده."
+      "این فایل فقط فصل ۷ کتاب را پوشش می‌دهد؛ هیچ فصل دیگری تغییر نکرد.",
+      "در این اجرا ۸ سؤال تازه افزوده شد؛ ۴ سؤال سخت و ۴ سؤال خبره؛ پاسخ‌ها و گزینه‌های نادرست دوباره محاسبه شدند.",
+      "همهٔ هفت فایل فصل‌های مخزن و بانک فعلی MA برای شناسه و اثرانگشت بررسی شدند.",
+      "فرمول‌ها در span جداشدهٔ LTR و متن فارسی در بلوک RTL قرار دارد.",
+      "میانگین، میانه و مد در صفحات چاپی ۱۴۱ تا ۱۷۰ این کتاب نیست؛ عمداً سؤال خارج از محدوده اضافه نشد."
     ]
   },
-  "lastReviewedAt": "2026-12-01",
+  "lastReviewedAt": "2026-12-02",
   "coverageNotes": [
     "مهارت stats-central در فرادادهٔ MA دیده می‌شود، اما در صفحات چاپی ۱۴۱ تا ۱۷۰ کتاب بارگذاری‌شده، میانگین/میانه/مد یافت نشد؛ به‌دلیل دامنهٔ فقط کتاب، سؤال از این مهارت خارج از فصل اضافه نشده است."
   ]
