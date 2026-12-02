@@ -9,7 +9,7 @@
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۷، صفحات چاپی ۱۴۱–۱۷۰؛ سه درس احتمال یا اندازه‌گیری شانس، مقدمه‌ای بر علم آمار/جامعه و نمونه، متغیر و انواع آن.",
   "totalQuestions": 47,
-  "examInspiredQuestions": 46,
+  "examInspiredQuestions": 45,
   "examSources": [
     {
       "id": "ch7-aligebra-sample",
@@ -169,14 +169,13 @@
       "sourceName": "کنکورهای رسمی سازمان سنجش — فصل ۷ ریاضی دهم (نمایهٔ سؤال‌ها در 1xAI)",
       "year": "۱۳۹۹، ۱۴۰۳، ۱۴۰۴",
       "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-7",
-      "questionRef": "تجربی ۱۴۰۳ نوبت اول سؤال ۱۳۱ و ریاضی ۱۴۰۳ نوبت دوم سؤال ۱۲۹؛ تجربی ۱۴۰۴ نوبت دوم سؤال‌های ۱۳۵ و ۱۳۶؛ تجربی ۱۳۹۹ سؤال ۱۵۱.",
+      "questionRef": "تجربی ۱۴۰۳ نوبت اول سؤال ۱۳۱؛ تجربی ۱۴۰۴ نوبت دوم سؤال‌های ۱۳۵ و ۱۳۶؛ تجربی ۱۳۹۹ سؤال ۱۵۱.",
       "adaptationNote": "از سبک شمارش حالت‌های مرتب، انتخاب سه‌تایی و احتمالِ انتخاب بدون جایگذاری ایده گرفته شد؛ رویدادها، اعداد، شرط‌ها و گزینه‌های سؤال‌های تازه متفاوت‌اند و متن رسمی بازنویسی نشده است.",
       "questionIds": [
         "q2-season-07-040",
         "q2-season-07-042",
         "q2-season-07-043",
-        "q2-season-07-044",
-        "q2-season-07-045"
+        "q2-season-07-044"
       ]
     },
     {
@@ -2351,43 +2350,41 @@
       "skillName": "احتمال پایه",
       "sourcePages": [
         142,
-        147
+        146
       ],
-      "bookPage": 143,
+      "bookPage": 145,
       "family": "challenge",
       "familyLabel": "چالشی",
       "tier": 4,
       "tierLabel": "خبره",
-      "template": "ordered-dice-odd-sum",
+      "template": "four-toss-no-adjacent-heads",
       "fingerprint": "s7-original-045",
       "difficulty": 4,
       "questionType": "challenge",
-      "question": "<p dir=\"rtl\">دو تاس سالم و متمایز را می‌اندازیم. احتمال اینکه عدد تاس نخست از عدد تاس دوم کوچک‌تر باشد و مجموع دو عدد فرد شود، کدام است؟</p>",
+      "question": "<p dir=\"rtl\">یک سکهٔ سالم را <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> بار می‌اندازیم. احتمال اینکه در هیچ دو پرتابِ پیاپی، هر دو رو نیایند، کدام است؟</p>",
       "options": [
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/4</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/3</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/18</span>",
-        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>"
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1/2</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3/8</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7/16</span>"
       ],
       "correctIndex": 0,
-      "solution": "<p dir=\"rtl\">مجموع فرد زمانی رخ می‌دهد که یکی از دو عدد فرد و دیگری زوج باشد. سه عدد فرد و سه عدد زوج داریم؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3=9</span> جفتِ بدون ترتیب با دو نوع زوج‌وفرد وجود دارد. از هر جفتِ متفاوت، دقیقاً یک ترتیب شرطِ «تاس نخست کوچک‌تر باشد» را برآورده می‌کند. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> حالت مطلوب از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">36</span> حالت داریم و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=9/36=1/4</span>.</p>",
-      "conceptHint": "<p dir=\"rtl\">ابتدا شرط فرد بودن مجموع را به نوع زوج‌وفرد دو عدد تبدیل کن؛ سپس شرط ترتیب را اعمال کن.</p>",
+      "solution": "<p dir=\"rtl\">کل رشته‌های ممکن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2^4=16</span> است. اگر پرتاب نخست پشت باشد، سه پرتاب بعدی باید رشته‌ای بدون دو روی پیاپی بسازند؛ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> رشتهٔ مجاز دارند. اگر پرتاب نخست رو باشد، پرتاب دوم باید پشت باشد و برای دو پرتاب آخر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> رشتهٔ مجاز می‌ماند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5+3=8</span> رشته مطلوب‌اند و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">P=8/16=1/2</span>.</p>",
+      "conceptHint": "<p dir=\"rtl\">فضای نمونهٔ چهار پرتاب را هم‌شانس بگیر و بر اساس نتیجهٔ پرتاب نخست حالت‌بندی کن.</p>",
       "hints": [
-        "<p dir=\"rtl\">برای مجموع فرد، باید دقیقاً یک عدد فرد و یک عدد زوج ظاهر شود.</p>",
-        "<p dir=\"rtl\">از هر جفتِ فرد-زوج فقط یکی از دو ترتیب، تاس نخست را کوچک‌تر می‌کند.</p>"
+        "<p dir=\"rtl\">اگر پرتاب نخست پشت باشد، سه پرتاب باقی‌مانده باید شرطِ نداشتن دو روی پیاپی را داشته باشند.</p>",
+        "<p dir=\"rtl\">اگر پرتاب نخست رو باشد، پرتاب دوم ناچار پشت است؛ برای دو پرتاب پایانی سه رشتهٔ مجاز می‌ماند.</p>"
       ],
-      "conceptExplanation": "<p dir=\"rtl\">این مسئله دو شرط را ترکیب می‌کند: زوج‌وفرد بودن مجموع و ترتیب دو تاس متمایز.</p>",
-      "commonMistake": "<p dir=\"rtl\">شمردن هر جفتِ فرد-زوج در هر دو ترتیب، با وجود شرط کوچک‌تر بودن تاس نخست.</p>",
+      "conceptExplanation": "<p dir=\"rtl\">شمارش رشته‌های پرتاب با حالت‌بندی بر اساس پرتاب نخست، شرطِ مجاورت را بدون فهرست‌کردن هر شانزده حالت مدیریت می‌کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">شمردن رشته‌های دارای حداکثر یک رو به جای شرط دقیقِ نداشتن دو روی پیاپی.</p>",
       "optionFeedback": [
         "",
-        "این مقدار همهٔ جفت‌های فرد-زوج را در دو ترتیب می‌شمارد.",
-        "این مقدار بخشی از ترتیب‌های مجاز را دوباره می‌شمارد.",
-        "این مقدار شرط کوچک‌تر بودن تاس نخست را نادیده می‌گیرد."
+        "این مقدار بیش از نیمی از رشته‌ها را مجاز می‌گیرد.",
+        "این مقدار بخشی از رشته‌های مجاز را حذف می‌کند.",
+        "این مقدار از شمارش ناقص حالت‌های آغازشونده با رو به دست می‌آید."
       ],
-      "estimatedSeconds": 85,
-      "examSourceIds": [
-        "ch7-konkour-official-index"
-      ],
+      "estimatedSeconds": 90,
+      "examSourceIds": [],
       "correctAnswer": "1",
       "masteryWeight": 1.6
     },
@@ -2545,13 +2542,19 @@
       "repositorySeasonFilesChecked": 7,
       "repositoryQuestionsChecked": 411,
       "mathArenaBankQuestionsChecked": 732,
+      "newQuestionsChecked": 16,
       "exactIdCollisions": 0,
-      "fingerprintCollisions": 0
+      "fingerprintCollisions": 0,
+      "templateCollisions": 0,
+      "highestExistingTextSimilarity": 0.429,
+      "highestWithinNewTextSimilarity": 0.28,
+      "withinNewPairsAbove025": 1,
+      "preexistingDuplicateFingerprintKeysInCombinedCorpus": 211
     },
     "scopeNotes": [
-      "این فایل فقط فصل ۷ کتاب را پوشش می‌دهد؛ هیچ فصل دیگری تغییر نکرد.",
-      "در این اجرا ۸ سؤال تازه افزوده شد؛ ۴ سؤال سخت و ۴ سؤال خبره؛ پاسخ‌ها و گزینه‌های نادرست دوباره محاسبه شدند.",
-      "همهٔ هفت فایل فصل‌های مخزن و بانک فعلی MA برای شناسه و اثرانگشت بررسی شدند.",
+      "این فایل فقط فصل تعیین‌شده را پوشش می‌دهد؛ هیچ فایل فصل دیگری تغییر نکرد.",
+      "هشت سؤال تازه در این اجرا افزوده شد؛ همهٔ پاسخ‌ها و گزینه‌های نادرست بازبینی شدند.",
+      "هفت فایل فصل‌های مخزن و بانک ۷۳۲‌سؤالی فعلی MA از نظر شناسه، اثرانگشت، قالب و شباهت متن بررسی شدند.",
       "فرمول‌ها در span جداشدهٔ LTR و متن فارسی در بلوک RTL قرار دارد.",
       "میانگین، میانه و مد در صفحات چاپی ۱۴۱ تا ۱۷۰ این کتاب نیست؛ عمداً سؤال خارج از محدوده اضافه نشد."
     ]
