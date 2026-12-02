@@ -3142,7 +3142,7 @@
       "exactIdCollisions": 0,
       "fingerprintCollisions": 0,
       "templateCollisions": 0,
-      "highestExistingTextSimilarity": 0.429,
+      "highestExistingTextSimilarity": 0.313,
       "highestWithinNewTextSimilarity": 0.28,
       "withinNewPairsAbove025": 1,
       "preexistingDuplicateFingerprintKeysInCombinedCorpus": 211
