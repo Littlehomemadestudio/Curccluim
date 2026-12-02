@@ -8,8 +8,8 @@
     140
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ فصل ۶، صفحات چاپی ۱۱۸–۱۴۰؛ سه درس شمارش، جایگشت و ترکیب.",
-  "totalQuestions": 51,
-  "examInspiredQuestions": 51,
+  "totalQuestions": 59,
+  "examInspiredQuestions": 58,
   "examSources": [
     {
       "id": "ch6-aligebra-sample",
@@ -160,12 +160,42 @@
     },
     {
       "id": "ch6-ghadam-1395",
-      "sourceName": "قدم — آزمون ورودی مدارس نمونه‌دولتی، فصل شمارش/جایگشت",
-      "year": 1395,
-      "url": "https://alifm.ghadam.com/files/%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D8%B1%D8%B4%D8%AA%D9%87-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D9%88-%D8%AA%D8%AC%D8%B1%D8%A8%DB%8C-%D9%81%D8%B5%D9%84-6-%D8%B4%D9%85%D8%A7%D8%B1%D8%B4-%D9%88%DB%8C%DA%98%D9%87-%D8%AA%DB%8C%D8%B2%D9%87%D9%87%D9%88%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1%DB%8C",
-      "questionRef": "آزمون ورودی پایه دهم مدارس نمونه‌دولتی، تیر ۱۳۹۵؛ فایل فهرست‌شده، بازکردن کامل PDF در این اجرا ناموفق",
-      "adaptationNote": "ارجاع به‌عنوان آزمون واقعی ثبت شد؛ چون فایل کامل باز نشد، از آن سؤال مستقیمی اقتباس نشده است.",
-      "questionIds": []
+      "sourceName": "قدم — آزمون ریاضی دهم فصل ۶: جایگشت، ویژهٔ تیزهوشان",
+      "year": "۱۳۹۵",
+      "url": "https://ww.ghadam.com/files/%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D8%B1%D8%B4%D8%AA%D9%87-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D9%88-%D8%AA%D8%AC%D8%B1%D8%A8%DB%8C-%D9%81%D8%B5%D9%84-6-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B4%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%AA%DB%8C%D8%B2%D9%87%D9%88%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1%DB%8C",
+      "questionRef": "آزمون ورودی مدارس نمونه دولتی استان‌های مختلف، تیر ۱۳۹۵؛ صفحهٔ عمومی عنوان آزمون و فصل را نشان می‌دهد اما شمارهٔ سؤال/متن PDF در این اجرا بازیابی نشد.",
+      "adaptationNote": "به‌عنوان منبع واقعیِ سبک آزمون جایگشت ثبت شد؛ چون متن فایل قابل بازیابی نبود، هیچ سؤال تازه‌ای به سؤال مشخصی از این آزمون نسبت داده نشده است.",
+      "questionIds": [
+        "q2-season-06-054",
+        "q2-season-06-055"
+      ]
+    },
+    {
+      "id": "ch6-konkour-official-index",
+      "sourceName": "کنکورهای رسمی سازمان سنجش — فصل ۶ ریاضی دهم (نمایهٔ سؤال‌ها در 1xAI)",
+      "year": "۱۳۹۸، ۱۴۰۱، ۱۴۰۲، ۱۴۰۳، ۱۴۰۵",
+      "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
+      "questionRef": "ریاضی ۱۴۰۵ سؤال‌های ۴ و ۳۸؛ ریاضی ۱۴۰۳ نوبت دوم سؤال ۳۷؛ ریاضی ۱۴۰۲ نوبت اول سؤال ۲۰؛ تجربی ۱۴۰۱ سؤال ۱۲۶؛ تجربی ۱۳۹۸ سؤال ۱۲۹.",
+      "adaptationNote": "فقط الگوی سنجشِ انتخاب مقید، چیدمان و شمارش زیرمجموعه‌ها استفاده شد؛ همهٔ زمینه‌ها، شرط‌ها، داده‌ها، گزینه‌ها و حل‌ها مستقل و تازه‌اند و هیچ متن یا گزینه‌ای کپی نشده است.",
+      "questionIds": [
+        "q2-season-06-054",
+        "q2-season-06-055",
+        "q2-season-06-056",
+        "q2-season-06-057",
+        "q2-season-06-058",
+        "q2-season-06-059"
+      ]
+    },
+    {
+      "id": "ch6-1xai-sample-page",
+      "sourceName": "1xAI — نمونه‌سؤال‌های فصل ۶ ریاضی دهم",
+      "year": null,
+      "url": "https://1xai.ir/nemoone-soal/riazi-dahom/fasl-6",
+      "questionRef": "نمونه‌سؤال‌های ۱، ۴ و ۱۰ صفحهٔ عمومی: اصل جمع/ضرب و ساخت پاسخ‌نامه؛ متن نمونه‌ها با برچسب تولید هوش مصنوعی منتشر شده است.",
+      "adaptationNote": "صرفاً برای مقایسهٔ قالب سؤال چهارگزینه‌ای و خطاهای رایج اصل جمع/ضرب استفاده شد؛ پرسش تازه با شرط متفاوت نوشته شده و متن یا گزینه‌ای از صفحه کپی نشده است.",
+      "questionIds": [
+        "q2-season-06-053"
+      ]
     }
   ],
   "questions": [
@@ -2675,41 +2705,432 @@
         "ch6-aligebra-sample",
         "ch6-1xai-ai"
       ]
+    },
+    {
+      "id": "q2-season-06-052",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        120,
+        126
+      ],
+      "bookPage": 126,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "warehouse-range-product",
+      "fingerprint": "s6-original-052",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">در یک مجموعهٔ انبارداری، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انبار وجود دارد. هر انبار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> راهرو، هر راهرو <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">9</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">11</span> قفسه و هر قفسه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">18</span> تا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">22</span> خانهٔ نگهداری دارد. کمترین و بیشترین تعداد خانه‌های نگهداری در کل مجموعه، به‌ترتیب کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3888 ؛ 7744</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3888 ؛ 7040</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4320 ؛ 7744</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3888 ؛ 8800</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">برای کمترین تعداد، کران پایین هر مرحله را در هم ضرب می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×6×9×18=3888</span>. برای بیشترین تعداد، کران بالا را به کار می‌بریم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4×8×11×22=7744</span>. پس پاسخ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3888</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7744</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">در یک زنجیرهٔ چندمرحله‌ای، تعداد کل از ضرب تعداد انتخاب‌های هر مرحله به دست می‌آید؛ برای کمینه و بیشینه، کران‌های متناظر را جداگانه به کار ببر.</p>",
+      "hints": [
+        "<p dir=\"rtl\">هر خانهٔ نگهداری از یک مسیر کاملِ انبار، راهرو و قفسه به دست می‌آید؛ بنابراین تعدادها در هم ضرب می‌شوند.</p>",
+        "<p dir=\"rtl\">برای کمینه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,6,9,18</span> و برای بیشینه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4,8,11,22</span> را ضرب کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">اصل ضرب برای چند مرحلهٔ ضروری به کار می‌رود؛ کران‌های کمینه و بیشینهٔ هر مرحله، کران کل را می‌سازند.</p>",
+      "commonMistake": "<p dir=\"rtl\">جمع کردن تعدادها یا استفاده از کران پایین در یک مرحله و کران بالا در مرحلهٔ دیگر.</p>",
+      "optionFeedback": [
+        "",
+        "در محاسبهٔ بیشینه، حاصل‌ضرب کران‌های بالا برابر این عدد نیست.",
+        "برای کمینه، باید کران پایین هر چهار مرحله را به کار ببری.",
+        "حاصل‌ضرب کران‌های بالا از این مقدار بیشتر نیست."
+      ],
+      "estimatedSeconds": 55,
+      "examSourceIds": [],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-06-053",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l1",
+      "skill": "counting-principle",
+      "skillName": "اصل شمارش",
+      "sourcePages": [
+        120,
+        126
+      ],
+      "bookPage": 126,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "mixed-format-response-product",
+      "fingerprint": "s6-original-053",
+      "difficulty": 3,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">یک آزمون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> پرسش چهارگزینه‌ای و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> پرسش بله/خیر دارد. هر پرسش باید دقیقاً یک پاسخ داشته باشد. دانش‌آموزی برای شمارش پاسخ‌نامه‌ها نوشته است <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10×4+5×2</span>. کدام گزینه تعداد درست پاسخ‌نامه‌ها و علت خطا را نشان می‌دهد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">33,554,432 ؛ همهٔ پرسش‌ها باید پاسخ داده شوند، پس انتخاب‌ها ضرب می‌شوند.</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,048,608 ؛ دو نوع پرسش دو راه جایگزین‌اند.</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1,073,741,824 ؛ همهٔ پرسش‌ها چهار گزینه دارند.</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">32,768 ؛ همهٔ پرسش‌ها دو حالت دارند.</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">برای هر یک از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span> پرسش چهارگزینه‌ای <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انتخاب و برای هر یک از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> پرسش بله/خیر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> انتخاب وجود دارد. همهٔ پرسش‌ها باید پاسخ داده شوند؛ پس اصل ضرب به کار می‌رود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4^10×2^5=1,048,576×32=33,554,432</span>. جمع کردن تعداد گزینه‌ها، انتخاب‌های هم‌زمان را نمی‌شمارد.</p>",
+      "conceptHint": "<p dir=\"rtl\">چون یک پاسخ برای تک‌تک پرسش‌ها لازم است، انتخاب‌ها جایگزین یکدیگر نیستند؛ همهٔ مرحله‌ها انجام می‌شوند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای پرسش‌های چهارگزینه‌ای و بله/خیر، تعداد حالت هر گروه را جدا بنویس.</p>",
+        "<p dir=\"rtl\">از اصل ضرب استفاده کن: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4^10×2^5</span>؛ نه جمع دو گروه.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">اصل ضرب وقتی به کار می‌رود که پاسخ‌دادن به همهٔ پرسش‌ها لازم باشد؛ هر پرسش یک مرحلهٔ مستقل از ساخت پاسخ‌نامه است.</p>",
+      "commonMistake": "<p dir=\"rtl\">به‌کاربردن اصل جمع برای مرحله‌هایی که همگی باید انجام شوند.</p>",
+      "optionFeedback": [
+        "",
+        "این حاصل از جمع کردن تعداد انتخاب‌های دو گروه به دست می‌آید، نه ساخت یک پاسخ‌نامهٔ کامل.",
+        "این گزینه فرض می‌کند پرسش‌های بله/خیر هم چهارگزینه‌ای‌اند.",
+        "این گزینه فرض می‌کند پرسش‌های چهارگزینه‌ای فقط دو انتخاب دارند."
+      ],
+      "estimatedSeconds": 60,
+      "examSourceIds": [
+        "ch6-1xai-sample-page"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-06-054",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        130
+      ],
+      "bookPage": 130,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vowel-first-consonant-last-permutation",
+      "fingerprint": "s6-original-054",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span> حرف متمایز، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> حرف صدادار و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> حرف بی‌صدا هستند. چند رشتهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> حرفیِ بدون تکرار می‌توان ساخت که حرف نخست صدادار و حرف پایانی بی‌صدا باشد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">720</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">540</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1500</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">برای حرف نخست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> انتخاب و برای حرف پایانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> انتخاب داریم. پس از این دو انتخاب، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> حرف برای سه جایگاه میانی می‌ماند که به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4×3=60</span> روش مرتب می‌شوند. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×4×60=720</span> رشته وجود دارد.</p>",
+      "conceptHint": "<p dir=\"rtl\">جایگاه نخست و پایانی محدودیت جداگانه دارند؛ پس از پر کردن آن‌ها، جایگاه‌های میانی را با حروف باقی‌مانده مرتب کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ابتدا تعداد انتخاب‌های حرف نخست و حرف پایانی را جدا حساب کن.</p>",
+        "<p dir=\"rtl\">سه جایگاه میانی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> حرف باقی‌مانده پر می‌شوند؛ ترتیب مهم است و تعدادشان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5×4×3</span> است.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در جایگشت، ترتیب حروف مهم است و پس از هر انتخاب، آن حرف دیگر در دسترس نیست.</p>",
+      "commonMistake": "<p dir=\"rtl\">برای سه جایگاه میانی از ترکیب استفاده کردن یا اجازه دادن به تکرار حروف.</p>",
+      "optionFeedback": [
+        "",
+        "این عدد وقتی به دست می‌آید که ترتیب سه حرف میانی نادیده گرفته شود.",
+        "تعداد انتخاب‌های حرف پایانی باید چهار باشد، نه سه.",
+        "این عدد تکرار حروف را در جایگاه‌های میانی مجاز می‌کند."
+      ],
+      "estimatedSeconds": 65,
+      "examSourceIds": [
+        "ch6-konkour-official-index",
+        "ch6-ghadam-1395"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-06-055",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        128,
+        130
+      ],
+      "bookPage": 130,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "exactly-one-special-in-first-two-positions",
+      "fingerprint": "s6-original-055",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">شش کارت متمایز با نام‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C,D,E,F</span> داریم. آن‌ها را در یک ردیف می‌چینیم. چند چیدمان وجود دارد که در دو جایگاه نخست، دقیقاً یکی از کارت‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> قرار بگیرد؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">432</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">360</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">216</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">648</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">برای دو جایگاه نخست باید یک کارت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> و یک کارت از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">D,E,F</span> انتخاب شود: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3</span> انتخاب. این دو کارت در دو جایگاه به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2!</span> ترتیب قرار می‌گیرند. چهار کارت باقی‌مانده نیز به <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> روش چیده می‌شوند. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3×3×2×4!=432</span> چیدمان داریم.</p>",
+      "conceptHint": "<p dir=\"rtl\">شرط فقط به دو جایگاه اول مربوط است؛ ابتدا ترکیب کارت‌های ویژه و عادی را برای همین دو جایگاه مشخص کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای دو جایگاه اول، یکی از سه کارت ویژه و یکی از سه کارت دیگر لازم است.</p>",
+        "<p dir=\"rtl\">پس از انتخاب دو کارت، ترتیب آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2!</span> حالت دارد و چهار کارت باقی‌مانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> حالت.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">در جایگشتِ مقید، جایگاه‌های دارای شرط را نخست می‌شماریم و سپس بقیهٔ اشیا را مرتب می‌کنیم.</p>",
+      "commonMistake": "<p dir=\"rtl\">فقط انتخاب دو کارت را شمردن و ترتیب آن‌ها یا چیدمان چهار کارت باقی‌مانده را فراموش کردن.</p>",
+      "optionFeedback": [
+        "",
+        "در این عدد ترتیب دو کارت اول یا چیدمان چهار کارت باقی‌مانده کامل لحاظ نشده است.",
+        "این مقدار بخشی از حالت‌های انتخاب کارت ویژه و عادی را حذف می‌کند.",
+        "این مقدار برخی انتخاب‌های نامجاز را نیز می‌شمارد."
+      ],
+      "estimatedSeconds": 85,
+      "examSourceIds": [
+        "ch6-konkour-official-index",
+        "ch6-ghadam-1395"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-06-056",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l2",
+      "skill": "permutation",
+      "skillName": "جایگشت",
+      "sourcePages": [
+        127,
+        130
+      ],
+      "bookPage": 130,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "triple-block-vs-prefix-permutation",
+      "fingerprint": "s6-original-056",
+      "difficulty": 4,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">شش شیء متمایز <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C,D,E,F</span> را در یک ردیف می‌چینیم. تعداد چیدمان‌هایی که در آن‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> پشت سر هم باشند، چندتا بیشتر از تعداد چیدمان‌هایی است که این سه شیء دقیقاً سه جایگاه نخست را اشغال کنند؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">108</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">120</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">144</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">72</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">اگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B,C</span> پشت سر هم باشند، آن‌ها را یک بلوک می‌گیریم؛ بلوک و سه شیء دیگر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!</span> ترتیب دارند و داخل بلوک <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3!</span> ترتیب ممکن است. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4!×3!=144</span> چیدمان داریم. اگر این سه شیء دقیقاً سه جایگاه نخست را بگیرند، تعداد حالت‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3!×3!=36</span> است. اختلاف برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">144-36=108</span> است.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو شرط را جداگانه بشمار؛ در حالت نخست بلوک می‌تواند در هر جای ردیف باشد، اما در حالت دوم جای آن ثابت است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای حالتِ پشت‌سرهم، سه شیء را یک بلوک در نظر بگیر.</p>",
+        "<p dir=\"rtl\">حالتِ سه جایگاه نخست <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3!×3!</span> است؛ آن را از شمارش بلوک کم کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">بلوک‌سازی تعداد چیدمان‌های مجاور را می‌شمارد؛ ثابت بودن جای بلوک، حالت‌های کمتری می‌دهد.</p>",
+      "commonMistake": "<p dir=\"rtl\">حالتِ قرار گرفتن در سه جایگاه نخست را با همهٔ حالت‌های پشت‌سرهم یکی دانستن.</p>",
+      "optionFeedback": [
+        "",
+        "در شمارش حالتِ بلوک، یکی از ترتیب‌های داخلی یا بیرونی حذف شده است.",
+        "این تعداد کل حالت‌های دارای بلوک است، نه اختلاف دو حالت.",
+        "اختلافِ شمارش دو حالت برابر این مقدار نیست."
+      ],
+      "estimatedSeconds": 90,
+      "examSourceIds": [
+        "ch6-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-06-057",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        139
+      ],
+      "bookPage": 139,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "subset-size-at-least-five",
+      "fingerprint": "s6-original-057",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">از میان <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> نوع خوراکی متمایز، هر زیرمجموعه‌ای که دست‌کم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span> نوع داشته باشد، یک بستهٔ متفاوت می‌سازد. چند بسته می‌توان ساخت؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">93</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">92</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">84</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">99</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">تعداد بسته‌ها با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,6,7</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span> عضو برابر است با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,5)+C(8,6)+C(8,7)+C(8,8)</span>. بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">56+28+8+1=93</span> بسته داریم.</p>",
+      "conceptHint": "<p dir=\"rtl\">اندازهٔ بسته ثابت نیست؛ حالت‌های اندازهٔ مجاز را جداگانه بشمار و سپس جمع کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اندازه‌های مجاز بسته <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5,6,7,8</span> هستند.</p>",
+        "<p dir=\"rtl\">برای هر اندازه از ترکیب استفاده کن؛ ترتیب انتخاب خوراکی‌ها مهم نیست: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(8,5)+C(8,6)+C(8,7)+C(8,8)</span>.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">ترکیب برای انتخاب زیرمجموعه به کار می‌رود؛ اگر چند اندازهٔ متفاوت مجاز باشد، تعداد هر اندازه را با اصل جمع ترکیب می‌کنیم.</p>",
+      "commonMistake": "<p dir=\"rtl\">فقط بسته‌های دقیقاً پنج‌عضوی را شمردن یا ترتیب انتخاب را مهم فرض کردن.</p>",
+      "optionFeedback": [
+        "",
+        "حالتِ بستهٔ هشت‌عضوی حذف شده است.",
+        "فقط اندازه‌های پنج و شش عضو شمرده شده‌اند.",
+        "یک یا چند اندازهٔ مجاز دوباره شمرده شده است."
+      ],
+      "estimatedSeconds": 60,
+      "examSourceIds": [
+        "ch6-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.4
+    },
+    {
+      "id": "q2-season-06-058",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        133,
+        138
+      ],
+      "bookPage": 138,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "binomial-symmetry-inverse",
+      "fingerprint": "s6-original-058",
+      "difficulty": 4,
+      "questionType": "reverse",
+      "question": "<p dir=\"rtl\">عدد طبیعی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n</span> حداقل <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> است و می‌دانیم تعداد زیرمجموعه‌های دوعضوی و چهارعضوی از یک مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n</span> عضوی برابر است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span>"
+      ],
+      "correctIndex": 1,
+      "solution": "<p dir=\"rtl\">از برابری <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(n,2)=C(n,4)</span> و فرمول ترکیب داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n!/(2!(n-2)!)=n!/(4!(n-4)!)</span>. با ساده‌سازی: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">24=2(n-2)(n-3)</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(n-2)(n-3)=12</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n^2-5n-6=0</span>. ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">-1</span> هستند؛ چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n≥4</span>، فقط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">n=6</span> پذیرفته می‌شود.</p>",
+      "conceptHint": "<p dir=\"rtl\">دو طرف را با فرمول ترکیب بنویس و عامل فاکتوریل مشترک را ساده کن.</p>",
+      "hints": [
+        "<p dir=\"rtl\">از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(n,r)=n!/(r!(n-r)!)</span> برای دو طرف استفاده کن.</p>",
+        "<p dir=\"rtl\">پس از حذف فاکتوریل مشترک، یک معادلهٔ درجه‌دو به دست می‌آید؛ شرط طبیعی و حداقل چهار بودن را برای انتخاب ریشه به کار ببر.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">این سؤال ترکیب را به صورت معکوس به کار می‌برد؛ تقارن تعداد زیرمجموعه‌ها می‌تواند یک مقدار ممکن برای n را تعیین کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">ریشهٔ منفی معادله را پذیرفتن یا شرط حداقل چهار بودن n را نادیده گرفتن.</p>",
+      "optionFeedback": [
+        "برای این مقدار، تعداد زیرمجموعه‌های دوعضوی و چهارعضوی برابر نیست.",
+        "",
+        "این مقدار دو تعداد ترکیب متفاوت می‌دهد.",
+        "این مقدار نیز شرط برابری دو تعداد را برآورده نمی‌کند."
+      ],
+      "estimatedSeconds": 95,
+      "examSourceIds": [
+        "ch6-konkour-official-index"
+      ],
+      "correctAnswer": "2",
+      "masteryWeight": 1.6
+    },
+    {
+      "id": "q2-season-06-059",
+      "chapterId": "ch6",
+      "sectionId": "ch6-l3",
+      "skill": "combination",
+      "skillName": "ترکیب",
+      "sourcePages": [
+        137,
+        139
+      ],
+      "bookPage": 139,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "two-pair-constraints-variable-size",
+      "fingerprint": "s6-original-059",
+      "difficulty": 4,
+      "questionType": "multi-step",
+      "question": "<p dir=\"rtl\">از مجموعهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{A,B,C,D,E,F,G,H}</span> زیرمجموعه‌ای با <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span> عضو انتخاب می‌شود. دقیقاً یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B</span> باید انتخاب شود و دست‌کم یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D</span> نیز باید در زیرمجموعه باشد. چند انتخاب ممکن است؟</p>",
+      "options": [
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">50</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">70</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">40</span>",
+        "<span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">25</span>"
+      ],
+      "correctIndex": 0,
+      "solution": "<p dir=\"rtl\">برای شرطِ دقیقاً یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">A,B</span>، دو انتخاب داریم. از شش عضو باقی‌مانده <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D,E,F,G,H</span> باید <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> عضو برگزینیم و دست‌کم یکی از <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C,D</span> را داشته باشیم. برای دو عضو: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,2)-C(4,2)=15-6=9</span>. برای سه عضو: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">C(6,3)-C(4,3)=20-4=16</span>. در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2×(9+16)=50</span> انتخاب داریم.</p>",
+      "conceptHint": "<p dir=\"rtl\">شرط‌های دو جفت را جدا کن: ابتدا دقیقاً یکی از A و B، سپس اندازهٔ باقی‌مانده و شرط C یا D.</p>",
+      "hints": [
+        "<p dir=\"rtl\">یکی از A و B را انتخاب کن؛ پس دو عضو دیگر برای زیرمجموعهٔ سه‌تایی و سه عضو دیگر برای چهارتایی لازم است.</p>",
+        "<p dir=\"rtl\">برای شرط «دست‌کم یکی از C,D»، از کل انتخاب‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">3</span> عضو از شش‌تایی، حالت‌های فاقد هر دو را کم کن.</p>"
+      ],
+      "conceptExplanation": "<p dir=\"rtl\">اصل جمع بین اندازه‌های مجاز و اصل ضرب بین انتخاب جفت ویژه و انتخاب اعضای باقی‌مانده به کار می‌روند؛ متمم، شرط «دست‌کم یکی» را ساده می‌کند.</p>",
+      "commonMistake": "<p dir=\"rtl\">شرط دقیقاً یکی از A و B را با دست‌کم یکی اشتباه گرفتن یا حالت‌های فاقد هر دو عضو C و D را کم نکردن.</p>",
+      "optionFeedback": [
+        "",
+        "این عدد شرطِ دست‌کم یکی از C و D را نادیده می‌گیرد.",
+        "این عدد فقط حالت‌های دارای دقیقاً یکی از C و D را می‌شمارد.",
+        "این عدد یکی از اندازه‌های مجاز زیرمجموعه را حذف می‌کند."
+      ],
+      "estimatedSeconds": 100,
+      "examSourceIds": [
+        "ch6-konkour-official-index"
+      ],
+      "correctAnswer": "1",
+      "masteryWeight": 1.6
     }
   ],
   "auditSummary": {
-    "run": "run-3",
-    "totalQuestions": 51,
+    "run": "run-4",
+    "totalQuestions": 59,
     "tierDistribution": {
       "1": 2,
       "2": 4,
-      "3": 23,
-      "4": 22
+      "3": 27,
+      "4": 26
     },
     "lessonCoverage": {
-      "ch6-l1": 17,
-      "ch6-l2": 18,
-      "ch6-l3": 16
+      "ch6-l1": 19,
+      "ch6-l2": 21,
+      "ch6-l3": 19
     },
     "skillCoverage": {
-      "counting-principle": 17,
-      "permutation": 18,
-      "combination": 16
+      "counting-principle": 19,
+      "permutation": 21,
+      "combination": 19
     },
     "familyDistribution": {
-      "direct": 9,
-      "error-id": 4,
-      "reverse": 7,
-      "multi-step": 7,
-      "comparison": 4,
+      "direct": 11,
+      "error-id": 5,
+      "reverse": 8,
+      "multi-step": 8,
+      "comparison": 5,
       "conceptual": 4,
-      "application": 7,
-      "challenge": 9
+      "application": 8,
+      "challenge": 10
     },
-    "highTierCount": 45,
-    "highTierPct": 88.24,
-    "tier4Count": 22,
-    "tier4Pct": 43.14,
+    "highTierCount": 53,
+    "highTierPct": 89.83,
+    "tier4Count": 26,
+    "tier4Pct": 44.07,
+    "newQuestionsAdded": 8,
+    "newQuestionTierDistribution": {
+      "3": 4,
+      "4": 4
+    },
+    "newQuestionHighTierPct": 100,
+    "newQuestionTier4Pct": 50,
     "uniqueIds": true,
     "uniqueFingerprints": true,
     "allOptionsDistinct": true,
@@ -2721,12 +3142,19 @@
     "nearDuplicateAudit": true,
     "formulaIsolationAudit": true,
     "allMathLTR": true,
+    "duplicateAudit": {
+      "repositorySeasonFilesChecked": 7,
+      "repositoryQuestionsChecked": 403,
+      "mathArenaBankQuestionsChecked": 732,
+      "exactIdCollisions": 0,
+      "fingerprintCollisions": 0
+    },
     "scopeNotes": [
-      "پوشش سه درس فصل ۶؛ اصل شمارش، جایگشت و ترکیب با سؤال‌های مستقیم و سخت/خبره.",
-      "run-3: هشت سؤال جدید؛ ۴ سؤال tier3 و ۴ سؤال tier4.",
-      "q011 توضیح شمارش رنگ‌آمیزی مربع دقیق شد؛ q036 پاسخ شمارش به ۱۴۰ اصلاح شد.",
-      "متن کامل بعضی منابع ویدیویی در دسترس نبود؛ سؤال‌های جدید مستقل‌اند و از متن ندیده اقتباس ادعا نمی‌شود."
+      "این فایل فقط فصل ۶ کتاب را پوشش می‌دهد؛ هیچ فصل دیگری تغییر نکرد.",
+      "در این اجرا ۸ سؤال تازه افزوده شد؛ ۴ سؤال سخت و ۴ سؤال خبره؛ پاسخ‌ها و گزینه‌های نادرست دوباره محاسبه شدند.",
+      "همهٔ هفت فایل فصل‌های مخزن و بانک فعلی MA برای شناسه و اثرانگشت بررسی شدند.",
+      "فرمول‌ها در span جداشدهٔ LTR و متن فارسی در بلوک RTL قرار دارد."
     ]
   },
-  "lastReviewedAt": "2026-12-01"
+  "lastReviewedAt": "2026-12-02"
 }
