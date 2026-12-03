@@ -2446,9 +2446,9 @@
       "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-12-02",
+  "lastReviewedAt": "2026-12-03",
   "auditSummary": {
-    "lastReviewedAt": "2026-12-02",
+    "lastReviewedAt": "2026-12-03",
     "addedQuestionIds": [],
     "addedCount": 0,
     "totalQuestions": 51,
@@ -2716,25 +2716,25 @@
     "manualVerification": "بازپاسخ‌گویی مستقل برای پرسش‌های بازنگری‌شده انجام شد؛ پاسخ و هر چهار گزینه دوباره بررسی شدند. اصلاح‌های q046/q048 و q014/q039/q047/q048 صرفاً بستن پرانتزهای ناقص در نمایش ریاضی بود؛ q056/q057 و q027 نیز از نو حل و بازطراحی شدند.",
     "examResearchThisRun": [
       {
-        "sourceName": "Riaziat_m — نمونه‌سؤال تشریحی فصل سوم، سری‌های ۱ و ۲",
-        "sourceYear": "نامشخص",
-        "sourceUrl": "https://t.me/riaziat_m/131",
-        "questionReference": "پست‌های ۱۳۱ و ۱۳۷ فایل‌های فصل سوم سری اول و دوم را فهرست می‌کنند؛ متن سؤال‌های منفرد در نمای عمومی در دسترس نبود.",
-        "adaptationNote": "برای شناسایی منبع و سبک تمرین بررسی شد؛ هیچ سؤال مشخصی در این پاس به این فایل‌ها نسبت داده نشد."
+        "sourceName": "آکو — مجموعهٔ ۱۱۳ تست فصل سوم ریاضی دهم، طراح مهندس سهیل حاج‌کرم",
+        "sourceYear": "۱۴۰۲/۰۵/۰۷",
+        "sourceUrl": "https://akoedu.ir/nemoone-soal/113%D8%AA%D8%B3%D8%AA-%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C-%D8%AF%D9%87%D9%85-%D9%81%D8%B5%D9%84-%D8%B3%D9%87/",
+        "questionReference": "صفحهٔ منبع تعداد ۱۱۳ سؤال تستی و مرجع ترکیبیِ سراسری، تألیفی و آزمون‌های آزمایشی را اعلام می‌کند؛ لینک فایل دانلود در صفحه وجود دارد اما متن سؤال‌ها در نمای متنی قابل مشاهده نبود.",
+        "adaptationNote": "برای کنترل گسترهٔ تمرین‌های فصل سوم بررسی شد؛ بدون استخراج محتوای PDF، هیچ شمارهٔ سؤال منفردی به پرسش‌های بانک نسبت داده نشده است."
       },
       {
-        "sourceName": "علی جبرا — ۲۰ نمونه‌سؤال فصل سوم ریاضی دهم",
-        "sourceYear": "نامشخص",
+        "sourceName": "علی جبرا — ۲۰ جلسهٔ حل نمونه‌سؤال فصل سوم",
+        "sourceYear": "صفحه بررسی‌شده در ۳ دسامبر ۲۰۲۶؛ سال آزمون‌ها نامشخص",
         "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch3/",
-        "questionReference": "سؤال‌های ۱ تا ۲۰ به‌صورت ویدئوی حل تشریحی فهرست شده‌اند؛ محتوای کامل نیازمند اشتراک است.",
-        "adaptationNote": "فقط فهرست و دامنهٔ موضوعی بررسی شد؛ چون سؤال‌های کامل gated هستند، هیچ سؤال منفردی به آن منبع نسبت داده نشد."
+        "questionReference": "۲۰ جلسهٔ حل تشریحی فهرست شده؛ صفحه موضوعات ریشه‌گیری، توان‌های گویا، اتحادها و تجزیه را شرح می‌دهد؛ محتوای کامل نیازمند اشتراک است.",
+        "adaptationNote": "فقط فهرست و دامنهٔ موضوعی عمومی بررسی شد؛ از سؤال‌های قفل‌شده اقتباس مستقیم یا ادعای شماره‌سؤال نشده است."
       },
       {
-        "sourceName": "یادستان — آزمون و تمرین فصل سوم توان‌های گویا و عبارت‌های جبری",
-        "sourceYear": "نامشخص",
-        "sourceUrl": "https://yaadestan.com/school/math-10/ch-3-rational-exponents-algebraic-expressions",
-        "questionReference": "صفحهٔ فصل ۳، ۳۲ سؤال و آزمون ۲۰دقیقه‌ای را معرفی می‌کند.",
-        "adaptationNote": "برای تطبیق مهارت‌های چهار درس استفاده شد؛ مجموعهٔ آموزشی/تمرینی است و به‌عنوان امتحان رسمی مدرسه معرفی نشده است."
+        "sourceName": "علی جبرا — گام‌به‌گام و حل تمرین‌های فصل سوم",
+        "sourceYear": "صفحه بررسی‌شده در ۳ دسامبر ۲۰۲۶؛ سال تمرین‌ها نامشخص",
+        "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/exercises/ch3/",
+        "questionReference": "۲۲ جلسهٔ پاسخ‌گویی برای تمرین‌های صفحات چاپی ۵۱، ۵۲، ۵۳، ۵۷، ۵۸، ۶۱ و ۶۷ کتاب فهرست شده است.",
+        "adaptationNote": "به‌عنوان کنترل محدودهٔ مهارتی چهار درس بررسی شد؛ تمرین‌های کتاب بازتولید نشده‌اند و سؤال جدیدی به شمارهٔ خاصی منتسب نیست."
       }
     ],
     "revisedQuestionIds": [
@@ -2746,7 +2746,38 @@
     ],
     "distinctFamilyCount": 8,
     "sourcePagesWithinAssignedChapter": true,
-    "noNewQuestionsReason": "No new questions were added: all assigned lessons and skills already have meaningful coverage, each season has eight distinct question families, and more than 74% of each bank is Tier 3–4. This pass prioritized repairing malformed math markup and replacing repeated inference paths rather than padding the bank."
+    "noNewQuestionsReason": "No additional questions were added in this final scheduled pass: every chapter lesson and listed skill already has meaningful coverage, all eight requested families are present, and 74.5%–79.7% of the two banks are Tier 3–4. The latest batch was independently re-solved; adding more without a distinct inference path would reduce quality rather than improve coverage.",
+    "schemaAuditErrors": 0,
+    "repositoryQuestionsCompared": 411,
+    "totalComparisonPool": 1143,
+    "repositorySeasonsCompared": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "missingSeasonFiles": [],
+    "repositoryIdsUnique": true,
+    "repositoryFingerprintsUnique": true,
+    "assignedFingerprintCollisionsWithMABank": 0,
+    "exactQuestionMatchesWithMABank": 0,
+    "mathematicalSpotChecks": {
+      "independentlyReSolvedThisRun": [
+        "q2-season-03-044",
+        "q2-season-03-045",
+        "q2-season-03-046",
+        "q2-season-03-047",
+        "q2-season-03-048",
+        "q2-season-03-049",
+        "q2-season-03-050",
+        "q2-season-03-051"
+      ],
+      "result": "All listed answers recomputed; each listed item has four distinct choices and its three distractors were checked against the stated conditions.",
+      "limitation": "This is a targeted independent re-solve of the latest batch, not a claim that every legacy item in the full bank was manually re-solved in this pass."
+    }
   },
   "nearDuplicateReviewNotes": [
     {
