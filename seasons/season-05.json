@@ -8,8 +8,8 @@
     117
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۹۵–۱۱۷.",
-  "totalQuestions": 59,
-  "examInspiredQuestions": 59,
+  "totalQuestions": 68,
+  "examInspiredQuestions": 67,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۵",
@@ -129,6 +129,15 @@
         "q2-season-05-043",
         "q2-season-05-049"
       ]
+    },
+    {
+      "id": "ch5-aligebra-sample-questions-2026",
+      "name": "Ali Gebra — نمونه‌سوال‌های فصل پنجم ریاضی دهم",
+      "year": "2026 (صفحه به‌روزرسانی‌شده)",
+      "type": "exam-provider-question-collection",
+      "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch5/",
+      "questionReference": "مجموعه ۲۰ جلسهٔ نمونه‌سوال تابع؛ مفهوم، دامنه، برد و انواع تابع",
+      "adaptationNote": "از دسته‌بندی موضوعی و سبک آزمونی برای ساخت مسئله‌های اصیل استفاده شد؛ هیچ متن یا گزینه‌ای از منبع کپی نشده است."
     }
   ],
   "questions": [
@@ -2963,6 +2972,438 @@
       "examSourceIds": [
         "ch5-dyavari-national"
       ]
+    },
+    {
+      "id": "q2-season-05-060",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-concept",
+      "skillName": "مفهوم تابع و بازنمایی",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "ordered-pairs-repeated-input-function-test",
+      "fingerprint": "s5-r4-pairs-repeated-input",
+      "difficulty": 3,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">رابطهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">{(1,2),(1,3),(2,4)}</span> از مجموعهٔ ورودی‌های {۱،۲} به اعداد حقیقی داده شده است. کدام داوری درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع است؛ چون هر ورودی دست‌کم یک خروجی دارد</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع نیست؛ چون ورودی ۱ دو خروجی دارد</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع است؛ چون خروجی‌ها متفاوت‌اند</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع نیست؛ چون دو ورودی به یک خروجی نرفته‌اند</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">در تابع هر عضو دامنه باید دقیقاً یک خروجی داشته باشد. در این رابطه ورودی ۱ هم به ۲ و هم به ۳ نسبت داده شده؛ بنابراین تابع نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای تابع بودن، تعداد خروجی‌های هر ورودی را بررسی کن.</p>",
+        "<p dir=\"rtl\">ورودی ۱ را در دو زوج مرتب پیدا کن و خروجی‌های متناظر را مقایسه کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">برای تابع بودن، تعداد خروجی‌های هر ورودی را بررسی کن.</p>",
+      "conceptExplanation": "تشخیص تابع از نمایش زوج‌های مرتب با ورودی تکراری",
+      "commonMistake": "اشتباه گرفتن یکتایی خروجی‌ها با یکتایی ورودی‌ها",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-061",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-eval",
+      "skillName": "مقدار تابع و ضابطه",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "piecewise-evaluate-opposite-branches",
+      "fingerprint": "s5-r4-piecewise-two-evaluations",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f</span> به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=x² (x>0), 3x+1 (x≤0)</span> تعریف شده است. مقدار <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−2)+f(3)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2≤0</span> از ضابطهٔ خطی استفاده می‌کنیم: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(−2)=−6+1=−5</span> . برای ۳ از ضابطهٔ مربعی: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(3)=9</span> . پس مجموع برابر ۴ است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای هر ورودی ابتدا شرط شاخهٔ مربوط را انتخاب کن.</p>",
+        "<p dir=\"rtl\">مقدارهای f(−۲) و f(۳) را جداگانه حساب و جمع کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">برای هر ورودی ابتدا شرط شاخهٔ مربوط را انتخاب کن.</p>",
+      "conceptExplanation": "ارزیابی تابع چندضابطه‌ای با دو شاخه",
+      "commonMistake": "به‌کاربردن یک ضابطه برای هر دو ورودی",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-062",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-domain",
+      "skillName": "دامنهٔ تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 105,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "radical-linear-domain-boundary",
+      "fingerprint": "s5-r4-radical-domain-linear",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">دامنهٔ تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=√(5−2x)</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,5/2]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[5/2,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,5/2)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تمام اعداد حقیقی</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">عبارت زیر رادیکال باید نامنفی باشد: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5−2x≥0</span> . پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤5/2</span> و دامنه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,5/2]</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای ریشهٔ دوم حقیقی، عبارت زیر رادیکال باید نامنفی باشد.</p>",
+        "<p dir=\"rtl\">نامعادلهٔ ۵−۲x≥۰ را حل کن و برابری را نیز نگه دار.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">برای ریشهٔ دوم حقیقی، عبارت زیر رادیکال باید نامنفی باشد.</p>",
+      "conceptExplanation": "تعیین دامنهٔ تابع رادیکالی با نامعادله",
+      "commonMistake": "حذف نقطه‌ای که عبارت زیر رادیکال را صفر می‌کند",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-063",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-range",
+      "skillName": "برد تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 105,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "restricted-quadratic-range-endpoint-and-vertex",
+      "fingerprint": "s5-r4-restricted-quadratic-range",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=(x−2)²</span> فقط روی دامنهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,5]</span> تعریف شده است. برد تابع کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,9]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,25]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,16]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[4,9]</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">رأس سهمی در x=۲ قرار دارد و در دامنه است؛ بنابراین کمینهٔ خروجی صفر است. در دو سر دامنه، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(0)=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(5)=9</span>؛ بیشینهٔ بازه ۹ است. پس برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[0,9]</span> خواهد بود.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نقطهٔ رأس و دو سر دامنه را بررسی کن.</p>",
+        "<p dir=\"rtl\">کمینه در رأس و بیشینه در یکی از دو سر دامنه به دست می‌آید.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">نقطهٔ رأس و دو سر دامنه را بررسی کن.</p>",
+      "conceptExplanation": "یافتن برد سهمی روی دامنهٔ محدود",
+      "commonMistake": "در نظر گرفتن برد سهمی روی کل اعداد حقیقی به‌جای دامنهٔ محدود",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 100,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-064",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "identity-vs-same-domain-range-counterexample",
+      "fingerprint": "s5-r4-identity-domain-range-not-enough",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">تابعی روی دامنهٔ {۱،۲،۳} تعریف شده و برد آن نیز همین مجموعه است. کدام گزاره درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع حتماً همانی است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع ممکن است همانی نباشد</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع حتماً ثابت است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">چنین تابعی وجود ندارد</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برابر بودن دامنه و برد برای همانی بودن کافی نیست. برای نمونه می‌توان ۱ را به ۲، ۲ را به ۱ و ۳ را به ۳ نسبت داد؛ دامنه و برد برابرند اما دست‌کم دو عضو به خودشان نگاشت نشده‌اند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تعریف تابع همانی را به یاد بیاور: هر ورودی باید به خودش برود.</p>",
+        "<p dir=\"rtl\">یک جابه‌جایی دو عضو بساز که دامنه و برد ثابت بمانند.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">تعریف تابع همانی را به یاد بیاور: هر ورودی باید به خودش برود.</p>",
+      "conceptExplanation": "تمایز تابع همانی از تابعی با دامنه و برد برابر",
+      "commonMistake": "یکی دانستن برابری دو مجموعه با یکسان بودن نگاشت",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-065",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "absolute-value-translation-range",
+      "fingerprint": "s5-r4-absolute-value-translation",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=|x−3|+2</span> روی همهٔ اعداد حقیقی تعریف شده است. برد آن کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−3,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تمام اعداد حقیقی</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">قدر مطلق همواره نامنفی است و در x=۳ به صفر می‌رسد. بنابراین کمینهٔ g برابر ۲ است و مقدارهای بزرگ‌تر از آن نیز به دست می‌آیند؛ پس برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,∞)</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">کمترین مقدار قدرمطلق چه زمانی رخ می‌دهد؟</p>",
+        "<p dir=\"rtl\">کمینهٔ |x−۳| را پیدا کن و سپس ۲ واحد انتقال عمودی را اعمال کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">کمترین مقدار قدرمطلق چه زمانی رخ می‌دهد؟</p>",
+      "conceptExplanation": "برد تابع قدرمطلق پس از انتقال افقی و عمودی",
+      "commonMistake": "باز دانستن کران پایین با وجود دستیابی به آن",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-066",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l3",
+      "skill": "function-types",
+      "skillName": "انواع تابع",
+      "sourcePages": [
+        109,
+        117
+      ],
+      "bookPage": 113,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "piecewise-range-branch-union",
+      "fingerprint": "s5-r4-piecewise-range-union",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=2x (x≤1), x+1 (x>1)</span> تعریف شده است. برد آن کدام مجموعه است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تمام اعداد حقیقی</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,2]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[2,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,2)∪(2,∞)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">در شاخهٔ اول، چون <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≤1</span> داریم، خروجی‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2x</span> برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,2]</span> است. در شاخهٔ دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x>1</span> و خروجی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+1>2</span> است؛ برد این شاخه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,∞)</span> خواهد بود. اجتماع دو برد <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">R</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">برد هر شاخه را جداگانه با توجه به شرط آن بیاب.</p>",
+        "<p dir=\"rtl\">بردهای دو شاخه را اجتماع بگیر و بررسی کن آیا عدد ۲ در شاخهٔ اول هست یا نه.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">برد هر شاخه را جداگانه با توجه به شرط آن بیاب.</p>",
+      "conceptExplanation": "ترکیب برد شاخه‌های تابع چندضابطه‌ای",
+      "commonMistake": "حذف اشتباه مقدار مرزی ۲ یا اشتباه گرفتن اجتماع با اشتراک",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 110,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-067",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l2",
+      "skill": "function-domain",
+      "skillName": "دامنهٔ تابع",
+      "sourcePages": [
+        101,
+        108
+      ],
+      "bookPage": 105,
+      "family": "error-id",
+      "familyLabel": "خطایاب",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "domain-error-rational-denominator-and-radical",
+      "fingerprint": "s5-r4-domain-radical-rational",
+      "difficulty": 4,
+      "questionType": "error-id",
+      "question": "<p dir=\"rtl\">دانش‌آموزی برای دامنهٔ تابع <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=√(x+2)/(x−1)</span> فقط شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x+2≥0</span> را نوشته است. کدام دامنه درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1)∪(1,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−2,1)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−2]∪(1,∞)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">شرط رادیکال <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≥−2</span> است و مخرج نیز نباید صفر شود؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x≠1</span> . اشتراک این دو شرط <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1)∪(1,∞)</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">دامنه باید هم‌زمان شرط رادیکال و شرط مخرج را رعایت کند.</p>",
+        "<p dir=\"rtl\">از بازهٔ x≥−۲ نقطهٔ x=۱ را حذف کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">دامنه باید هم‌زمان شرط رادیکال و شرط مخرج را رعایت کند.</p>",
+      "conceptExplanation": "تحلیل خطای فراموش کردن محدودیت مخرج",
+      "commonMistake": "بررسی فقط یک شرط از دو شرط هم‌زمان",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 95,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-05-068",
+      "chapterId": "ch5",
+      "sectionId": "ch5-l1",
+      "skill": "function-concept",
+      "skillName": "مفهوم تابع و بازنمایی",
+      "sourcePages": [
+        95,
+        100
+      ],
+      "bookPage": 98,
+      "family": "challenge",
+      "familyLabel": "چالشی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "function-output-collision-vs-input-injectivity",
+      "fingerprint": "s5-r4-many-inputs-one-output",
+      "difficulty": 4,
+      "questionType": "challenge",
+      "question": "<p dir=\"rtl\">در یک تابع، دو ورودی متمایز به یک خروجی یکسان نسبت داده شده‌اند. کدام نتیجه الزاماً درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">رابطه تابع نیست</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع ثابت است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">تابع یک‌به‌یک نیست</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">دامنه و برد برابرند</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">تعریف تابع فقط می‌خواهد هر ورودی دقیقاً یک خروجی داشته باشد؛ چند ورودی می‌توانند خروجی مشترک داشته باشند. اما در این حالت شرط یک‌به‌یک بودن نقض می‌شود، پس تابع یک‌به‌یک نیست.</p>",
+      "hints": [
+        "<p dir=\"rtl\">تابع بودن را از دید هر ورودی بررسی می‌کنند؛ یک‌به‌یک بودن خروجی‌های ورودی‌های متفاوت را مقایسه می‌کند.</p>",
+        "<p dir=\"rtl\">دو ورودی با خروجی مشترک، دقیقاً کدام ویژگی را نقض می‌کنند؟</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">تابع بودن را از دید هر ورودی بررسی می‌کنند؛ یک‌به‌یک بودن خروجی‌های ورودی‌های متفاوت را مقایسه می‌کند.</p>",
+      "conceptExplanation": "تمایز تابع بودن از یک‌به‌یک بودن",
+      "commonMistake": "رد کردن تابع صرفاً به دلیل خروجی مشترک",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch5-aligebra-sample-questions-2026"
+      ]
     }
   ],
   "auditSummary": {
@@ -3012,5 +3453,5 @@
     "formulaIsolationAudit": true,
     "allMathLTR": true
   },
-  "lastReviewedAt": "2026-12-02"
+  "lastReviewedAt": "2026-12-03"
 }
