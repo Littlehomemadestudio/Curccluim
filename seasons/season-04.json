@@ -8,8 +8,8 @@
     93
   ],
   "curriculumSource": "کتاب ریاضی (۱) پایه دهم، کد ۱۱۰۲۱۱؛ PDF پیوست‌شده؛ درس‌ها و صفحات چاپی ۷۰–۹۳.",
-  "totalQuestions": 59,
-  "examInspiredQuestions": 59,
+  "totalQuestions": 68,
+  "examInspiredQuestions": 67,
   "examSources": [
     {
       "sourceName": "علی جبرا — نمونه‌سؤال‌های فصل ۴",
@@ -139,6 +139,15 @@
         "q2-season-04-048",
         "q2-season-04-051"
       ]
+    },
+    {
+      "id": "ch4-aligebra-sample-questions-2026",
+      "name": "Ali Gebra — نمونه‌سوال‌های فصل چهارم ریاضی دهم",
+      "year": "2026 (صفحه به‌روزرسانی‌شده)",
+      "type": "exam-provider-question-collection",
+      "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch4/",
+      "questionReference": "مجموعه ۲۰ جلسهٔ نمونه‌سوال؛ مباحث حل معادله درجه‌دوم، سهمی، ریشه‌ها و تعیین علامت",
+      "adaptationNote": "فقط سبک مهارتی و دام‌های مفهومیِ ذکرشده در فهرست مباحث برای طراحی سؤال‌های مستقل استفاده شد؛ متن سؤال‌ها بازنویسی یا کپی نشده‌اند."
     }
   ],
   "questions": [
@@ -2973,6 +2982,438 @@
       "examSourceIds": [
         "ch4-dyavari-national"
       ]
+    },
+    {
+      "id": "q2-season-04-060",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "root-reconstruction-one-root-and-sum",
+      "fingerprint": "s4-r4-root-reconstruction-one-root-sum",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">یکی از ریشه‌های معادلهٔ درجه‌دوم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²−7x+c=0</span> برابر ۲ است. مقدار c و ریشهٔ دیگر به‌ترتیب کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10 ؛ 5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">12 ؛ 6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−10 ؛ 5</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">10 ؛ −5</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">با جمع ریشه‌ها، ریشهٔ دیگر برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">7−2=5</span> است. حاصل‌ضرب ریشه‌ها برابر c است؛ بنابراین <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">c=2×5=10</span> .</p>",
+      "hints": [
+        "<p dir=\"rtl\">از رابطهٔ جمع ریشه‌ها استفاده کن.</p>",
+        "<p dir=\"rtl\">پس از یافتن ریشهٔ دوم، از حاصل‌ضرب ریشه‌ها مقدار c را پیدا کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">از رابطهٔ جمع ریشه‌ها استفاده کن.</p>",
+      "conceptExplanation": "بازسازی معادله با روابط جمع و حاصل‌ضرب ریشه‌ها",
+      "commonMistake": "اشتباه گرفتن جمع ریشه‌ها با حاصل‌ضرب آن‌ها",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-061",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و علامت ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parameter-equal-roots-discriminant-two-cases",
+      "fingerprint": "s4-r4-parameter-equal-roots-two-cases",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+(m−2)x+1=0</span> ریشهٔ حقیقی مضاعف دارد. همهٔ مقدارهای ممکن m کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">0 یا 4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2 یا 2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">1 یا 3</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">فقط 0</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ریشهٔ مضاعف یعنی ممیز صفر: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(m−2)²−4=0</span>. پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m−2=±2</span> و در نتیجه <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=0</span> یا <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">m=4</span> .</p>",
+      "hints": [
+        "<p dir=\"rtl\">برای ریشهٔ مضاعف، شرط ممیز را بنویس.</p>",
+        "<p dir=\"rtl\">معادلهٔ حاصل را به دو حالت مثبت و منفی ریشه‌گیری کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">برای ریشهٔ مضاعف، شرط ممیز را بنویس.</p>",
+      "conceptExplanation": "تبدیل شرط ریشهٔ مضاعف به دو مقدار پارامتر",
+      "commonMistake": "فراموش کردن هر یک از دو حالت هنگام ریشه‌گیری",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 95,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-062",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "parabola-roots-from-vertex-form",
+      "fingerprint": "s4-r4-parabola-vertex-form-roots",
+      "difficulty": 3,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">سهمی با معادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=−2(x−3)²+8</span> محور x را در دو نقطه قطع می‌کند. فاصلهٔ طولی دو نقطهٔ برخورد چقدر است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">8</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">برای برخورد با محور x قرار می‌دهیم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">y=0</span>؛ پس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(x−3)²=4</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=1,5</span> . فاصلهٔ دو طول برابر <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5−1=4</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">در محل برخورد با محور x، مقدار y صفر است.</p>",
+        "<p dir=\"rtl\">معادلهٔ مربع کامل را حل و اختلاف دو ریشه را حساب کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">در محل برخورد با محور x، مقدار y صفر است.</p>",
+      "conceptExplanation": "خواندن ریشه‌های سهمی از فرم رأس",
+      "commonMistake": "اشتباه گرفتن مختصات رأس با ریشه‌ها",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-063",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-factoring",
+      "skillName": "حل و روابط ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "application",
+      "familyLabel": "کاربردی",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "rectangle-perimeter-area-two-dimensions",
+      "fingerprint": "s4-r4-rectangle-perimeter-area",
+      "difficulty": 3,
+      "questionType": "word-problem",
+      "question": "<p dir=\"rtl\">محیط یک مستطیل ۳۰ متر و مساحت آن ۵۰ مترمربع است. دو ضلع آن کدام‌اند؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">5 و 10</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">4 و 11</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">2 و 13</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">6 و 9</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">اگر ضلع‌ها a و b باشند، <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">a+b=15</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">ab=50</span> . پس دو عدد ریشه‌های <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">t²−15t+50=0</span> هستند: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(t−5)(t−10)=0</span>؛ بنابراین ضلع‌ها ۵ و ۱۰ مترند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">نصف محیط، مجموع دو ضلع متفاوت است.</p>",
+        "<p dir=\"rtl\">دو عدد با مجموع ۱۵ و حاصل‌ضرب ۵۰ پیدا کن؛ آن‌ها ریشه‌های یک معادلهٔ درجه‌دوم‌اند.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">نصف محیط، مجموع دو ضلع متفاوت است.</p>",
+      "conceptExplanation": "مدل‌سازی ابعاد با مجموع و حاصل‌ضرب",
+      "commonMistake": "استفاده از محیط به‌عنوان مجموع ضلع‌ها به‌جای دو برابر آن",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 90,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-064",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 88,
+      "family": "multi-step",
+      "familyLabel": "چندمرحله‌ای",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "rational-product-sign-three-critical-points",
+      "fingerprint": "s4-r4-rational-sign-three-critical",
+      "difficulty": 4,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">((x−1)(x+2))/(x−3)≤0</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−2] ∪ [1,3)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1] ∪ (3,∞)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−2) ∪ (1,3]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−2,1]</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نقاط بحرانی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−2,1,3</span> هستند؛ در ۳ عبارت تعریف‌نشده است. آزمون علامت در چهار بازه نشان می‌دهد عبارت در <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-2)</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1,3)</span> منفی است. صورت در −۲ و ۱ صفر می‌شود و این دو سر پذیرفته‌اند، اما ۳ پذیرفته نیست؛ پس جواب <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(-∞,-2]∪[1,3)</span> است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">ریشه‌های صورت و مخرج را جداگانه مشخص کن.</p>",
+        "<p dir=\"rtl\">در هر بازه یک عدد آزمایشی بگذار و نقطه‌های صفر صورت را بررسی کن؛ صفر مخرج را حذف کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">ریشه‌های صورت و مخرج را جداگانه مشخص کن.</p>",
+      "conceptExplanation": "جدول علامت کسر گویا با دو ریشه و یک نقطهٔ ممنوع",
+      "commonMistake": "وارد کردن نقطه‌ای که مخرج را صفر می‌کند یا حذف ریشه‌های مجاز",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 100,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-065",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        91,
+        93
+      ],
+      "bookPage": 92,
+      "family": "direct",
+      "familyLabel": "مستقیم",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "absolute-value-strict-inequality-interval",
+      "fingerprint": "s4-r4-absolute-value-open-interval",
+      "difficulty": 3,
+      "questionType": "numeric",
+      "question": "<p dir=\"rtl\">مجموعهٔ جواب نامعادلهٔ <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">|2x−3|<5</span> کدام است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−1,4)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[−1,4]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−4,1)</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(−∞,−1)∪(4,∞)</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">نامعادلهٔ قدرمطلقی به صورت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−5<2x−3<5</span> نوشته می‌شود. با افزودن ۳ و تقسیم بر ۲ داریم <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">−1<x<4</span>؛ چون نامساوی‌ها strict هستند، دو سر بازند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">قدر مطلق کوچک‌تر از ۵ یعنی عبارت داخل آن بین −۵ و ۵ است.</p>",
+        "<p dir=\"rtl\">نامعادلهٔ دوگانه را با افزودن ۳ و سپس تقسیم بر ۲ حل کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">قدر مطلق کوچک‌تر از ۵ یعنی عبارت داخل آن بین −۵ و ۵ است.</p>",
+      "conceptExplanation": "تبدیل نامعادلهٔ قدرمطلقی به نامعادلهٔ دوگانه",
+      "commonMistake": "بستن سرهای باز با وجود نداشتن علامت مساوی",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-066",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l3",
+      "skill": "inequality-sign",
+      "skillName": "نامعادلهٔ خطی",
+      "sourcePages": [
+        83,
+        93
+      ],
+      "bookPage": 88,
+      "family": "reverse",
+      "familyLabel": "وارونه",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "parameter-quadratic-always-positive",
+      "fingerprint": "s4-r4-parameter-always-positive",
+      "difficulty": 4,
+      "questionType": "algebraic",
+      "question": "<p dir=\"rtl\">برای چه مقدارهایی از k عبارت <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x²+2kx+k+4</span> برای هر x حقیقی اکیداً مثبت است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">( (1−√17)/2 , (1+√17)/2 )</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">[ (1−√17)/2 , (1+√17)/2 ]</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k<−2 یا k>2</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">همهٔ اعداد حقیقی</span></span>"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1",
+      "solution": "<p dir=\"rtl\">ضریب x² مثبت است. برای اکیداً مثبت بودن در همهٔ xها باید ممیز منفی باشد: <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2k)²−4(k+4)<0</span>، یعنی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">k²−k−4<0</span> . ریشه‌ها <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(1±√17)/2</span> هستند و چون سهمی این عبارت رو به بالاست، k باید بین آن‌ها باشد.</p>",
+      "hints": [
+        "<p dir=\"rtl\">چون ضریب x² مثبت است، نبودن ریشهٔ حقیقی شرط لازم و کافی است.</p>",
+        "<p dir=\"rtl\">ممیز را نسبت به k نامعادله کن و بازهٔ بین دو ریشه را بگیر.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">چون ضریب x² مثبت است، نبودن ریشهٔ حقیقی شرط لازم و کافی است.</p>",
+      "conceptExplanation": "شرط مثبت‌بودن همیشگی عبارت درجه‌دوم از راه ممیز",
+      "commonMistake": "اشتباه گرفتن نامساوی ممیز صفر با ممیز منفی",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 110,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-067",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l2",
+      "skill": "parabola-vertex",
+      "skillName": "ویژگی‌های سهمی",
+      "sourcePages": [
+        78,
+        82
+      ],
+      "bookPage": 80,
+      "family": "comparison",
+      "familyLabel": "قضاوت",
+      "tier": 3,
+      "tierLabel": "سخت",
+      "template": "vertex-axis-maximum-comparison",
+      "fingerprint": "s4-r4-vertex-axis-comparison",
+      "difficulty": 3,
+      "questionType": "comparison",
+      "question": "<p dir=\"rtl\">دو سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−(x−2)²+5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=−2(x−2)²+5</span> را در نظر بگیر. کدام گزاره درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">رأس و بیشینهٔ هر دو یکسان است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">نمودار f پهن‌تر است و بیشینهٔ هر دو ۵ است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">نمودار g رو به بالاست</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">محور تقارن آن‌ها متفاوت است</span></span>"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2",
+      "solution": "<p dir=\"rtl\">هر دو در فرم رأس‌اند و رأس <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">(2,5)</span> و محور تقارن <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">x=2</span> دارند. قدرمطلق ضریب مربع در f برابر ۱ و در g برابر ۲ است؛ بنابراین f پهن‌تر است. هر دو رو به پایین‌اند و بیشینهٔ ۵ دارند.</p>",
+      "hints": [
+        "<p dir=\"rtl\">مختصات رأس را مستقیماً از فرم رأس بخوان.</p>",
+        "<p dir=\"rtl\">قدر مطلق ضریب جملهٔ مربعی، پهنای سهمی را مقایسه می‌کند.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">مختصات رأس را مستقیماً از فرم رأس بخوان.</p>",
+      "conceptExplanation": "مقایسهٔ پهنا و بیشینه از فرم رأس",
+      "commonMistake": "تصور اینکه ضریب بزرگ‌تر قدرمطلق، سهمی را پهن‌تر می‌کند",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 80,
+      "masteryWeight": 1.3,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
+    },
+    {
+      "id": "q2-season-04-068",
+      "chapterId": "ch4",
+      "sectionId": "ch4-l1",
+      "skill": "quad-discriminant",
+      "skillName": "ممیز و علامت ریشه‌ها",
+      "sourcePages": [
+        70,
+        77
+      ],
+      "bookPage": 74,
+      "family": "conceptual",
+      "familyLabel": "مفهومی",
+      "tier": 4,
+      "tierLabel": "خبره",
+      "template": "quadratic-no-real-roots-sign-counterexample",
+      "fingerprint": "s4-r4-no-real-roots-sign-concept",
+      "difficulty": 4,
+      "questionType": "conceptual",
+      "question": "<p dir=\"rtl\">اگر یک معادلهٔ درجه‌دوم ریشهٔ حقیقی نداشته باشد، کدام نتیجه دربارهٔ عبارت درجه‌دوم آن الزاماً درست است؟</p>",
+      "options": [
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">همواره مثبت است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">همواره منفی است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">در تمام اعداد حقیقی هم‌علامت با ضریب x² است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">گاهی مثبت و گاهی منفی است</span></span>"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3",
+      "solution": "<p dir=\"rtl\">نداشتن ریشهٔ حقیقی یعنی نمودار محور x را قطع نمی‌کند. پس علامت عبارت تغییر نمی‌کند؛ چون در دو سوی بی‌نهایت رفتار آن با علامت ضریب جملهٔ مربعی تعیین می‌شود، در همهٔ نقاط هم‌علامت با a است. اگر a مثبت باشد عبارت مثبت و اگر منفی باشد عبارت منفی است.</p>",
+      "hints": [
+        "<p dir=\"rtl\">اگر عبارت علامتش را عوض کند، به پیوستگی باید جایی صفر شود.</p>",
+        "<p dir=\"rtl\">علامت عبارت در دو انتهای دور از مبدأ را از جملهٔ درجه‌دوم تعیین کن.</p>"
+      ],
+      "conceptHint": "<p dir=\"rtl\">اگر عبارت علامتش را عوض کند، به پیوستگی باید جایی صفر شود.</p>",
+      "conceptExplanation": "استنتاج علامت ثابت از نداشتن ریشهٔ حقیقی",
+      "commonMistake": "نتیجه‌گیری مثبت بودن بدون دانستن علامت ضریب اصلی",
+      "optionFeedback": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "estimatedSeconds": 100,
+      "masteryWeight": 1.6,
+      "examSourceIds": [
+        "ch4-aligebra-sample-questions-2026"
+      ]
     }
   ],
   "auditSummary": {
@@ -3022,5 +3463,5 @@
     "formulaIsolationAudit": true,
     "allMathLTR": true
   },
-  "lastReviewedAt": "2026-12-02"
+  "lastReviewedAt": "2026-12-03"
 }
