@@ -3340,7 +3340,7 @@
       "questionType": "comparison",
       "question": "<p dir=\"rtl\">دو سهمی <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">f(x)=−(x−2)²+5</span> و <span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">g(x)=−2(x−2)²+5</span> را در نظر بگیر. کدام گزاره درست است؟</p>",
       "options": [
-        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">رأس و بیشینهٔ هر دو یکسان است</span></span>",
+        "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">رأس f پایین‌تر از رأس g است</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">نمودار f پهن‌تر است و بیشینهٔ هر دو ۵ است</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">نمودار g رو به بالاست</span></span>",
         "<span dir=\"rtl\"><span dir=\"ltr\" class=\"math-ltr\" style=\"unicode-bidi:isolate\">محور تقارن آن‌ها متفاوت است</span></span>"
