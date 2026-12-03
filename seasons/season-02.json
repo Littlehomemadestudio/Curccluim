@@ -2856,9 +2856,9 @@
       "adaptedQuestionIds": []
     }
   ],
-  "lastReviewedAt": "2026-12-02",
+  "lastReviewedAt": "2026-12-03",
   "auditSummary": {
-    "lastReviewedAt": "2026-12-02",
+    "lastReviewedAt": "2026-12-03",
     "addedQuestionIds": [],
     "addedCount": 0,
     "totalQuestions": 59,
@@ -3123,25 +3123,25 @@
     "manualVerification": "بازپاسخ‌گویی مستقل برای پرسش‌های بازنگری‌شده انجام شد؛ پاسخ و هر چهار گزینه دوباره بررسی شدند. اصلاح‌های q046/q048 و q014/q039/q047/q048 صرفاً بستن پرانتزهای ناقص در نمایش ریاضی بود؛ q056/q057 و q027 نیز از نو حل و بازطراحی شدند.",
     "examResearchThisRun": [
       {
-        "sourceName": "بخون — پنج مجموعهٔ نمونه‌سؤال فصل دوم (تهیه‌شده توسط استادان بشیری، شرفی، لهراب، اسکندری و قادری)",
-        "sourceYear": "صفحهٔ معرفی: ۱۴۰۳؛ سال فایل‌های PDF نامشخص",
+        "sourceName": "بخون — پنج مجموعهٔ نمونه‌سؤال فصل دوم، تهیه‌شده توسط استادان بشیری، شرفی، لهراب، اسکندری و قادری",
+        "sourceYear": "صفحهٔ معرفی منتشرشده در ۱۴۰۳؛ سال برگزاری آزمون‌های PDF مشخص نیست",
         "sourceUrl": "https://bekhun.com/exam-season2-math10/",
-        "questionReference": "پنج PDF در جدول دانلود فهرست شده‌اند؛ شمارهٔ سؤال منفرد در این اجرا قابل بازیابی نبود و دانلودها خطای 502 دادند.",
-        "adaptationNote": "برای بررسی تنوع تیپ‌های آزمونی استفاده شد؛ چون محتوای PDFها قابل دریافت نبود، هیچ سؤال مشخصی به این منبع نسبت داده نشد."
+        "questionReference": "صفحهٔ معرفی در ۱۶ تیر ۱۴۰۳ پنج فایل مجزا را نام می‌برد و تصاویر نمونه از مجموعهٔ استاد بشیری نشان می‌دهد؛ لینک‌های PDF در این اجرا از میزبان قابل دریافت نبودند، بنابراین شمارهٔ سؤال منفرد تأیید نشد.",
+        "adaptationNote": "برای کنترل دامنهٔ سبک‌های آزمونی و تنوع صورت‌بندی بررسی شد؛ به علت عدم دسترسی به PDFها، هیچ سؤال منفردی به این منبع منتسب نشده است."
       },
       {
-        "sourceName": "Riaziat_m — نمونه‌سؤال تشریحی فصل دوم، سری‌های ۲ تا ۴",
+        "sourceName": "Riaziat_m — فایل‌های نمونه‌سؤال تشریحی فصل دوم، سری‌های ۲ تا ۴",
         "sourceYear": "نامشخص",
-        "sourceUrl": "https://t.me/riaziat_m/118",
-        "questionReference": "پست‌های ۱۱۸، ۱۲۱ و ۱۲۶ فایل‌های فصل دوم مثلثات سری دوم، سوم و چهارم را فهرست می‌کنند؛ شمارهٔ سؤال منفرد در نمای عمومی دیده نشد.",
-        "adaptationNote": "فقط فهرست فایل‌ها بررسی شد؛ بدون دسترسی به متن PDFها هیچ سؤال جدیدی به این منبع منتسب نشد."
+        "sourceUrl": "https://telegram.me/s/Riaziat_m?q=%23%D9%85%D8%AB%D9%84%D8%AB%D8%A7%D8%AA_%D8%AF%D9%87%D9%85",
+        "questionReference": "فهرست عمومی سه فایل PDF سری دوم، سوم و چهارم فصل دوم را نشان می‌دهد؛ متن کامل PDFها از نمای عمومی بازیابی نشد.",
+        "adaptationNote": "صرفاً برای بررسی وجود مجموعه‌های آزمونی و تطبیق دامنهٔ فصل ثبت شد؛ اقتباس سؤال‌به‌سؤال ادعا نمی‌شود."
       },
       {
-        "sourceName": "یادستان — آزمون فصل دوم مثلثات",
-        "sourceYear": "نامشخص",
-        "sourceUrl": "https://yaadestan.com/school/math-10/ch-2-trigonometry",
-        "questionReference": "صفحه، آزمون ۳۰سؤالی برای سه درس فصل دوم را معرفی می‌کند.",
-        "adaptationNote": "برای بازبینی پوشش مهارت‌ها استفاده شد؛ این مجموعه تمرینی/آموزشی است و به‌عنوان امتحان رسمی مدرسه معرفی نشده است."
+        "sourceName": "علی جبرا — ۱۸ جلسهٔ حل نمونه‌سؤال مثلثات دهم",
+        "sourceYear": "صفحه بررسی‌شده در ۳ دسامبر ۲۰۲۶؛ سال آزمون‌ها نامشخص",
+        "sourceUrl": "https://www.aligebra.com/school/10th/math-10t/sample-questions/ch2/",
+        "questionReference": "صفحه ۱۸ جلسهٔ حل تشریحی و پوشش نسبت‌ها، دایرهٔ مثلثاتی، علامت نسبت‌ها و اتحادهای پایه را فهرست می‌کند؛ محتوای جلسات عمدتاً قفل اشتراک است.",
+        "adaptationNote": "فقط دامنه و ساختار آموزشی صفحه برای cross-check پوشش بررسی شد؛ هیچ متن یا سؤال قفل‌شده‌ای بازنویسی نشده است."
       }
     ],
     "revisedQuestionIds": [
@@ -3152,7 +3152,38 @@
     ],
     "distinctFamilyCount": 8,
     "sourcePagesWithinAssignedChapter": true,
-    "noNewQuestionsReason": "No new questions were added: all assigned lessons and skills already have meaningful coverage, each season has eight distinct question families, and more than 74% of each bank is Tier 3–4. This pass prioritized repairing malformed math markup and replacing repeated inference paths rather than padding the bank."
+    "noNewQuestionsReason": "No additional questions were added in this final scheduled pass: every chapter lesson and listed skill already has meaningful coverage, all eight requested families are present, and 74.5%–79.7% of the two banks are Tier 3–4. The latest batch was independently re-solved; adding more without a distinct inference path would reduce quality rather than improve coverage.",
+    "schemaAuditErrors": 0,
+    "repositoryQuestionsCompared": 411,
+    "totalComparisonPool": 1143,
+    "repositorySeasonsCompared": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "missingSeasonFiles": [],
+    "repositoryIdsUnique": true,
+    "repositoryFingerprintsUnique": true,
+    "assignedFingerprintCollisionsWithMABank": 0,
+    "exactQuestionMatchesWithMABank": 0,
+    "mathematicalSpotChecks": {
+      "independentlyReSolvedThisRun": [
+        "q2-season-02-052",
+        "q2-season-02-053",
+        "q2-season-02-054",
+        "q2-season-02-055",
+        "q2-season-02-056",
+        "q2-season-02-057",
+        "q2-season-02-058",
+        "q2-season-02-059"
+      ],
+      "result": "All listed answers recomputed; each listed item has four distinct choices and its three distractors were checked against the stated conditions.",
+      "limitation": "This is a targeted independent re-solve of the latest batch, not a claim that every legacy item in the full bank was manually re-solved in this pass."
+    }
   },
   "nearDuplicateReviewNotes": [
     {
